@@ -1,0 +1,257 @@
+{
+    "chunks": [
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 0.0,
+            "end": 22.0,
+            "text": " Welcome back to 100 days of code  In today's video, we'll talk about modules  and what is pip?  Modules are basically used to borrow other's code  that means you can use the code written by someone else  in your Python program using modules  Modules are two types  We have built-in modules  and we have external modules  which are installed using pip"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 22.0,
+            "end": 46.5,
+            "text": " External modules are the code written by people  and they want you to use their code in your Python program  Let's say I'm using this phone  and I don't know what's going on in this phone  and how it works  This is an external module for me  I don't know what its implementation is  but I'm able to use it  Built-in modules are modules  which are shipped with Python programming language"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 46.5,
+            "end": 73.5,
+            "text": " that means you don't need to install it externally  We use modules because  we don't want to code every basic thing with scratch  If you are working in a big machine learning program  and you are making some artificial intelligence  let us say a self-driving car  then you won't want to write an average of 10 numbers  or write a program of 10 geometric mean  It can include human error  This code which is written inside modules"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 73.5,
+            "end": 97.0,
+            "text": " is well tested and written by experts  and because many people have used it  there are very few chances of error  If you want, you can write the program with scratch  But if you use modules  then you will save time and effort  and you will be able to work on a big thing  Let's go to the computer screen  and we will install some modules  and see how all these things work"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 97.0,
+            "end": 126.0,
+            "text": " Let's get started  So guys, I'm inside my computer screen  and I'll open my day 3 wrapper  and you will see this video  which I'm recording right now  but because this video is not recorded  I'll keep it aside  You will see the video here  and along with that  I'll adjust it like this"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 126.0,
+            "end": 150.0,
+            "text": " you can adjust it according to your needs  I want to tell you quickly  what modules are in Python  Whenever you write any code in Python programming language  you can write it in two ways  Either you are writing the code by yourself  or you can take help from modules  If you have installed Python in your computer  and you go to your terminal  and you write pip"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 150.0,
+            "end": 166.5,
+            "text": " then you will get to see a utility  because I'm in Mac  so pip3 will work in my computer  if you are in Linux or Mac  then pip3 will work  pip works in Windows  but you can see  as soon as I wrote pip3  I got to see many things here  If I write pip3 install pandas"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 166.5,
+            "end": 186.0,
+            "text": " now you don't need to know  what pandas is  what I'm writing  so you can see  it's writing collecting pandas  it's downloading a package from 1.1 MBPS  let me explain what's going on here  when I write pip install pandas  then I command my pip  that I want to install a package called pandas"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 186.0,
+            "end": 207.0,
+            "text": " now pandas is a data analysis library  as you can see here  but let me tell you  that you can use many modules in the same way  here I have used pandas  now let me tell you a good analogy  to explain these external modules  when you were a kid  your mom used to send you to buy things  she used to tell you to get milk"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 207.0,
+            "end": 227.0,
+            "text": " or curd or bread or butter  and whatever you used to bring home  was available at your home  so you were basically a package manager  you used to bring whatever you needed  from the right place and keep it at home  in the same way pip is a package manager  whatever you need  you can bring it from the internet  and then you can install it in python"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 227.0,
+            "end": 248.0,
+            "text": " for example, it has installed pandas  as you can see here  now I can use pandas  but do I need to bring everything?  if you need a refrigerator  then almost every house has a refrigerator  and you don't need to bring the refrigerator from outside  it's a built-in module  it's available at your home  every house has a needle, thread"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 248.0,
+            "end": 268.0,
+            "text": " every house has a spoon, plate  so these are all built-in modules  every house has these modules  so you don't need to bring them from outside  similarly, built-in modules and external modules work  so whatever modules we need to install  we can do it with pip  and then if I type python3  and if you are in windows  then you can see python3.11 like this"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 268.0,
+            "end": 288.0,
+            "text": " I'll zoom it a little  now if I type import pandas  then you can see  I won't see any errors  but if I type import sklearn  then I'll see errors  and then I'll see module not founder  and no module named sklearn  this happened because this module is not in my computer  now don't worry"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 288.0,
+            "end": 308.0,
+            "text": " you won't understand what all these things are written  I know it  I'm just telling you for your understanding  how modules are grabbed  so I'll come out of python's wrapper  and type exit  now if I want to install sklearn  then I'll type pip3 install scikitlearn  now when I use the package  I'll type sklearn"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 308.0,
+            "end": 328.0,
+            "text": " so you can see it's getting installed  and it's getting installed with a good speed  and now if I type python3  and type import sklearn  then my work will be done  now it's installing some dependencies  which can take some more time  sklearn is a machine learning library  what we are using now is not just yet  so if I type sklearn"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 328.0,
+            "end": 348.0,
+            "text": " then you'll get to see  machine learning library in python  we'll do everything  don't worry  it's running very slow  we know all these things  I'll meet them after a few days  and the difficulty level will increase  and you'll understand this  follow me step by step"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 348.0,
+            "end": 368.0,
+            "text": " now I want to show you  as soon as it gets installed  and I'll type python3  I want to show you import sklearn  that import sklearn  will work  now see import sklearn will work  it won't come  now this thing  which we can see"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 368.0,
+            "end": 388.0,
+            "text": " by typing python3  is a raple  read, evaluate, print loop  we won't use it  we'll write proper programs  and we'll execute it  by typing python scripts  and I'm using raplet for this  you can do it without raplet  absolutely it's possible"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 388.0,
+            "end": 408.0,
+            "text": " but I'm using raplet because  it's very convenient  I'll create a file named main.py  and I'll take its console output  here  as I drag it and leave it  here I'll get to see the output  and you'll get to see my video  which will be super convenient for you  so in main.py"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 408.0,
+            "end": 428.0,
+            "text": " I'll simply write import pandas  and the best thing about raplet  as I'll run it  it'll detect that pandas is not there  and it'll automatically install it  so don't be confused  it's not there because raplet  for your convenience  it's installed  raplet wants you to be"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 428.0,
+            "end": 448.0,
+            "text": " convenient while programming  but you'll get concepts  if you run it here  but in raplet  it automatically installed pandas  because raplet knows  that I've imported pandas  so I definitely want to use pandas  so why not install it automatically  which is a good thing"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 448.0,
+            "end": 468.0,
+            "text": " so here I've installed pandas in python  and I'll write  print high  and I'll run it  and it's installed  because pandas high is here  so this is raplet's speciality  for your convenience  I've written in text  module is like a code library"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 468.0,
+            "end": 488.0,
+            "text": " which someone else has written  and you can import it  I'll tell you more about it  built-in modules and external modules  which are shipped with python programming  so let's write  built-in modules  in python  and see which modules  are built-in in python"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 488.0,
+            "end": 508.0,
+            "text": " which I don't need to install  here's the list of modules  you can see  haslib module  let's import it  and see if it'll  install when I import haslib  so as I run it  and see it's not installed  it's simple high"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 508.0,
+            "end": 528.0,
+            "text": " but on the other hand  if I write import tensorflow  I'll show you  tensorflow will start to install  see here  it has started to install  because tensorflow is not a built-in module  it's an external module  which needs to be downloaded from internet  so external modules"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 528.0,
+            "end": 548.0,
+            "text": " need to be brought  like your household stuff  you need to bring milk daily  but you don't need to bring a plate daily  so plate is a built-in module  and the milk you bring daily  is an external module  it's fun  see here how to use pip command  here's pip install pandas"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 548.0,
+            "end": 568.0,
+            "text": " you can copy this code  using this button  so whatever code I'm writing  you can copy it like this  and paste it like this  and you'll be able to run it  so here's a module called pandas  which has read csv function  which is a file like csv excel  you can read it"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 568.0,
+            "end": 588.0,
+            "text": " but don't get involved in this  I'm just telling you how it works  in the coming time I'll show you  how to read it in detail  so don't worry about it  many people are asking  which python tutorial should I follow  always follow latest videos  in latest videos there's a lot of hype  so if you're watching latest videos"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 588.0,
+            "end": 608.0,
+            "text": " and you're wondering which version of python should I use  I'll tell you to use the latest version  if you're watching on replete  then you don't need to worry about it  and I'll tell you  as long as it's python 3  python 3.7, 3.11, 3.8  there won't be much difference  your programs will work  but if python 4 or python 5 comes"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 608.0,
+            "end": 628.0,
+            "text": " then it can be a major upgrade  it can be  it can't be guaranteed  that many things will be same in python 4  so you'll have to watch that  but don't worry about it  which python you'll use  if I'm watching python 3.11  then I can use 3.12  that yes you can see"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 628.0,
+            "end": 648.0,
+            "text": " the basics will be same  now the way we have this terminal  in replete there's shell  so if you write python in shell  then the same thing will happen  see python 3.8.12 is installed  so if I write  print hello  ok  I can't type w in hello"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 648.0,
+            "end": 668.0,
+            "text": " I know how to spell hello  I'll press enter  and here it's written hello  so you'll get this terminal here  and your IDE is built in the browser  so it's a little easier  I'll also come here  you'll see it here  which will float in this window  and here you'll see the text tutorial"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 668.0,
+            "end": 688.0,
+            "text": " written by me  I've put a lot of effort in it  so you'll have a great learning experience  which was our python  first tutorial  in that we've  crossed almost 3 lakh views  in 24 hours  so this video was quite trending  so you guys"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 688.0,
+            "end": 708.0,
+            "text": " must access this playlist  click here and bookmark  click here and save this playlist  you'll enjoy it  python is a very good programming language  it uses youtube, instagram  it uses facebook  who uses python  in fact who doesn't use python  python is such a great"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 708.0,
+            "end": 728.0,
+            "text": " versatile language  almost all the big companies  use python  now it's clear why we're doing programming  because we're human as humans  we do some good things  and as computers, computers do some good things  so we want to do things  which are good  and we're doing good things"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip",
+            "start": 728.0,
+            "end": 760.0,
+            "text": " so that's why we use python  programming language  because it's very easy  I'll see you in day 4  that's it for this video  thank you so much for watching this video  and I'll see you next time  bye"
+        }
+    ],
+    "text": " Welcome back to 100 days of code In today's video, we'll talk about modules and what is pip? Modules are basically used to borrow other's code that means you can use the code written by someone else in your Python program using modules Modules are two types We have built-in modules and we have external modules which are installed using pip External modules are the code written by people and they want you to use their code in your Python program Let's say I'm using this phone and I don't know what's going on in this phone and how it works This is an external module for me I don't know what its implementation is but I'm able to use it Built-in modules are modules which are shipped with Python programming language that means you don't need to install it externally We use modules because we don't want to code every basic thing with scratch If you are working in a big machine learning program and you are making some artificial intelligence let us say a self-driving car then you won't want to write an average of 10 numbers or write a program of 10 geometric mean It can include human error This code which is written inside modules is well tested and written by experts and because many people have used it there are very few chances of error If you want, you can write the program with scratch But if you use modules then you will save time and effort and you will be able to work on a big thing Let's go to the computer screen and we will install some modules and see how all these things work Let's get started So guys, I'm inside my computer screen and I'll open my day 3 wrapper and you will see this video which I'm recording right now but because this video is not recorded I'll keep it aside You will see the video here and along with that I'll adjust it like this you can adjust it according to your needs I want to tell you quickly what modules are in Python Whenever you write any code in Python programming language you can write it in two ways Either you are writing the code by yourself or you can take help from modules If you have installed Python in your computer and you go to your terminal and you write pip then you will get to see a utility because I'm in Mac so pip3 will work in my computer if you are in Linux or Mac then pip3 will work pip works in Windows but you can see as soon as I wrote pip3 I got to see many things here If I write pip3 install pandas now you don't need to know what pandas is what I'm writing so you can see it's writing collecting pandas it's downloading a package from 1.1 MBPS let me explain what's going on here when I write pip install pandas then I command my pip that I want to install a package called pandas now pandas is a data analysis library as you can see here but let me tell you that you can use many modules in the same way here I have used pandas now let me tell you a good analogy to explain these external modules when you were a kid your mom used to send you to buy things she used to tell you to get milk or curd or bread or butter and whatever you used to bring home was available at your home so you were basically a package manager you used to bring whatever you needed from the right place and keep it at home in the same way pip is a package manager whatever you need you can bring it from the internet and then you can install it in python for example, it has installed pandas as you can see here now I can use pandas but do I need to bring everything? if you need a refrigerator then almost every house has a refrigerator and you don't need to bring the refrigerator from outside it's a built-in module it's available at your home every house has a needle, thread every house has a spoon, plate so these are all built-in modules every house has these modules so you don't need to bring them from outside similarly, built-in modules and external modules work so whatever modules we need to install we can do it with pip and then if I type python3 and if you are in windows then you can see python3.11 like this I'll zoom it a little now if I type import pandas then you can see I won't see any errors but if I type import sklearn then I'll see errors and then I'll see module not founder and no module named sklearn this happened because this module is not in my computer now don't worry you won't understand what all these things are written I know it I'm just telling you for your understanding how modules are grabbed so I'll come out of python's wrapper and type exit now if I want to install sklearn then I'll type pip3 install scikitlearn now when I use the package I'll type sklearn so you can see it's getting installed and it's getting installed with a good speed and now if I type python3 and type import sklearn then my work will be done now it's installing some dependencies which can take some more time sklearn is a machine learning library what we are using now is not just yet so if I type sklearn then you'll get to see machine learning library in python we'll do everything don't worry it's running very slow we know all these things I'll meet them after a few days and the difficulty level will increase and you'll understand this follow me step by step now I want to show you as soon as it gets installed and I'll type python3 I want to show you import sklearn that import sklearn will work now see import sklearn will work it won't come now this thing which we can see by typing python3 is a raple read, evaluate, print loop we won't use it we'll write proper programs and we'll execute it by typing python scripts and I'm using raplet for this you can do it without raplet absolutely it's possible but I'm using raplet because it's very convenient I'll create a file named main.py and I'll take its console output here as I drag it and leave it here I'll get to see the output and you'll get to see my video which will be super convenient for you so in main.py I'll simply write import pandas and the best thing about raplet as I'll run it it'll detect that pandas is not there and it'll automatically install it so don't be confused it's not there because raplet for your convenience it's installed raplet wants you to be convenient while programming but you'll get concepts if you run it here but in raplet it automatically installed pandas because raplet knows that I've imported pandas so I definitely want to use pandas so why not install it automatically which is a good thing so here I've installed pandas in python and I'll write print high and I'll run it and it's installed because pandas high is here so this is raplet's speciality for your convenience I've written in text module is like a code library which someone else has written and you can import it I'll tell you more about it built-in modules and external modules which are shipped with python programming so let's write built-in modules in python and see which modules are built-in in python which I don't need to install here's the list of modules you can see haslib module let's import it and see if it'll install when I import haslib so as I run it and see it's not installed it's simple high but on the other hand if I write import tensorflow I'll show you tensorflow will start to install see here it has started to install because tensorflow is not a built-in module it's an external module which needs to be downloaded from internet so external modules need to be brought like your household stuff you need to bring milk daily but you don't need to bring a plate daily so plate is a built-in module and the milk you bring daily is an external module it's fun see here how to use pip command here's pip install pandas you can copy this code using this button so whatever code I'm writing you can copy it like this and paste it like this and you'll be able to run it so here's a module called pandas which has read csv function which is a file like csv excel you can read it but don't get involved in this I'm just telling you how it works in the coming time I'll show you how to read it in detail so don't worry about it many people are asking which python tutorial should I follow always follow latest videos in latest videos there's a lot of hype so if you're watching latest videos and you're wondering which version of python should I use I'll tell you to use the latest version if you're watching on replete then you don't need to worry about it and I'll tell you as long as it's python 3 python 3.7, 3.11, 3.8 there won't be much difference your programs will work but if python 4 or python 5 comes then it can be a major upgrade it can be it can't be guaranteed that many things will be same in python 4 so you'll have to watch that but don't worry about it which python you'll use if I'm watching python 3.11 then I can use 3.12 that yes you can see the basics will be same now the way we have this terminal in replete there's shell so if you write python in shell then the same thing will happen see python 3.8.12 is installed so if I write print hello ok I can't type w in hello I know how to spell hello I'll press enter and here it's written hello so you'll get this terminal here and your IDE is built in the browser so it's a little easier I'll also come here you'll see it here which will float in this window and here you'll see the text tutorial written by me I've put a lot of effort in it so you'll have a great learning experience which was our python first tutorial in that we've crossed almost 3 lakh views in 24 hours so this video was quite trending so you guys must access this playlist click here and bookmark click here and save this playlist you'll enjoy it python is a very good programming language it uses youtube, instagram it uses facebook who uses python in fact who doesn't use python python is such a great versatile language almost all the big companies use python now it's clear why we're doing programming because we're human as humans we do some good things and as computers, computers do some good things so we want to do things which are good and we're doing good things so that's why we use python programming language because it's very easy I'll see you in day 4 that's it for this video thank you so much for watching this video and I'll see you next time bye"
+}

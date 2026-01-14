@@ -2,14 +2,15 @@ import whisper
 import json
 import os
 
-model = whisper.load_model("large-v2")
+model = whisper.load_model("medium", device="cpu")
+
 
 audios = os.listdir("audios")
 
 for audio in audios: 
-
-        number, title = audio.replace(".mp3", "").split("_", 1)
-
+    if("_" in audio):
+        number = audio.split("_")[0]
+        title = audio.split("_")[1][:-4]
         print(number, title)
         result = model.transcribe(audio = f"audios/{audio}", 
         # result = model.transcribe(audio = f"audios/sample.mp3", 

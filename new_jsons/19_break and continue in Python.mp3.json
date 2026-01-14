@@ -1,0 +1,257 @@
+{
+    "chunks": [
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 0.0,
+            "end": 44.96,
+            "text": " It's fun in this 100 days of code python series  In today's video, I'll tell you why and when we use break and continue statements in python  Whenever we use any loop, we sometimes want it to exit here  In this case, we use break  Sometimes we want to skip a particular iteration of a loop  Then we use continue  But it won't work that way  Let's go to the computer screen and let's get started  So guys, as I told you in the previous video, I'll tell you about break and continue  Loops work in iteration by iteration"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 44.96,
+            "end": 96.48,
+            "text": " You'll see one iteration executed first, then the next iteration will come  Then the next iteration will come  Sometimes you want to exit a loop on a particular iteration  And sometimes you want to skip a particular iteration of a loop  And continue with the next iteration  So this is how we do it in break and continue statements  Let's see how it works  First of all, I'll open my main.vw file  The best thing about raplet is that it's a smooth navigation  And all the sides are open"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 96.48,
+            "end": 132.64,
+            "text": " Now you can see here  Break statement enables a program to skip over a part of the code  The break statement terminates the very loop it lies within  It breaks any loop it's in  Now let's say I wrote for i in range 12  And I write print i here  Let's say I write print 5xi  So I'll write 5xi  And then I'll write i  And then I'll write i is equal to"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 133.84,
+            "end": 162.72,
+            "text": " And then I'll write 5x1  And I'll write 5xi  In fact, let's do i plus 1 or else it'll start from 0  Or if you want to take the multiplication table from 0  Then you can take it  Now I've printed the multiplication table  I should have removed this space  And you can do i plus 1  Otherwise, it's not good  Now let's say I want for some reason"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 162.72,
+            "end": 183.52,
+            "text": " i is equal to 1  It works for 2  But after 10 it breaks  Otherwise, I want to see it only up to here  So I can put a condition here  If i is equal to 10  Then what should I do?  Break it  Now do you know what this break statement will do?  Break statement will say"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 183.52,
+            "end": 201.44,
+            "text": " I'm telling you in a very basic language  Break statement will say  Leave this loop and go away  What will it say?  Everyone write in the comments below  Break statement will say  Leave this loop and go away  Leave this loop and go away  And here I'll print  I'll write"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 201.44,
+            "end": 222.0,
+            "text": " Leave this loop and go away  Okay?  I wrote it in a very basic Hindi  But you must be understanding it  Leave this loop and go away  Okay?  And here i is equal to 10  It broke  But we executed i is equal to 10  It was 11 for 10"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 222.0,
+            "end": 243.36,
+            "text": " But if I put this thing up here  So what will happen?  i is equal to 0 for this thing  i is equal to 1 for this thing  i is equal to 2 for this thing  i is equal to 3 for this thing  What will it say for 3?  5 into 4 is equal to 5 into 4 which is 20  Now I made a mistake here  Table is wrong because I didn't use brackets properly"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 243.36,
+            "end": 257.12,
+            "text": " So what is it doing?  First it's multiplying 5 from i  And then it's adding 1 more to it  Which is wrong  Now it will be fine  5  Oops I made a mistake again  I put the brackets wrong  What am I doing?  What happened to me today?"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 257.12,
+            "end": 268.08,
+            "text": " Okay?  Now it's fine  Now the right table will come  I know the table of 5  Trust me  Okay?  5 into i is equal to 5  10, 15  All of this came up to 10  Then I left the loop and went away"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 268.08,
+            "end": 281.04,
+            "text": " I wrote it  Okay?  So what is happening?  i is equal to 10 will be like this  Look when i is equal to 9  Then this thing will be printed  Do you agree or not?  Because when i is equal to 9  Then here 5 into 10 will be displayed  Or not?"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 281.12,
+            "end": 300.96000000000004,
+            "text": " Now as soon as i's value is 10  It will get a break statement  Break means to leave the loop and go away  Leave the loop and go away  And it will leave the loop and go away  So this is what happened  This was a break statement  Can I use this with a while loop?  Absolutely  Same thing will happen"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 300.96000000000004,
+            "end": 322.08000000000004,
+            "text": " It will leave the loop and go away  But  What will happen in continue?  Leave the iteration and go away  Now you guys understand one thing  I will tell you a very important thing  It will tell you a break and continue statement  Break means to leave the loop and go away  And continue means to leave the iteration and go away  Now leave the loop and go away"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 322.08000000000004,
+            "end": 336.72,
+            "text": " And leave the iteration and go away  There is a difference  What is the difference?  Let's see  Now if I remove this here  Okay?  And write continue here  Okay?  And here I write  In fact I"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 336.72,
+            "end": 356.56,
+            "text": " Write this thing  This one  Okay  Ctrl Y  Ctrl Y  Okay  Now I write continue here  And here I write in English  I become a little professional here  Skip the iteration"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 356.56,
+            "end": 370.96,
+            "text": " Okay?  Now what will happen?  As soon as i value is 10  This iteration will skip  Because this is a continue statement  Continue means  Whatever has been executed till here  It will be done  Nothing below this will be executed  For i is equal to 10"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 370.96,
+            "end": 386.08,
+            "text": " Okay?  And it will go back to the next value  So see what happened here  As soon as i is equal to  Here  It was 0  I will revert it again  I remove i plus 1  I let i be  This will be easy for you in understanding"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 386.08,
+            "end": 398.32,
+            "text": " So see here  For i in range 12  i value will be 0  I run it again  If i value is 0  Then you will see 5 multiplied by 0 is equal to 0  Then if i value is 1  Then you will see this  If i value is 2  Then you will see this"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 398.32,
+            "end": 409.52,
+            "text": " For 3  For 4  5,6,7,8,9  But as soon as i value is 10  It will skip the iteration  So what will happen?  As soon as i value is 10  It will go into this loop  It will see this  Skip the iteration is written"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 409.52,
+            "end": 422.56,
+            "text": " If I write this navel  Then also there is no problem  This will be executed  Because this is above continue  Whatever is on the continue statement  Will be executed  As soon as it saw continue  It means  Now for this value  For this particular iteration"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 422.56,
+            "end": 433.52,
+            "text": " Nothing below this will be executed  Take the next value  What was the next value?  i is equal to 11  So it took the next value  Okay?  I hope you understood  Continuous skip iteration  And  From break"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 433.52,
+            "end": 448.08,
+            "text": " The loop  Will be completely broken  Okay?  We say in programming  Breaking out of the loop  Means we come out of the loop  Okay?  I hope this thing will be clear to all of you  Now here  I have given examples"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 448.08,
+            "end": 462.08,
+            "text": " And the third argument of range  Is also written here  Okay?  So here you can see  This example  You will understand it very well  So this was the break statement  Similarly  It is also written about continue statement  Continue statement skips the rest of the loop statement"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 462.08,
+            "end": 478.47999999999996,
+            "text": " And causes the next iteration  To occur  It jumps directly on the next iteration  Okay?  This is also a simple thing  And as soon as you run this  You will get to see this output  So this was the break end statement  Now I am coming back to the same thing  Which I told you in day 18"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 478.47999999999996,
+            "end": 497.28,
+            "text": " That day 18  Do while loop emulates  I am coming in that same wrapper  I am coming  Okay?  In that wrapper I asked you a question  And that was  To emulate do while loop  That was in day 18  Now what was in day 18"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 497.28,
+            "end": 517.28,
+            "text": " Emulate do while loop  Now see how to emulate do while loop  I told you that do while loop  Will run once  Irrespective of whether condition is true or not  Whether condition is true  Or false  Your loop will run  Okay?  So what will happen is"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 517.28,
+            "end": 537.28,
+            "text": " The next iteration will run  If condition is true  Otherwise it won't run  So how to do while loop  We can emulate an infinite while loop  Okay?  So this is what we will do  I will comment this out for now  I won't delete it because I have to give you the code  I will write while true"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 537.28,
+            "end": 557.28,
+            "text": " So while true is an infinite loop  We saw this in the previous day  After writing while true  Condition is false  Suppose I want to put  Condition  I% 100  Is equal to 0  It is checking  If your i is divisible"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 557.28,
+            "end": 577.28,
+            "text": " By 100  You will break it  Otherwise you will print  Let us say i  Very simple  So what I did  I have to initialize i and i%  I will also have to initialize i  And I will write i is equal to i plus 1  Okay?"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 577.28,
+            "end": 597.28,
+            "text": " So I wrote  If i% 100 is equal to 0  It will break  So I will run this  If i is equal to 0  It will print from 0 to 99  Why?  Because as i is equal to 100  It will break  So for i is equal to 100"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 597.28,
+            "end": 617.28,
+            "text": " It will come out of the loop  Okay?  So first of all  Whatever condition is  True or false  This loop will run  After that  Condition will be checked  For 0, 1, 2, 3, 4  Finally when i is equal to 99"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 617.28,
+            "end": 637.28,
+            "text": " It will be 100  And we will come out of the loop  This question is asked  Emulate the do-by-loop  If you are confused  Then clearly tell me what is do-by-loop  And read this  You can do previous, next  And as always  If you want code"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 637.28,
+            "end": 657.28,
+            "text": " Click on fork-rapple button  Many people are confused  About how to get the code  Fork-rapple  Then it will be yours  Then you can do it easily  You will see the page like this  Okay?  So I hope this is clear to everyone  Let's read about do-by-loop"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 657.28,
+            "end": 677.28,
+            "text": " And then we will conclude the video  Do-by-loop is a loop in which a set of instructions  will execute at least one  Irrespective of the condition  It is written in C++, Java  And C languages  But  You can see here  And then the repetition of the loop's body  will depend on the condition passed"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 677.28,
+            "end": 697.28,
+            "text": " At the end of the while loop  If the condition is true  Then it will execute again  Okay?  How to emulate this in Python  I have told you to do it like this  Or put a condition  If your condition is not satisfying  Then break out of the loop  So we will use the break statement"
+        },
+        {
+            "number": "19",
+            "title": "break and continue in Python",
+            "start": 697.28,
+            "end": 715.28,
+            "text": " So here is an example  Everyone run it  And see it  Okay?  That's it for this video  If you haven't accessed the playlist yet  Then click on it now  And I will see you in the next video  I will see you next time"
+        }
+    ],
+    "text": " It's fun in this 100 days of code python series In today's video, I'll tell you why and when we use break and continue statements in python Whenever we use any loop, we sometimes want it to exit here In this case, we use break Sometimes we want to skip a particular iteration of a loop Then we use continue But it won't work that way Let's go to the computer screen and let's get started So guys, as I told you in the previous video, I'll tell you about break and continue Loops work in iteration by iteration You'll see one iteration executed first, then the next iteration will come Then the next iteration will come Sometimes you want to exit a loop on a particular iteration And sometimes you want to skip a particular iteration of a loop And continue with the next iteration So this is how we do it in break and continue statements Let's see how it works First of all, I'll open my main.vw file The best thing about raplet is that it's a smooth navigation And all the sides are open Now you can see here Break statement enables a program to skip over a part of the code The break statement terminates the very loop it lies within It breaks any loop it's in Now let's say I wrote for i in range 12 And I write print i here Let's say I write print 5xi So I'll write 5xi And then I'll write i And then I'll write i is equal to And then I'll write 5x1 And I'll write 5xi In fact, let's do i plus 1 or else it'll start from 0 Or if you want to take the multiplication table from 0 Then you can take it Now I've printed the multiplication table I should have removed this space And you can do i plus 1 Otherwise, it's not good Now let's say I want for some reason i is equal to 1 It works for 2 But after 10 it breaks Otherwise, I want to see it only up to here So I can put a condition here If i is equal to 10 Then what should I do? Break it Now do you know what this break statement will do? Break statement will say I'm telling you in a very basic language Break statement will say Leave this loop and go away What will it say? Everyone write in the comments below Break statement will say Leave this loop and go away Leave this loop and go away And here I'll print I'll write Leave this loop and go away Okay? I wrote it in a very basic Hindi But you must be understanding it Leave this loop and go away Okay? And here i is equal to 10 It broke But we executed i is equal to 10 It was 11 for 10 But if I put this thing up here So what will happen? i is equal to 0 for this thing i is equal to 1 for this thing i is equal to 2 for this thing i is equal to 3 for this thing What will it say for 3? 5 into 4 is equal to 5 into 4 which is 20 Now I made a mistake here Table is wrong because I didn't use brackets properly So what is it doing? First it's multiplying 5 from i And then it's adding 1 more to it Which is wrong Now it will be fine 5 Oops I made a mistake again I put the brackets wrong What am I doing? What happened to me today? Okay? Now it's fine Now the right table will come I know the table of 5 Trust me Okay? 5 into i is equal to 5 10, 15 All of this came up to 10 Then I left the loop and went away I wrote it Okay? So what is happening? i is equal to 10 will be like this Look when i is equal to 9 Then this thing will be printed Do you agree or not? Because when i is equal to 9 Then here 5 into 10 will be displayed Or not? Now as soon as i's value is 10 It will get a break statement Break means to leave the loop and go away Leave the loop and go away And it will leave the loop and go away So this is what happened This was a break statement Can I use this with a while loop? Absolutely Same thing will happen It will leave the loop and go away But What will happen in continue? Leave the iteration and go away Now you guys understand one thing I will tell you a very important thing It will tell you a break and continue statement Break means to leave the loop and go away And continue means to leave the iteration and go away Now leave the loop and go away And leave the iteration and go away There is a difference What is the difference? Let's see Now if I remove this here Okay? And write continue here Okay? And here I write In fact I Write this thing This one Okay Ctrl Y Ctrl Y Okay Now I write continue here And here I write in English I become a little professional here Skip the iteration Okay? Now what will happen? As soon as i value is 10 This iteration will skip Because this is a continue statement Continue means Whatever has been executed till here It will be done Nothing below this will be executed For i is equal to 10 Okay? And it will go back to the next value So see what happened here As soon as i is equal to Here It was 0 I will revert it again I remove i plus 1 I let i be This will be easy for you in understanding So see here For i in range 12 i value will be 0 I run it again If i value is 0 Then you will see 5 multiplied by 0 is equal to 0 Then if i value is 1 Then you will see this If i value is 2 Then you will see this For 3 For 4 5,6,7,8,9 But as soon as i value is 10 It will skip the iteration So what will happen? As soon as i value is 10 It will go into this loop It will see this Skip the iteration is written If I write this navel Then also there is no problem This will be executed Because this is above continue Whatever is on the continue statement Will be executed As soon as it saw continue It means Now for this value For this particular iteration Nothing below this will be executed Take the next value What was the next value? i is equal to 11 So it took the next value Okay? I hope you understood Continuous skip iteration And From break The loop Will be completely broken Okay? We say in programming Breaking out of the loop Means we come out of the loop Okay? I hope this thing will be clear to all of you Now here I have given examples And the third argument of range Is also written here Okay? So here you can see This example You will understand it very well So this was the break statement Similarly It is also written about continue statement Continue statement skips the rest of the loop statement And causes the next iteration To occur It jumps directly on the next iteration Okay? This is also a simple thing And as soon as you run this You will get to see this output So this was the break end statement Now I am coming back to the same thing Which I told you in day 18 That day 18 Do while loop emulates I am coming in that same wrapper I am coming Okay? In that wrapper I asked you a question And that was To emulate do while loop That was in day 18 Now what was in day 18 Emulate do while loop Now see how to emulate do while loop I told you that do while loop Will run once Irrespective of whether condition is true or not Whether condition is true Or false Your loop will run Okay? So what will happen is The next iteration will run If condition is true Otherwise it won't run So how to do while loop We can emulate an infinite while loop Okay? So this is what we will do I will comment this out for now I won't delete it because I have to give you the code I will write while true So while true is an infinite loop We saw this in the previous day After writing while true Condition is false Suppose I want to put Condition I% 100 Is equal to 0 It is checking If your i is divisible By 100 You will break it Otherwise you will print Let us say i Very simple So what I did I have to initialize i and i% I will also have to initialize i And I will write i is equal to i plus 1 Okay? So I wrote If i% 100 is equal to 0 It will break So I will run this If i is equal to 0 It will print from 0 to 99 Why? Because as i is equal to 100 It will break So for i is equal to 100 It will come out of the loop Okay? So first of all Whatever condition is True or false This loop will run After that Condition will be checked For 0, 1, 2, 3, 4 Finally when i is equal to 99 It will be 100 And we will come out of the loop This question is asked Emulate the do-by-loop If you are confused Then clearly tell me what is do-by-loop And read this You can do previous, next And as always If you want code Click on fork-rapple button Many people are confused About how to get the code Fork-rapple Then it will be yours Then you can do it easily You will see the page like this Okay? So I hope this is clear to everyone Let's read about do-by-loop And then we will conclude the video Do-by-loop is a loop in which a set of instructions will execute at least one Irrespective of the condition It is written in C++, Java And C languages But You can see here And then the repetition of the loop's body will depend on the condition passed At the end of the while loop If the condition is true Then it will execute again Okay? How to emulate this in Python I have told you to do it like this Or put a condition If your condition is not satisfying Then break out of the loop So we will use the break statement So here is an example Everyone run it And see it Okay? That's it for this video If you haven't accessed the playlist yet Then click on it now And I will see you in the next video I will see you next time"
+}

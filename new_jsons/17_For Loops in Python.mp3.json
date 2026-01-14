@@ -1,0 +1,264 @@
+{
+    "chunks": [
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 0.0,
+            "end": 21.16,
+            "text": " Sometimes we have to repeat some things in our life  For example, we cook daily  We do only one thing daily  Sometimes we have to do some work  Because we do it for a given client  For example, if your mom gives you work  Keep all these bottles filled with water in the fridge  So you will do work for every bottle  So we have to do some work in programming  We have to repeat it"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 21.16,
+            "end": 38.68,
+            "text": " For example, keep printing every number  1, 2, 3, 4  For all the natural numbers  And then natural numbers until 100  So if you do it one by one and sit down to print statements  Your program will be very long  And you will get tired of writing  Print 1, print 2, print 3, print 4, print 5  I am still tired of saying  So you guys will want to use loops"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 38.68,
+            "end": 66.96000000000001,
+            "text": " In today's video, I will give you an introduction of loops  And I will tell you about for loops  How for loops work in Python  The concept of looping makes Python programming very strong  And saves a lot of programmer time  How to go on the computer screen  And I will tell you  So this is the first time we are talking about loops  And I will tell you about loops first  What is loop?"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 66.96000000000001,
+            "end": 100.96,
+            "text": " After that we will talk about other things  So look, sometimes a programmer wants to execute a group of statements  A certain number of times  Okay, you know I told you that I want to print numbers from 1 to 20  You will say it's simple, what a childish question, Harry  Come on, I mean, you will say print 20 numbers  You will say print 1, print 2, print 3, print 3  Okay, you will work hard and print 20  I am not doing it, you can do it  You will work hard, it will be a little difficult"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 100.96,
+            "end": 120.96,
+            "text": " I will give you 5, it won't be a problem  You will work hard and print 20  You will do it up to 100, I know you will do it  But don't do it, wait a minute  Don't do it, don't do it, sit down  Wait a minute, listen to me  I am trying to keep some points  That you should be told to do it up to 20,000  Then what will you do?  Then it will be a problem"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 120.96,
+            "end": 145.96,
+            "text": " 20,000 is a big number  Okay, if I have said that you have to print 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11  All the way to 20,000  You may have a problem  And in this way loops are useful  Okay, if you are a little smart  Then you may use Excel, you may use Concat function  You may use some other tool  But you know what, all these tools behind the scenes use loops  What are loops?"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 145.96,
+            "end": 166.96,
+            "text": " Loops basically you give a command  That I want numbers from 1 to 20  And you get them from 1 to 20  So basically you are saying that I have to repeat this thing for each number  Okay, you understand it like this  Based on implementation loops are classified  In for loop and while loop  There are mainly two types of loops  For loop and while loop  Okay, we can also see nested loops"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 166.96,
+            "end": 184.96,
+            "text": " That is, we put wild in for, we put fold in while  We can do that  We entered in for, we put a while loop  And we put for  That will keep going, okay  There is no tension, we can do that  But we understand the basics of for loop  What does for loop do?  Can iterate over a sequence of I-treble objects in Python  What did you say?"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 184.96,
+            "end": 204.96,
+            "text": " I mean, first you talked about sequence  Now I understand what sequence is  I-treble objects in Python, what does that mean?  See, in Python there are some I-treble objects  Which we can loop  Like we can loop in the list  We can access every element of the list one by one  We can also loop the string  We can access every element of the list one by one  We have many more objects in Python"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 204.96,
+            "end": 224.96,
+            "text": " When we read more data types  I will tell you  We can access elements one by one  Here if I write  For, suppose  I in name  I actually copy this program  There is no point in typing  I will copy it  I wrote name is equal to abhishek"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 224.96,
+            "end": 244.96,
+            "text": " For I in name and I am printing I  And I put end is equal to this  By the way, if you are confused with this  I won't put this  I will get something like this  Abhishek  Now you see  What did it do?  It said for I in name  Every character of the name"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 244.96,
+            "end": 264.96,
+            "text": " Because name is a string  So for string it will be every character  For list it will be every element  Similarly for I-treble objects  It will be different  Here for I in name  I will be from A to K  Here for I in name is A  Here for I in name is B  Here for I in name is C"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 264.96,
+            "end": 284.96,
+            "text": " And here I can do  I can do anything with I  I will fix its indent  And this is indent  I have given space here  It means I am in for  If I put if I is equal to equal to  B, suppose I am doing something like this  I will enter by putting colal  And I am in for"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 284.96,
+            "end": 304.96,
+            "text": " If I am in for if  Now if I write print  This is something special  Suppose I want to write whenever  B comes, this is something special  So here it won't be for A  It will come after B  Because this condition matched  Obviously program doesn't make sense  I have written random thing"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 304.96,
+            "end": 324.96,
+            "text": " If I is equal to B, then print this  So it did it  You have to make sense, you have to make logic  Computer will do whatever you want  So this is for string  So we can iterate strings like this  What if this is a list  Now see here what is the example of a list  This is the example of a list  I am commenting this to God"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 324.96,
+            "end": 344.96,
+            "text": " So that your focus is here  We want to take all the colors one by one  I have written for x in colors  So this string will come one by one  Then this will come and then this will come in x value  And infact we will make our program more readable  So we will write color in colors  Whatever variable you are using  You have to use this variable here  Then you will get this color in for loop"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 344.96,
+            "end": 364.96,
+            "text": " Now if I run this  Obviously I will get red, green, blue  And yellow in output  This was very straightforward  But I can do anything with this color  Maybe I want to iterate color  Like red's red  Because color is a string  This was a list  Which had many strings"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 364.96,
+            "end": 384.96,
+            "text": " Now I say  I will fix its indent  Now indentation is in your hand  I have indented it with one space  With one tab  If I want I can indent it with one space  It's my wish  Now see here I have written print color  And after this  I have written for i in color"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 384.96,
+            "end": 404.96,
+            "text": " And I will write  If print i  So what will happen is  I will get all these values one by one  Just remember to take this value and this value separately  If you have taken this color  You can take this color and then use carry inside  If I run this  First red print then red  Then green then green"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 404.96,
+            "end": 424.96,
+            "text": " Blue then blue  Yellow then yellow  So you can iterate a list like this  If this was a tuple  If this was a dictionary key  We have many iterable objects  We will use for loop a lot  In fact I will say  Any big project  Use for loop"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 424.96,
+            "end": 444.96,
+            "text": " For loop is used a lot  I want to tell you this from my programming experience  Ok  Ok great  Now let's talk about range  Remember I told you 20,000  Ok remember that question  Ok fine  You have printed the colors in the list  How will the 20,000"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 444.96,
+            "end": 464.96,
+            "text": " Question be printed  Where we had to print characters  Numbers  How will that happen  Let's do it  I want to print  Before 20,000  Ok so what does range function do  I can write something like this  For k in range"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 464.96,
+            "end": 484.96,
+            "text": " I wrote for k in range  5 means it will go from 0 to 4  Ok range 5 means it will go from 0 to 4  Range 7 means it will go from 0 to 6  So remember this  If I run this then it will go from 0 to 4  By doing this I will get k's value from 0 to 4  But I want to print from 1 to 5  It doesn't matter  Print k plus 1"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 484.96,
+            "end": 504.96,
+            "text": " Print k plus 1  You will get from 1 to 5  Ok so this depends on your use case  There is no big rocket science  You can easily do plus 1  If you want from 2 to 6  Do plus 2  But not only that  You can also give your arguments  In range function"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 504.96,
+            "end": 524.96,
+            "text": " You can tell from where to start and where to end  I want to start from 1 and end at 9  So it will go from 1 to 8  It won't go to 9  Remember this  It is very important  From 1 to 9  Because I wrote k plus 1  I got confused  So k's value will go from 1 to 8"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 524.96,
+            "end": 546.96,
+            "text": " Ok  If you print k plus 1, k plus 2  Then obviously it will increase  For every value  And you will get from 2 to 10  Whatever you printed  So you can print between 2 numbers  I told you from 1 to 20,000  So I will write 20  20,000"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 546.96,
+            "end": 566.96,
+            "text": " I don't know if this program will increase  But still  Wish me luck  It will print from 1 to 20,000  Sorry 20,000  And it's done  If a person is typing  Print 1, print 2  How much time will it take  I want to tell you one more thing"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 566.96,
+            "end": 586.96,
+            "text": " This console is cleared  Around 18,962  So console is cleared  But our program is running  I wanted to tell you  In case you are wondering  Why is it starting from 18,663  It started from 1  But our console is getting cleared  If you want to see it"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 586.96,
+            "end": 606.96,
+            "text": " You will get to see it from 1  And the console will keep getting cleared  It went from 1 to 20,000  It didn't get cleared because  It goes up to n-1  It goes up to n-1  I hope it's clear  So understand  When we run a range function  With only one argument"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 606.96,
+            "end": 626.96,
+            "text": " Python will do this automatically  0 to 5  This is for your convenience  It has 3 parameters  One is start, one is stop  And one is step  What does step do?  I have given you a quiz  What is step argument?  You have to explore it"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 626.96,
+            "end": 646.96,
+            "text": " It will omit  Some values  How will it do?  Look at it from trial and error  Otherwise search it on internet  It's a simple thing  I want you to learn to explore it  When we run a range function  With one parameter  Python will make it 0 to 5"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 646.96,
+            "end": 666.96,
+            "text": " If we run with 2  It will go up to n-1  If we run with 3  You have to tell me  What will it do if we run with x, y, z  I'll run a random program  If I want to explore  I'll run a random program  I'll do 12  And write 1 or 2"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 666.96,
+            "end": 686.96,
+            "text": " And run it  When I run it  I had to comment it  Why didn't I comment it?  Now look  What if I make it 3?  If I had to comment it  I'll run it  Now look  I have commented it"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 686.96,
+            "end": 706.96,
+            "text": " 1, 4, 7, 10  Do you understand?  1, 4, 7, 10  You tell me  What is it?  For 2 it was 1, 3, 5, 7  Now tell me  What is it?  You tell me  What does it do?"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 706.96,
+            "end": 726.96,
+            "text": " You tell me  You'll tag me on code with harry  You'll tag me  And tell me  This is a task  You'll have to do it  You have to do this  And I want to answer it  On Instagram  Code with harry"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 726.96,
+            "end": 746.96,
+            "text": " Instagram handle  You'll tell me  You'll explain  You'll explain  1, 4, 7, 10  And you'll explain it in words  This is also an art  To explain in words  I hope you understood  And tag me on Instagram"
+        },
+        {
+            "number": "17",
+            "title": "For Loops in Python",
+            "start": 746.96,
+            "end": 762.96,
+            "text": " After solving this question  If you haven't accessed the playlist yet  Then do it  Because all the videos will be added  In the future  That's it for now  Thank you so much for watching this video  Till next time"
+        }
+    ],
+    "text": " Sometimes we have to repeat some things in our life For example, we cook daily We do only one thing daily Sometimes we have to do some work Because we do it for a given client For example, if your mom gives you work Keep all these bottles filled with water in the fridge So you will do work for every bottle So we have to do some work in programming We have to repeat it For example, keep printing every number 1, 2, 3, 4 For all the natural numbers And then natural numbers until 100 So if you do it one by one and sit down to print statements Your program will be very long And you will get tired of writing Print 1, print 2, print 3, print 4, print 5 I am still tired of saying So you guys will want to use loops In today's video, I will give you an introduction of loops And I will tell you about for loops How for loops work in Python The concept of looping makes Python programming very strong And saves a lot of programmer time How to go on the computer screen And I will tell you So this is the first time we are talking about loops And I will tell you about loops first What is loop? After that we will talk about other things So look, sometimes a programmer wants to execute a group of statements A certain number of times Okay, you know I told you that I want to print numbers from 1 to 20 You will say it's simple, what a childish question, Harry Come on, I mean, you will say print 20 numbers You will say print 1, print 2, print 3, print 3 Okay, you will work hard and print 20 I am not doing it, you can do it You will work hard, it will be a little difficult I will give you 5, it won't be a problem You will work hard and print 20 You will do it up to 100, I know you will do it But don't do it, wait a minute Don't do it, don't do it, sit down Wait a minute, listen to me I am trying to keep some points That you should be told to do it up to 20,000 Then what will you do? Then it will be a problem 20,000 is a big number Okay, if I have said that you have to print 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 All the way to 20,000 You may have a problem And in this way loops are useful Okay, if you are a little smart Then you may use Excel, you may use Concat function You may use some other tool But you know what, all these tools behind the scenes use loops What are loops? Loops basically you give a command That I want numbers from 1 to 20 And you get them from 1 to 20 So basically you are saying that I have to repeat this thing for each number Okay, you understand it like this Based on implementation loops are classified In for loop and while loop There are mainly two types of loops For loop and while loop Okay, we can also see nested loops That is, we put wild in for, we put fold in while We can do that We entered in for, we put a while loop And we put for That will keep going, okay There is no tension, we can do that But we understand the basics of for loop What does for loop do? Can iterate over a sequence of I-treble objects in Python What did you say? I mean, first you talked about sequence Now I understand what sequence is I-treble objects in Python, what does that mean? See, in Python there are some I-treble objects Which we can loop Like we can loop in the list We can access every element of the list one by one We can also loop the string We can access every element of the list one by one We have many more objects in Python When we read more data types I will tell you We can access elements one by one Here if I write For, suppose I in name I actually copy this program There is no point in typing I will copy it I wrote name is equal to abhishek For I in name and I am printing I And I put end is equal to this By the way, if you are confused with this I won't put this I will get something like this Abhishek Now you see What did it do? It said for I in name Every character of the name Because name is a string So for string it will be every character For list it will be every element Similarly for I-treble objects It will be different Here for I in name I will be from A to K Here for I in name is A Here for I in name is B Here for I in name is C And here I can do I can do anything with I I will fix its indent And this is indent I have given space here It means I am in for If I put if I is equal to equal to B, suppose I am doing something like this I will enter by putting colal And I am in for If I am in for if Now if I write print This is something special Suppose I want to write whenever B comes, this is something special So here it won't be for A It will come after B Because this condition matched Obviously program doesn't make sense I have written random thing If I is equal to B, then print this So it did it You have to make sense, you have to make logic Computer will do whatever you want So this is for string So we can iterate strings like this What if this is a list Now see here what is the example of a list This is the example of a list I am commenting this to God So that your focus is here We want to take all the colors one by one I have written for x in colors So this string will come one by one Then this will come and then this will come in x value And infact we will make our program more readable So we will write color in colors Whatever variable you are using You have to use this variable here Then you will get this color in for loop Now if I run this Obviously I will get red, green, blue And yellow in output This was very straightforward But I can do anything with this color Maybe I want to iterate color Like red's red Because color is a string This was a list Which had many strings Now I say I will fix its indent Now indentation is in your hand I have indented it with one space With one tab If I want I can indent it with one space It's my wish Now see here I have written print color And after this I have written for i in color And I will write If print i So what will happen is I will get all these values one by one Just remember to take this value and this value separately If you have taken this color You can take this color and then use carry inside If I run this First red print then red Then green then green Blue then blue Yellow then yellow So you can iterate a list like this If this was a tuple If this was a dictionary key We have many iterable objects We will use for loop a lot In fact I will say Any big project Use for loop For loop is used a lot I want to tell you this from my programming experience Ok Ok great Now let's talk about range Remember I told you 20,000 Ok remember that question Ok fine You have printed the colors in the list How will the 20,000 Question be printed Where we had to print characters Numbers How will that happen Let's do it I want to print Before 20,000 Ok so what does range function do I can write something like this For k in range I wrote for k in range 5 means it will go from 0 to 4 Ok range 5 means it will go from 0 to 4 Range 7 means it will go from 0 to 6 So remember this If I run this then it will go from 0 to 4 By doing this I will get k's value from 0 to 4 But I want to print from 1 to 5 It doesn't matter Print k plus 1 Print k plus 1 You will get from 1 to 5 Ok so this depends on your use case There is no big rocket science You can easily do plus 1 If you want from 2 to 6 Do plus 2 But not only that You can also give your arguments In range function You can tell from where to start and where to end I want to start from 1 and end at 9 So it will go from 1 to 8 It won't go to 9 Remember this It is very important From 1 to 9 Because I wrote k plus 1 I got confused So k's value will go from 1 to 8 Ok If you print k plus 1, k plus 2 Then obviously it will increase For every value And you will get from 2 to 10 Whatever you printed So you can print between 2 numbers I told you from 1 to 20,000 So I will write 20 20,000 I don't know if this program will increase But still Wish me luck It will print from 1 to 20,000 Sorry 20,000 And it's done If a person is typing Print 1, print 2 How much time will it take I want to tell you one more thing This console is cleared Around 18,962 So console is cleared But our program is running I wanted to tell you In case you are wondering Why is it starting from 18,663 It started from 1 But our console is getting cleared If you want to see it You will get to see it from 1 And the console will keep getting cleared It went from 1 to 20,000 It didn't get cleared because It goes up to n-1 It goes up to n-1 I hope it's clear So understand When we run a range function With only one argument Python will do this automatically 0 to 5 This is for your convenience It has 3 parameters One is start, one is stop And one is step What does step do? I have given you a quiz What is step argument? You have to explore it It will omit Some values How will it do? Look at it from trial and error Otherwise search it on internet It's a simple thing I want you to learn to explore it When we run a range function With one parameter Python will make it 0 to 5 If we run with 2 It will go up to n-1 If we run with 3 You have to tell me What will it do if we run with x, y, z I'll run a random program If I want to explore I'll run a random program I'll do 12 And write 1 or 2 And run it When I run it I had to comment it Why didn't I comment it? Now look What if I make it 3? If I had to comment it I'll run it Now look I have commented it 1, 4, 7, 10 Do you understand? 1, 4, 7, 10 You tell me What is it? For 2 it was 1, 3, 5, 7 Now tell me What is it? You tell me What does it do? You tell me You'll tag me on code with harry You'll tag me And tell me This is a task You'll have to do it You have to do this And I want to answer it On Instagram Code with harry Instagram handle You'll tell me You'll explain You'll explain 1, 4, 7, 10 And you'll explain it in words This is also an art To explain in words I hope you understood And tag me on Instagram After solving this question If you haven't accessed the playlist yet Then do it Because all the videos will be added In the future That's it for now Thank you so much for watching this video Till next time"
+}

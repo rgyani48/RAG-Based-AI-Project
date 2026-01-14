@@ -1,0 +1,10 @@
+Video Number: 14
+Title: "If Else Conditional Statements in Python"
+
+The speaker explains that indentation is used to define block of code, starting a new block. Without proper indentation, they mention that they got an error. They also explain that they won't call the space "indentation" when it's part of an else statement.
+
+Start Time: 316.42 seconds
+End Time: 336.42 seconds
+
+Start Time: 134.42 seconds
+End Time: 154.42 seconds

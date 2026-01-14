@@ -1,0 +1,124 @@
+{
+    "chunks": [
+        {
+            "number": "16",
+            "title": "Match Case Statements in Python",
+            "start": 0.0,
+            "end": 50.900000000000006,
+            "text": " If I want to know if you are a modern Python developer or not, then I will ask you about Match Case Statements first.  This is a new edition in Python which is 3.10 onwards.  And Match Case Statements make Python Programming very strong.  We will go to our computer screen and see what is the Match Case feature that was brought to improve Python.  Let's get started.  I have come to my computer screen and I have made a Rappel for Match Case.  As you can see, Match Case is a new edition in Python 3.10.  I want to tell you this.  If you use Python's default Rappel in the Rapplet as of now, as of recording this video,  obviously, the Python version will be updated with time in the Rapplet."
+        },
+        {
+            "number": "16",
+            "title": "Match Case Statements in Python",
+            "start": 50.900000000000006,
+            "end": 90.9,
+            "text": " But if you see the Python version in any of your Rappels,  I will run you in a shell in an old Rappel.  I will run a shell in Day 13's Rappel and show you Python 3.8.  But here we need Python 3.10.  So what you have to do is, I am just making a demo Rappel and I will make a bar here.  I will name it Python Demo.  If you search for Python 3.10, you should get Python 3.10.  You should get it.  It is using Python 3.10.  I will write Python 10 and write Demo here."
+        },
+        {
+            "number": "16",
+            "title": "Match Case Statements in Python",
+            "start": 90.9,
+            "end": 131.9,
+            "text": " I will make this Rappel public.  I have clicked on Create Rappel.  As you can see, as I made my Rappel, I will run this program.  It has a Python version written in it.  I have made a match case D16 program.  If you are in VS Code, you don't need to worry about this.  I wanted to tell you about this.  If I come here and write Python in my shell,  then Python 3.8.12 is here.  Now I will close this."
+        },
+        {
+            "number": "16",
+            "title": "Match Case Statements in Python",
+            "start": 131.9,
+            "end": 162.9,
+            "text": " We are using Python 3.10 in Day 16.  You can see here.  But I don't want to write this program.  I want to tell you about the match case statement.  If you are coming from C++ or Java,  then you will know that there are switch case statements.  What are switch case statements?  Basically, switch case statements mean that you have a variable.  You are matching that variable.  If the variable value is 17, then what to do?"
+        },
+        {
+            "number": "16",
+            "title": "Match Case Statements in Python",
+            "start": 162.9,
+            "end": 184.9,
+            "text": " Suppose you have 4 cases.  For example, you ask someone, do you want to vote?  Do you want to cast your vote?  There are 2 answers.  If he is casting his vote,  then you will ask him who he wants to vote for.  There are 4 options.  Option 1, option 2, option 3, option 4.  There is no option 5.  So, we work according to the options he chooses."
+        },
+        {
+            "number": "16",
+            "title": "Match Case Statements in Python",
+            "start": 184.9,
+            "end": 207.9,
+            "text": " I will show you an example program very quickly.  You will understand everything.  I don't want to read out all these things.  I want to show you the program first.  So that you know exactly.  You will understand everything.  So, here you can see x is equal to 4.  x is a variable that I want to match.  I said match x.  If x is 0, then print this."
+        },
+        {
+            "number": "16",
+            "title": "Match Case Statements in Python",
+            "start": 207.9,
+            "end": 227.9,
+            "text": " If case is 4, I will keep it simplified.  If case is 4, then print this.  Case is 4.  I am making the program simple.  If it is an underscore for a default case,  then we will do this.  I will delete it here.  I will delete it like this.  I will keep only one default case.  As soon as I run this program,"
+        },
+        {
+            "number": "16",
+            "title": "Match Case Statements in Python",
+            "start": 227.9,
+            "end": 251.9,
+            "text": " since x is equal to 4,  here case is 4.  Now I will write int input here.  I will write enter the value of x.  I will run it.  You will be asked to enter the value of x.  Suppose you wrote 5.  Now what I will do is,  if I write 5, it will go to the default case.  In fact, it printed 5."
+        },
+        {
+            "number": "16",
+            "title": "Match Case Statements in Python",
+            "start": 251.9,
+            "end": 276.9,
+            "text": " Because in the default case, we are printing x value.  If I run this and set value to 0,  then what will happen?  X is 0.  This case is matched.  So we can match cases like this.  There is one catch here,  which I would like to talk about.  If you are coming from a CC++ language,  then you should know that there is a break statement."
+        },
+        {
+            "number": "16",
+            "title": "Match Case Statements in Python",
+            "start": 276.9,
+            "end": 297.9,
+            "text": " And if you have matched any case in that case,  then you have to apply a break statement.  If you are coming from CC++,  then you will understand this.  And if you are not coming, then there is no tension.  If your Python is the first language,  which is also there in most of the people.  By any chance, you have learned in CC,  then you should remember that  there is no restriction to use a break statement."
+        },
+        {
+            "number": "16",
+            "title": "Match Case Statements in Python",
+            "start": 297.9,
+            "end": 322.9,
+            "text": " There is no restriction to use a break statement.  Suppose there are 4 cases, case 1, case 2, case 3, case 4.  If case 3 is matching, then case 4 will also match.  The code inside case 4 will also run.  If you have applied a break in case 3, then it will not happen.  There is nothing like this in Python.  So, whatever code matches, the code will run.  You should know this.  Now, here I will tell you some miscellaneous things.  Which you should know."
+        },
+        {
+            "number": "16",
+            "title": "Match Case Statements in Python",
+            "start": 322.9,
+            "end": 345.9,
+            "text": " So, here I have written to implement switch case like characteristics.  Very similar to FLS functionality, we use match case in Python.  If you are coming from CC++ or Java-like language,  you must have heard about this.  If this is your first language, then we will talk about it.  I have written this.  Our match statement will compare a given variable's value to different shapes.  Also referred to as pattern.  The main idea is to compare a variable with all the patterns.  So, these are all our patterns."
+        },
+        {
+            "number": "16",
+            "title": "Match Case Statements in Python",
+            "start": 345.9,
+            "end": 378.9,
+            "text": " 0, 4 and underscore default.  Now, here you can use if else also.  For example, I can take 4 cases of default case.  Or I can take 3.  I will write here that if x is not equal to 90,  then you have to print x.  And here I have to write is not 90.  I will write here is not 90.  And here I will write is not 80.  And here I will write if x is not equal to 80."
+        },
+        {
+            "number": "16",
+            "title": "Match Case Statements in Python",
+            "start": 378.9,
+            "end": 401.9,
+            "text": " And then I will do this by default.  Now, I will run this.  And I will write 56.  And I will enter.  So, you see here 56 is not 90.  Because if this case matches, then the other cases will not match.  Once any case matches, then it is satisfied.  Same here, you see x is not equal to 80.  Now, suppose x is 90.  I have done 90."
+        },
+        {
+            "number": "16",
+            "title": "Match Case Statements in Python",
+            "start": 401.9,
+            "end": 430.9,
+            "text": " So, it is obvious that this thing will not match.  It will match 80.  I have done 90.  90 is not 80.  This line is basically printed.  Keep in mind that the raple you are making should be of Python 3.10.  And in the future, the raplet's template will be updated.  To Python 3.10.  But until then, you have to use this template.  In case you are using the raplet, then this thing is not applicable for VS Code."
+        },
+        {
+            "number": "16",
+            "title": "Match Case Statements in Python",
+            "start": 430.9,
+            "end": 457.9,
+            "text": " Again, I am telling you.  If you have downloaded Python 3.10, then if you have installed your old Python, then you will have to update it.  I will tell you about Python.  I hope you are understanding everything.  You can run this program by default.  And you will also get to see this thing in this.  Now, here you see that the default case will only be matched if the above cases were not matched.  If any case does not match, then the default case will match.  This is a kind of else.  You have read the if-else."
+        },
+        {
+            "number": "16",
+            "title": "Match Case Statements in Python",
+            "start": 457.9,
+            "end": 485.9,
+            "text": " So, I hope you have understood everything.  And you are clear about everything.  That's it for this video.  If you have not yet accessed the playlist, then do it.  Thank you so much for watching this video.  And I will see you next time.  Bye."
+        }
+    ],
+    "text": " If I want to know if you are a modern Python developer or not, then I will ask you about Match Case Statements first. This is a new edition in Python which is 3.10 onwards. And Match Case Statements make Python Programming very strong. We will go to our computer screen and see what is the Match Case feature that was brought to improve Python. Let's get started. I have come to my computer screen and I have made a Rappel for Match Case. As you can see, Match Case is a new edition in Python 3.10. I want to tell you this. If you use Python's default Rappel in the Rapplet as of now, as of recording this video, obviously, the Python version will be updated with time in the Rapplet. But if you see the Python version in any of your Rappels, I will run you in a shell in an old Rappel. I will run a shell in Day 13's Rappel and show you Python 3.8. But here we need Python 3.10. So what you have to do is, I am just making a demo Rappel and I will make a bar here. I will name it Python Demo. If you search for Python 3.10, you should get Python 3.10. You should get it. It is using Python 3.10. I will write Python 10 and write Demo here. I will make this Rappel public. I have clicked on Create Rappel. As you can see, as I made my Rappel, I will run this program. It has a Python version written in it. I have made a match case D16 program. If you are in VS Code, you don't need to worry about this. I wanted to tell you about this. If I come here and write Python in my shell, then Python 3.8.12 is here. Now I will close this. We are using Python 3.10 in Day 16. You can see here. But I don't want to write this program. I want to tell you about the match case statement. If you are coming from C++ or Java, then you will know that there are switch case statements. What are switch case statements? Basically, switch case statements mean that you have a variable. You are matching that variable. If the variable value is 17, then what to do? Suppose you have 4 cases. For example, you ask someone, do you want to vote? Do you want to cast your vote? There are 2 answers. If he is casting his vote, then you will ask him who he wants to vote for. There are 4 options. Option 1, option 2, option 3, option 4. There is no option 5. So, we work according to the options he chooses. I will show you an example program very quickly. You will understand everything. I don't want to read out all these things. I want to show you the program first. So that you know exactly. You will understand everything. So, here you can see x is equal to 4. x is a variable that I want to match. I said match x. If x is 0, then print this. If case is 4, I will keep it simplified. If case is 4, then print this. Case is 4. I am making the program simple. If it is an underscore for a default case, then we will do this. I will delete it here. I will delete it like this. I will keep only one default case. As soon as I run this program, since x is equal to 4, here case is 4. Now I will write int input here. I will write enter the value of x. I will run it. You will be asked to enter the value of x. Suppose you wrote 5. Now what I will do is, if I write 5, it will go to the default case. In fact, it printed 5. Because in the default case, we are printing x value. If I run this and set value to 0, then what will happen? X is 0. This case is matched. So we can match cases like this. There is one catch here, which I would like to talk about. If you are coming from a CC++ language, then you should know that there is a break statement. And if you have matched any case in that case, then you have to apply a break statement. If you are coming from CC++, then you will understand this. And if you are not coming, then there is no tension. If your Python is the first language, which is also there in most of the people. By any chance, you have learned in CC, then you should remember that there is no restriction to use a break statement. There is no restriction to use a break statement. Suppose there are 4 cases, case 1, case 2, case 3, case 4. If case 3 is matching, then case 4 will also match. The code inside case 4 will also run. If you have applied a break in case 3, then it will not happen. There is nothing like this in Python. So, whatever code matches, the code will run. You should know this. Now, here I will tell you some miscellaneous things. Which you should know. So, here I have written to implement switch case like characteristics. Very similar to FLS functionality, we use match case in Python. If you are coming from CC++ or Java-like language, you must have heard about this. If this is your first language, then we will talk about it. I have written this. Our match statement will compare a given variable's value to different shapes. Also referred to as pattern. The main idea is to compare a variable with all the patterns. So, these are all our patterns. 0, 4 and underscore default. Now, here you can use if else also. For example, I can take 4 cases of default case. Or I can take 3. I will write here that if x is not equal to 90, then you have to print x. And here I have to write is not 90. I will write here is not 90. And here I will write is not 80. And here I will write if x is not equal to 80. And then I will do this by default. Now, I will run this. And I will write 56. And I will enter. So, you see here 56 is not 90. Because if this case matches, then the other cases will not match. Once any case matches, then it is satisfied. Same here, you see x is not equal to 80. Now, suppose x is 90. I have done 90. So, it is obvious that this thing will not match. It will match 80. I have done 90. 90 is not 80. This line is basically printed. Keep in mind that the raple you are making should be of Python 3.10. And in the future, the raplet's template will be updated. To Python 3.10. But until then, you have to use this template. In case you are using the raplet, then this thing is not applicable for VS Code. Again, I am telling you. If you have downloaded Python 3.10, then if you have installed your old Python, then you will have to update it. I will tell you about Python. I hope you are understanding everything. You can run this program by default. And you will also get to see this thing in this. Now, here you see that the default case will only be matched if the above cases were not matched. If any case does not match, then the default case will match. This is a kind of else. You have read the if-else. So, I hope you have understood everything. And you are clear about everything. That's it for this video. If you have not yet accessed the playlist, then do it. Thank you so much for watching this video. And I will see you next time. Bye."
+}

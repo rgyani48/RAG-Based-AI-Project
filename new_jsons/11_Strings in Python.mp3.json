@@ -1,0 +1,173 @@
+{
+    "chunks": [
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 0.0,
+            "end": 28.1,
+            "text": " You have come back to 100 days of code and I am also tired  and I will tell you about strings today  we have seen a lot of things about strings  it is a very special type of data  we can write our name, a poem or anything  we can write strings by closing it in double quotes  we have learnt this so far  in today's video, I will tell you about strings  and I will show you the different ways to make strings  so let's go to the computer screen without delay"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 28.1,
+            "end": 61.72,
+            "text": " let's get started  Music  I have come to the computer screen  and we will open the raplet  so I will open my rapels first  and then I will open my 0 to 0 Python codes  which is our rapel today  before that I would like to tell you  that many people are mentioning me on Instagram  on the 100 days of code challenge"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 61.72,
+            "end": 81.72,
+            "text": " I am re-mentioning everyone  I just want to tell you  in case you want to join me on Instagram  you can join and tag me  daily, day 5 done, day 6 done, day 7 done  it is fun and it increases my energy  today I will tell you about strings  and today we will get to know about strings  we have read about strings  we have seen that strings are a very interesting data type"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 81.72,
+            "end": 101.72,
+            "text": " but exactly how do we know about strings  we have seen that strings are a very interesting data type  but exactly how do we know about strings  we have seen that strings are a very interesting data type  but exactly how do we know about strings  so what happens is  if you close anything in Python in double quotes  it becomes a string  let's say I write here  name is equal to Harry in double quotes"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 101.72,
+            "end": 121.72,
+            "text": " so this becomes a string  let's say I write here  friend is equal to Rohan  so this becomes a string  if I write here  another friend is equal to Lovesh  so this becomes a string  so this can be combined  in single quotes  so it becomes a double quote"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 121.72,
+            "end": 141.72,
+            "text": " or single quote  and we can make both double quotes like  single quotes.  silmar Guillen cloth violence  single or double quotation married  seven a string string is a string  sequence of textual data  strings are used  even working on a filter  it is something really important"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 141.72,
+            "end": 170.72,
+            "text": " also I have given an example  you can copy and paste it  if name is equal to harry  and then run this code  then you will get output of hello harry  but here you can see that it does not matter  whether you enclose your strings in single or double quotes  output remains exactly same  sometimes user has to make double quotation marks  part of string"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 170.72,
+            "end": 200.72,
+            "text": " so user asked me to print this  he said i want to eat an apple  print this and show me  make a string and show me  you will say ok, if i make an apple string  and i write in double quotes  he wants to... or whatever it is  i will copy it  i will copy it and paste it  i will run this and show you"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 200.72,
+            "end": 230.72,
+            "text": " i think it will print  but here error is there  error is that you cannot put double quotes in double quotes  so we have seen escape sequence characters  we will use them to do our work  otherwise, if we do not do backslash double quotes  i will print apple here  if we do not want to do our work  we can enclose our string in single quotes  in this way"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 230.72,
+            "end": 260.72,
+            "text": " we can enclose our string in single quotes  and it will work  now i will tell you about multiline strings  if i want to make a string like this  like i want to make a string like this  hey, i am good  i am showing chat of someone  he said hi harry  hey, i am good, i want to eat an apple  here error is there"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 260.72,
+            "end": 290.72,
+            "text": " whenever python scans string literal  it will see  that the string started here  and it will search in this line  and if it does not find it, it will throw an error  here it is said that EOL  is scanning string literal  python is saying that i was scanning string literal  i wanted to see string literal ending  but i could not see it"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 290.72,
+            "end": 320.72,
+            "text": " so we solve this problem  with triple single quotes or triple double quotes  whenever we use triple single quotes  and we end here  in triple single quotes or triple double quotes  whenever i run this, you will see here  hello harry, he said hi harry  hey, i am good, you will see this string  simple thing  now why is this useful"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 320.72,
+            "end": 350.72,
+            "text": " because sometimes we have to write something like this  suppose i copy and paste this in print  suppose i say st is equal to this string  so i can make st with triple double quotes  so whatever you copy paste, if there is a new line  or whatever it is, it will handle it all  so it becomes very convenient  now i will erase this  you can see that i have erased the st string  it will be printed with triple double quotes"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 350.72,
+            "end": 380.72,
+            "text": " so this is how multiline string can be made  now we have made a string called apple  or we can work on the name  if i remove this print apple  and write something like this  and let it be hello harry  if i put a for loop here  or i want to tell you about indexing  if i write name 0, this string  harry is a sequence of characters"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 380.72,
+            "end": 410.72,
+            "text": " and these characters are on this position  0, 1, 2, 3, 4  so indexing index in most programming languages  starts from 0  this means that if you name 0  you will get h  if you name 0, you will get the first element  if you name 1, you will get the second element  so the counting starts from 0  if you count anything from 0, suppose you have 5 fingers"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 410.72,
+            "end": 440.72,
+            "text": " count these 5 fingers from 0  so index will be 4  index of first finger will be 0  it's easy, right?  if i run this, h will be printed  similarly if i print name 1  so here instead of name 1  a will be printed and after that  rry can be printed  so in python string is like an array of characters"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 441.72,
+            "end": 471.72,
+            "text": " i didn't say exactly that it's an array of characters  remember this  now what does array mean?  so let me tell you  how far can you go?  0, 1, 2, 3, 4  if you try to go upto 5  i know that if i try to print name 2, r will be printed  so will i be able to print name 5?  let me try"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 471.72,
+            "end": 501.72,
+            "text": " maybe something will happen  so here it's giving you index error  so you can see the errors  index error means  whatever object you are iterating  what happened?  the index you tried to access  there was nothing  so in every string manually  i will remove it"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 501.72,
+            "end": 531.72,
+            "text": " and i will also write that this throws an error  it will throw an error  because there is nothing on index 5  so i have written this  now i will print string of 5 characters  what about apple?  if i want to see all characters of apple  i can't run it  it has two problems  first i have to calculate its length"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 531.72,
+            "end": 561.72,
+            "text": " then i have to consider newline characters  isn't there any way that  it prints all characters of this string?  so the answer is yes  and that is for loop with strings  here if you see  you can use any code  let me show you  first i will do it for name  then i will get hary"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 561.72,
+            "end": 591.72,
+            "text": " but i will do one thing  i will put a print here  let's use a for loop  and then i will put a blackslash  and as i run it  it will print for loop and hary  now if i want to do the same thing  for string called apple  i can do the same thing for string called apple  and it has taken all characters"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 591.72,
+            "end": 621.72,
+            "text": " let's use a for loop h, e, space  set id  it has taken all characters  and printed them  i hope you understood how this for loop works  basically it is a character  and it is running  but we haven't studied about loops yet  what is loop?  some of you might be thinking that"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 621.72,
+            "end": 651.72,
+            "text": " you haven't studied about loop yet  so i will teach you about loop soon  for now, this is a black box  it helps us to print all characters  one by one  and you will understand it easier  if you are coming from another programming language  it will be easier for you to understand  because you already know what loops are  so that's it for now"
+        },
+        {
+            "number": "11",
+            "title": "Strings in Python",
+            "start": 651.72,
+            "end": 690.72,
+            "text": " i will tell you about string in upcoming videos  and we will learn how to do it  if you haven't yet  access python playlist  click here and bookmark  and save the playlist  that's it for now  thank you so much for watching this video  and i will see you next time  bye"
+        }
+    ],
+    "text": " You have come back to 100 days of code and I am also tired and I will tell you about strings today we have seen a lot of things about strings it is a very special type of data we can write our name, a poem or anything we can write strings by closing it in double quotes we have learnt this so far in today's video, I will tell you about strings and I will show you the different ways to make strings so let's go to the computer screen without delay let's get started Music I have come to the computer screen and we will open the raplet so I will open my rapels first and then I will open my 0 to 0 Python codes which is our rapel today before that I would like to tell you that many people are mentioning me on Instagram on the 100 days of code challenge I am re-mentioning everyone I just want to tell you in case you want to join me on Instagram you can join and tag me daily, day 5 done, day 6 done, day 7 done it is fun and it increases my energy today I will tell you about strings and today we will get to know about strings we have read about strings we have seen that strings are a very interesting data type but exactly how do we know about strings we have seen that strings are a very interesting data type but exactly how do we know about strings we have seen that strings are a very interesting data type but exactly how do we know about strings so what happens is if you close anything in Python in double quotes it becomes a string let's say I write here name is equal to Harry in double quotes so this becomes a string let's say I write here friend is equal to Rohan so this becomes a string if I write here another friend is equal to Lovesh so this becomes a string so this can be combined in single quotes so it becomes a double quote or single quote and we can make both double quotes like single quotes. silmar Guillen cloth violence single or double quotation married seven a string string is a string sequence of textual data strings are used even working on a filter it is something really important also I have given an example you can copy and paste it if name is equal to harry and then run this code then you will get output of hello harry but here you can see that it does not matter whether you enclose your strings in single or double quotes output remains exactly same sometimes user has to make double quotation marks part of string so user asked me to print this he said i want to eat an apple print this and show me make a string and show me you will say ok, if i make an apple string and i write in double quotes he wants to... or whatever it is i will copy it i will copy it and paste it i will run this and show you i think it will print but here error is there error is that you cannot put double quotes in double quotes so we have seen escape sequence characters we will use them to do our work otherwise, if we do not do backslash double quotes i will print apple here if we do not want to do our work we can enclose our string in single quotes in this way we can enclose our string in single quotes and it will work now i will tell you about multiline strings if i want to make a string like this like i want to make a string like this hey, i am good i am showing chat of someone he said hi harry hey, i am good, i want to eat an apple here error is there whenever python scans string literal it will see that the string started here and it will search in this line and if it does not find it, it will throw an error here it is said that EOL is scanning string literal python is saying that i was scanning string literal i wanted to see string literal ending but i could not see it so we solve this problem with triple single quotes or triple double quotes whenever we use triple single quotes and we end here in triple single quotes or triple double quotes whenever i run this, you will see here hello harry, he said hi harry hey, i am good, you will see this string simple thing now why is this useful because sometimes we have to write something like this suppose i copy and paste this in print suppose i say st is equal to this string so i can make st with triple double quotes so whatever you copy paste, if there is a new line or whatever it is, it will handle it all so it becomes very convenient now i will erase this you can see that i have erased the st string it will be printed with triple double quotes so this is how multiline string can be made now we have made a string called apple or we can work on the name if i remove this print apple and write something like this and let it be hello harry if i put a for loop here or i want to tell you about indexing if i write name 0, this string harry is a sequence of characters and these characters are on this position 0, 1, 2, 3, 4 so indexing index in most programming languages starts from 0 this means that if you name 0 you will get h if you name 0, you will get the first element if you name 1, you will get the second element so the counting starts from 0 if you count anything from 0, suppose you have 5 fingers count these 5 fingers from 0 so index will be 4 index of first finger will be 0 it's easy, right? if i run this, h will be printed similarly if i print name 1 so here instead of name 1 a will be printed and after that rry can be printed so in python string is like an array of characters i didn't say exactly that it's an array of characters remember this now what does array mean? so let me tell you how far can you go? 0, 1, 2, 3, 4 if you try to go upto 5 i know that if i try to print name 2, r will be printed so will i be able to print name 5? let me try maybe something will happen so here it's giving you index error so you can see the errors index error means whatever object you are iterating what happened? the index you tried to access there was nothing so in every string manually i will remove it and i will also write that this throws an error it will throw an error because there is nothing on index 5 so i have written this now i will print string of 5 characters what about apple? if i want to see all characters of apple i can't run it it has two problems first i have to calculate its length then i have to consider newline characters isn't there any way that it prints all characters of this string? so the answer is yes and that is for loop with strings here if you see you can use any code let me show you first i will do it for name then i will get hary but i will do one thing i will put a print here let's use a for loop and then i will put a blackslash and as i run it it will print for loop and hary now if i want to do the same thing for string called apple i can do the same thing for string called apple and it has taken all characters let's use a for loop h, e, space set id it has taken all characters and printed them i hope you understood how this for loop works basically it is a character and it is running but we haven't studied about loops yet what is loop? some of you might be thinking that you haven't studied about loop yet so i will teach you about loop soon for now, this is a black box it helps us to print all characters one by one and you will understand it easier if you are coming from another programming language it will be easier for you to understand because you already know what loops are so that's it for now i will tell you about string in upcoming videos and we will learn how to do it if you haven't yet access python playlist click here and bookmark and save the playlist that's it for now thank you so much for watching this video and i will see you next time bye"
+}

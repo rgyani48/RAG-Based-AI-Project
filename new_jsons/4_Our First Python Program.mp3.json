@@ -1,0 +1,145 @@
+{
+    "chunks": [
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 0.0,
+            "end": 37.6,
+            "text": " Guys, welcome to 100 days of code  In today's video, we will write our first Python program  because this is going to be a Python program  in which we will understand each line  we will have an understanding of what is happening in our Python program  and we are going to write it from scratch  in the upcoming videos, we will write very dangerous Python programs from scratch  but this is going to be our first program  let's go to the computer screen and let's get started  Music"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 37.6,
+            "end": 62.56,
+            "text": " So, I am here in my day 4's Apple  and today we are going to write our first program  we have already written our first program  in fact, we have written many programs  but this is going to be a program  in which I am going to write character by character, word by word from scratch  so, it feels different  so, what you guys should do first is to write print  now, what happens in print Python programming?  print is a function"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 62.56,
+            "end": 90.16,
+            "text": " function is used to perform tasks  print is a function to invoke any function  we use this parenthesis like this  as you can see, after writing P R I N T  I have opened a parenthesis here  and after that I can close it like this  and whatever I write in this, I will get it printed  suppose I write 7 here  so, I will get 7 print docker here  but you know what we will do?"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 90.16,
+            "end": 109.12,
+            "text": " we will write hello word  and you must have heard about hello word  in Python programming or any programming language  when any code is written  then the first program is written as hello word  now, you guys see here  as soon as I wrote print hello word  a red line appeared here  what is this invalid syntax?  let's run it and see"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 109.12,
+            "end": 132.0,
+            "text": " what is this? from the initial error?  yes, from the initial error  we will learn only when we eat the docker  so, here I wrote print hello word  I got an error  do you know why this error came?  when you use print in Python  then you have to give it a valid object  hello word is not a valid object in Python's eyes  Python says hello word is of no use to me"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 132.0,
+            "end": 149.04000000000002,
+            "text": " yes, but if you enclose it in a double quote  then Python programming knows  that you are talking about a string  hello word is a string  and let's run it and see  and our first program is written  hello word is visible here  you guys see the output  hello word is visible here  clap your hands"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 149.04000000000002,
+            "end": 166.88000000000002,
+            "text": " write congratulations in the comments  for me, this is the first program  which we have assembled character by character  very good  so far so good  if I write print here  and then I write 5  and then I run it  then first I will get hello word  then I will get 5"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 166.88000000000002,
+            "end": 194.72,
+            "text": " we ran Python in terminal  we saw that when I write Python 3 in terminal  and then I write print hello word  then I get everything manually line by line  I have to do everything manually  type one by one  you see first I typed hello word  then I typed print 5  so will I type everything one by one?  no, I don't need to type one by one"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 194.72,
+            "end": 213.60000000000002,
+            "text": " I can make a script  that's why I made this script  which is main.py  script means line by line execution  of our code  if I type hello word first  then I will get that  then print 5 will execute  and as I write print by  like this"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 213.60000000000002,
+            "end": 231.44,
+            "text": " and then I will run it  so I will get hello word first  then 5  then by  because the script is executing line by line  now we don't have to know how print is written  if you want to know  what are the uses of print  so this applet is telling you  as I took my mouse here"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 231.44,
+            "end": 248.48,
+            "text": " it is telling me to give values  of objects  you can also give multiple values by typing comma  like this  like I typed hello word comma 7  then hello word  and then 7  then next statement is executed  then next one is executed  and line by line our script will be executed"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 248.48,
+            "end": 270.71999999999997,
+            "text": " can we only print this script  from python programming language?  no, we can't only print  we can do many things  and this is the speciality of this course  it is going to tell you what we will do  we are starting our first python program  we are understanding the script  and when we execute a command  we give line by line to python interpreter"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 270.71999999999997,
+            "end": 291.36,
+            "text": " anything  in rapel, it is called rapel  when we write python 3  it is called rapel  it is a read evaluate print loop  I will give it 8 plus 9  so it will write 17  but after that I will have to write something else  and I will get the output  ideally we don't want to do this"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 291.36,
+            "end": 313.36,
+            "text": " ideally we want to process sequence of instructions  from python  we want to tell python  do this first  then execute this  then do this  and suppose I bought 10 rupees  for a kilo of okra  and I bought 5 kilos  or suppose I bought 17 rupees"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 313.36,
+            "end": 334.0,
+            "text": " for a kilo of okra  and I bought 13 kilos  and I bought 13 kilos  so how much is it  python will tell you  you can do some computations in print  for multiplication you have to write star  don't write x by mistake  you have to write star for divide  this one, plus and minus"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 334.0,
+            "end": 353.2,
+            "text": " these are simple things  so you can try it  but here it is written 221 rupees  with which I bought vegetables  so python will do some computations  and give you  in coming videos we will learn more things  so stay tuned  I want to tell you  for whom this course is not for"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 353.2,
+            "end": 373.2,
+            "text": " if you can't be consistent daily  or if you want to do things in short cut  then this course is not for you  because this course requires  consistency, demands that you practice  as you are watching videos  and spend your time  and complete 100 days of code challenge  you have to go till 100 days  keep giving your attendance"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 373.2,
+            "end": 393.2,
+            "text": " in comments that I am present  if you want to learn  in short time  without practicing  then this course is not for you  because it demands that you practice  you have to take stairs for success  and these are stairs  and you have to climb  these stairs with me for 100 days"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 393.2,
+            "end": 413.2,
+            "text": " and trust me it will be worth it at the end  I will tell you  those things from my years of experience  which took me a lot of time  and in coming videos we will do  we will write a lot of code  over the next few videos  and infact over the next  a lot of videos because we will do this  for 100 days"
+        },
+        {
+            "number": "4",
+            "title": "Our First Python Program",
+            "start": 413.2,
+            "end": 435.2,
+            "text": " that's it for now  if you haven't access the playlist  then do it  bookmark it and save it  that's it for now  thank you so much for watching this video  and I will see you next time  BYE"
+        }
+    ],
+    "text": " Guys, welcome to 100 days of code In today's video, we will write our first Python program because this is going to be a Python program in which we will understand each line we will have an understanding of what is happening in our Python program and we are going to write it from scratch in the upcoming videos, we will write very dangerous Python programs from scratch but this is going to be our first program let's go to the computer screen and let's get started Music So, I am here in my day 4's Apple and today we are going to write our first program we have already written our first program in fact, we have written many programs but this is going to be a program in which I am going to write character by character, word by word from scratch so, it feels different so, what you guys should do first is to write print now, what happens in print Python programming? print is a function function is used to perform tasks print is a function to invoke any function we use this parenthesis like this as you can see, after writing P R I N T I have opened a parenthesis here and after that I can close it like this and whatever I write in this, I will get it printed suppose I write 7 here so, I will get 7 print docker here but you know what we will do? we will write hello word and you must have heard about hello word in Python programming or any programming language when any code is written then the first program is written as hello word now, you guys see here as soon as I wrote print hello word a red line appeared here what is this invalid syntax? let's run it and see what is this? from the initial error? yes, from the initial error we will learn only when we eat the docker so, here I wrote print hello word I got an error do you know why this error came? when you use print in Python then you have to give it a valid object hello word is not a valid object in Python's eyes Python says hello word is of no use to me yes, but if you enclose it in a double quote then Python programming knows that you are talking about a string hello word is a string and let's run it and see and our first program is written hello word is visible here you guys see the output hello word is visible here clap your hands write congratulations in the comments for me, this is the first program which we have assembled character by character very good so far so good if I write print here and then I write 5 and then I run it then first I will get hello word then I will get 5 we ran Python in terminal we saw that when I write Python 3 in terminal and then I write print hello word then I get everything manually line by line I have to do everything manually type one by one you see first I typed hello word then I typed print 5 so will I type everything one by one? no, I don't need to type one by one I can make a script that's why I made this script which is main.py script means line by line execution of our code if I type hello word first then I will get that then print 5 will execute and as I write print by like this and then I will run it so I will get hello word first then 5 then by because the script is executing line by line now we don't have to know how print is written if you want to know what are the uses of print so this applet is telling you as I took my mouse here it is telling me to give values of objects you can also give multiple values by typing comma like this like I typed hello word comma 7 then hello word and then 7 then next statement is executed then next one is executed and line by line our script will be executed can we only print this script from python programming language? no, we can't only print we can do many things and this is the speciality of this course it is going to tell you what we will do we are starting our first python program we are understanding the script and when we execute a command we give line by line to python interpreter anything in rapel, it is called rapel when we write python 3 it is called rapel it is a read evaluate print loop I will give it 8 plus 9 so it will write 17 but after that I will have to write something else and I will get the output ideally we don't want to do this ideally we want to process sequence of instructions from python we want to tell python do this first then execute this then do this and suppose I bought 10 rupees for a kilo of okra and I bought 5 kilos or suppose I bought 17 rupees for a kilo of okra and I bought 13 kilos and I bought 13 kilos so how much is it python will tell you you can do some computations in print for multiplication you have to write star don't write x by mistake you have to write star for divide this one, plus and minus these are simple things so you can try it but here it is written 221 rupees with which I bought vegetables so python will do some computations and give you in coming videos we will learn more things so stay tuned I want to tell you for whom this course is not for if you can't be consistent daily or if you want to do things in short cut then this course is not for you because this course requires consistency, demands that you practice as you are watching videos and spend your time and complete 100 days of code challenge you have to go till 100 days keep giving your attendance in comments that I am present if you want to learn in short time without practicing then this course is not for you because it demands that you practice you have to take stairs for success and these are stairs and you have to climb these stairs with me for 100 days and trust me it will be worth it at the end I will tell you those things from my years of experience which took me a lot of time and in coming videos we will do we will write a lot of code over the next few videos and infact over the next a lot of videos because we will do this for 100 days that's it for now if you haven't access the playlist then do it bookmark it and save it that's it for now thank you so much for watching this video and I will see you next time BYE"
+}

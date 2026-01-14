@@ -1,0 +1,369 @@
+{
+    "chunks": [
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 0.0,
+            "end": 40.0,
+            "text": " Welcome to 100 days of code  In today's video, we will see comments, escape sequence characters and print statement  Whenever we do coding in Python programming language or any other language  Sometimes we want to leave some text in that program which is not executed  Whatever we write in our program, Python interpreter executes it  But sometimes we want to write some lines in our program which are not executed  For example, if I am writing a program  So after 6 months, I might forget what is happening in that program  So for me, it will be natural to write some lines in my program  I want to add some lines which will tell future Harry about his program"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 40.0,
+            "end": 84.0,
+            "text": " Or if I am working with my friend Shivam or with my friend Rohan  So I have to tell them what I am doing in the program  How my program is working  I will use this in this program  So let's see the escape sequence characters and print statement of comments  Let's go to the computer screen and let's get started  So what I will do here is  I will open my main.py file here  So I am going to files and I will open main.py here as always  And here you can see my main.py output"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 84.0,
+            "end": 120.0,
+            "text": " So if I write here print hey I am a good boy  So there is no doubt that I am a good boy  So here it will be printed  In fact, in the print statement, double quotes, whatever you will give  You will get to see it here  So here I got to see it  And here you can see that if I write here hey I am a good boy  So suppose I type enter here  And this viewer is also a good boy  So if I run this here"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 120.0,
+            "end": 143.0,
+            "text": " So what is this red line I am getting to see  This is a sign of danger  What kind of error is this  UL while scanning string literal  Now I will tell you what it means  Python is basically saying that you wrote print here and started double quotes  But I didn't like the enter here  I didn't like it  So you will say what should I do  I want a new line after the boy"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 143.0,
+            "end": 173.0,
+            "text": " Python says to you that you want a new line  So you use escape sequence characters  Or you have to put backslash n like this  And you don't have to hit this new line literally  Just write backslash n and python will take care of it  So you will say backslash n is fine  I am a good boy  You will run the code like this  I am a good boy and this viewer is also a good boy  And yesterday it came in the new line"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 173.0,
+            "end": 200.0,
+            "text": " So what was this backslash n  This was an escape sequence character  I will talk about this today  And I will tell you what are these escape sequence characters  And what are the other escape sequence characters  But before that I would like to tell you what are the comments  Suppose I am working on a code base  I am making codewitharry.com with you  And we are making that website with Zoro Shor  Both of us are working on it"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 200.0,
+            "end": 224.0,
+            "text": " Suppose I want to tell you that  A new design is going to come on the codewitharry.com homepage  And I will bring it after two days  And I am going to comment that don't change this design  Don't remove this line  I want to write you  Hey Harry  Please don't remove this line  Suppose I want to say that  Don't remove this line"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 224.0,
+            "end": 246.0,
+            "text": " I am working on it  I want to keep this line in code base  But you can see that python devtan is angry  Nagraj is saying that what is going on  Where did this invalid syntax come from  I think it is print  I think there are many other syntax  But this hey Harry please don't remove this line  Python says this to us  So if we run this"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 246.0,
+            "end": 266.0,
+            "text": " We will see the error  And you will also know what is this  But I still want to keep this line  Please  Python says ok don't cry like kids  Don't cry like kids  I will tell you how to keep it  Python says that I have a comment  Comment means you can keep any text  I don't care about that"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 266.0,
+            "end": 286.0,
+            "text": " You will say wow  Python you are so good  I am so good  What should I do  Python says you can put a character like this  And this will become a comment  And what will become of this  This will become a comment  And after this if you mark any line  First of all it is replying for you"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 286.0,
+            "end": 306.0,
+            "text": " Syntax highlighting  You will write in any id  Syntax highlighting  In this case this comment is showing in green  And here this syntax highlighting is working  I have written print and it is showing in yellow  And here it is showing in orange  And here I can see brackets  In different color  Error is showing in red"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 306.0,
+            "end": 326.0,
+            "text": " So this is syntax highlighting  Which is showing in any id  Hey Harry please don't remove this line  Let's run it  And our program is running  I can write some text in my program  I can put some information  Like I want to mark  That this program's author is Harry  And I want to mark"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 326.0,
+            "end": 346.0,
+            "text": " I want to mark  That this course  Is 100 days of code  Ok  I want to write this  So I can write  Now I will tell you a secret  What is that secret  You can select multiple lines  And control"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 346.0,
+            "end": 366.0,
+            "text": " Or command if you are in mac  Control plus forward slash  You can press this  You can comment or uncomment any code  So whenever I show you  How to comment many lines  Don't ask me how I did it  Because I did it with control plus forward slash  Ok  Control plus forward slash"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 366.0,
+            "end": 386.0,
+            "text": " You can use this  Ok  To any one line or multiple lines  What happened to Siri  Siri no I am not talking to you  So here I was telling you  These lines  You can mark them  Or you can uncomment them  Ok"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 386.0,
+            "end": 406.0,
+            "text": " So here I have written  That a comment is a part of  Coding file that the programmer  Does not want to execute  Rather the programmer uses it to  Either explain a block of code or to avoid  The execution of a specific part of code while testing  Understand this  This means that  Suppose I write a comment here"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 406.0,
+            "end": 426.0,
+            "text": " Suppose I write code only  Suppose I want to write this too  Hello world  Ok  Suppose I show my boss  I tell him that I wrote this  And he says that this is very good  But I don't like this  Let's remove hello world  I will select control plus forward slash"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 426.0,
+            "end": 446.0,
+            "text": " And I can remove this code  Now suppose  My boss asks  What is going on  Why did you remove hello world  I can do this again  And hello world will come again  So this is how  Hello world can be uncommented  Ok, so this is what I have written"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 446.0,
+            "end": 466.0,
+            "text": " You have given an example  You don't need to write code  Copy and paste  And run it  As you will do  This is a single line comment  You won't see the error  You will see the print statement  I have given another example  You can write a comment after a line"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 466.0,
+            "end": 486.0,
+            "text": " Suppose I write  I am pasting it  And I do it like this  I have written print  And what can I do  I removed this  I should have put a bracket  Now as soon as I write print  And then hello world  And then I can write"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 486.0,
+            "end": 506.0,
+            "text": " Any comment I want  Ok, so my code will be executed  And as soon as it gets pound symbol  It will say ok, I understood  If I don't want to execute  I will ignore it  So Python interpreter will ignore  Printing hello world  What happens if it doesn't happen  Obviously there will be an error"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 506.0,
+            "end": 526.0,
+            "text": " You know it too  What will happen is syntax error  It will be said what is this  Print hello world is ok  But what is this  I didn't like it  Ok, so you can see  As soon as  I put pound symbol here  And after this"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 526.0,
+            "end": 546.0,
+            "text": " I will run it, it will work  Ok, you can see it worked  Now see here what I can do  I can comment out the code  I have already told you  Now I want to tell you one more thing  How to write multi-line comments  Now I will tell you the story of multi-line comments  Suppose someone told me  Let's take this example"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 546.0,
+            "end": 566.0,
+            "text": " I will uncomment it  Suppose someone told me to uncomment these 3 lines  I have 2 ways  Now because I am living in modern world  I have IDE  I have replete  I have modern IDE  So I will select and control forward slash  This shortcut is provided by replete  VS code"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 566.0,
+            "end": 586.0,
+            "text": " By modern IDE  Which helps you to comment or uncomment  But if I couldn't do this  What would I do  I would put triple single quotes for convenience  And whatever I write in it  I am pressing alt and down arrow  To move the line  So you can learn this shortcut  All the shortcuts of VS code work"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 586.0,
+            "end": 606.0,
+            "text": " In replete, you won't face any problem  And if you want to learn  The shortcuts of VS code  You can search on google  I have a video of VS code  We will focus on python  So if I enclose anything in triple single quotes  It will become multi-line comment  What was written before  Was not multi-line comment"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 606.0,
+            "end": 626.0,
+            "text": " It was multi-line comment of python  So I wrote that  You can use pound symbol to put multi-line comment  But this way  Triple single quotes  Or triple double quotes  I will tell you this  Triple single quotes program works  But triple double quotes program also works  I have put triple double quotes"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 626.0,
+            "end": 646.0,
+            "text": " And I will press shift and  Control X, Control V  And will run  And it will work  See, it works  Very good  It is fun  Now we can comment and uncomment  Anything  If I have written any line"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 646.0,
+            "end": 666.0,
+            "text": " I will select them  And press control or command plus forward slash  So I can use  To comment on this shortcut  Ok, I hope you  Understood this  Now let's talk about escape sequence  characters  You have to insert characters  In a string"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 666.0,
+            "end": 686.0,
+            "text": " For example, here it is written  Hey I am a good boy  And after that I have to insert  Newline character  So how will I do that  I will comment this  So that you can see  Only this print statement output  You understood why I did this  So that you can focus on this print statement"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 686.0,
+            "end": 706.0,
+            "text": " Hey I am a good boy and this  Viewer is also a good boy slash girl  Now see here  This tutorial I have written  What I have written here  To insert characters that cannot directly be  Used in a string we use escape sequence  Character, one thing is for sure  That a character that cannot be directly used  In a string like we use escape sequence"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 706.0,
+            "end": 726.0,
+            "text": " Character  For example, if I have entered  Newline character literally  Then it will be an error  Because python will not be able to parse this  If you have entered newline in a string  Then we insert newline character  Backslash plus n  It looks like two characters but it is one  This is called escape sequence"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 726.0,
+            "end": 746.0,
+            "text": " Backslash n is a character  Which is a newline character  It is an escape sequence character  Which you can insert in a string anytime  So you will get to see a newline  So if I run this now  Then Hey I am a good boy will be in a newline  What about I  I want to enclose Hey I am a good boy  In double code"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 746.0,
+            "end": 766.0,
+            "text": " This should work right?  What is the problem in this?  If you think like this  Then you see this red line  Rapplet has indicated  It is ringing the bell of danger  It is telling us not to run this  And if you have done it  Then you will see an error  Invalid syntax"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 766.0,
+            "end": 786.0,
+            "text": " You will say what is the problem in this  Do you know the problem in this  When you started print statement  And then started your string with double code  And you will say that this string is starting here  Is it ending here  Now you know that this is not ending here  It is ending here  But our Python interpreter gets confused  He says that you have put double code here"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 786.0,
+            "end": 806.0,
+            "text": " And you have put double code here again  It means it is ending here  Ok it is ending here  Then what is this? This is invalid syntax for Python  Because if this double code is making a string  From here to here  Then what is this good boy after this  So you will get to see an error  We don't use double code character  We use backslash double code"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 806.0,
+            "end": 826.0,
+            "text": " Which is a double code escape sequence  Which is a double code escape sequence  So this is one character  This is one character  Now I will run this  So this is only double code  Hey I am a good boy  It is coming in double code  Did you see backslash here? No  But I used backslash"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 826.0,
+            "end": 846.0,
+            "text": " Why? Because I wanted to use backslash double code  Which is one character  It looks like two characters  But it is one character  Backslash double code which produces a single double code in output  What happens?  An escape sequence character  An escape sequence character is a backslash  Followed by the character you want to insert  An example of a character"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 846.0,
+            "end": 866.0,
+            "text": " That cannot be directly used as string  I have given here  If the string in your print  Is made in single code  Then you cannot use single code  Do you understand?  We will discuss this in detail in the strings chapter  But if I insert it in single code  I cannot use single code  I have to use backslash single code"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 866.0,
+            "end": 886.0,
+            "text": " See the error is there  I will use backslash single code  So this will be a single code  After Hey I am  I can insert single code in strings  So this was our escape sequence character  I hope you understood  Now I want to tell you  About print statement  And some other things"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 886.0,
+            "end": 906.0,
+            "text": " First thing I want to tell you  That in print you can give multiple values  Not just one  Like here I can give  Hey, 6 and 7  If I run all these values  Then I will get to see all three  Hey, 6 and 7  As you can see in your computer screen  After this"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 906.0,
+            "end": 926.0,
+            "text": " Another parameter is separator  If I insert this character  And run it  Then you will get to see  This will get separated  From tilde character  As you can see here  After Hey, tilde comes  And then another tilde  So if you want to join"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 926.0,
+            "end": 946.0,
+            "text": " You can do this  Like I did just now  So you can do this  After this another parameter is  End is equal to  Suppose I write double 0, 9 instead of end is equal to  So what does it mean?  It means  I will write the next print statement  And suppose I write print Harry"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 946.0,
+            "end": 966.0,
+            "text": " And I run it  So you can see  Hey, 6 and 7  After that the next print statement  Before that 0, 0, 9  Ideally we write  End is equal to  Suppose we write 0, 0, 9 backslash n  We can also write  End is equal to null"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 966.0,
+            "end": 986.0,
+            "text": " By default it is backslash n  We can also write end is equal to null  Now here I put 0, 0, 9 backslash n  So whenever I run the next print statement  0, 0, 9 backslash n  Will get printed in this print statement  What is the difference between  Sep and end?  Sep means  In one print statement"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 986.0,
+            "end": 1006.0,
+            "text": " You have given multiple values  What will they be separated from?  The default separator is  Space  Then what does end mean?  Specify what to print at the end  What to print at the end of the print statement  You can write anything here  It will get printed  By default it is a new line"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 1006.0,
+            "end": 1026.0,
+            "text": " If you want to override this behavior  That you go from one print to another  There should not be a new line  Like I ran this print statement  After that a new line gets printed automatically  After that a new line gets printed automatically  If I don't put end is equal to this  But I have put end is equal to 0, 0, 9  Backslash n  So here"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 1026.0,
+            "end": 1046.0,
+            "text": " After this print statement  It will get printed  Sep is a separator  You have given multiple values in one print  So what will they be separated from?  Now there is another argument  File  And keep this in mind  I wrote this because I want you to know  That you can write print statements on file"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 1046.0,
+            "end": 1066.0,
+            "text": " An object with a write method  Default is sys.stdout  It will write on stdout  It will show you where ever you are running  We will talk about this argument later  I will come to this in detail  In upcoming videos  As we progress in this course  Here I have written one more thing  Parameters 2 and 4 are optional"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 1066.0,
+            "end": 1088.0,
+            "text": " 2 and 4 parameters are optional  Means you don't need to put separator, end  And all these things  You don't need to write file  Without this your print statement works  Like we saw where we put separator  Neither we put end  Neither we gave multiple values  But it will work even if you give multiple values  I hope you are enjoying"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 1088.0,
+            "end": 1108.0,
+            "text": " If you haven't accessed this code yet  Then do it  Everyone do bookmark the playlist  Because all the videos will be added in that playlist  Click here and bookmark the playlist  And click here and save it  That's it for this video  Thank you so much guys  For watching this video  And I will see you next time"
+        },
+        {
+            "number": "5",
+            "title": "Comments, Escape Sequences & Print Statement",
+            "start": 1112.0,
+            "end": 1114.0,
+            "text": " Thank you"
+        }
+    ],
+    "text": " Welcome to 100 days of code In today's video, we will see comments, escape sequence characters and print statement Whenever we do coding in Python programming language or any other language Sometimes we want to leave some text in that program which is not executed Whatever we write in our program, Python interpreter executes it But sometimes we want to write some lines in our program which are not executed For example, if I am writing a program So after 6 months, I might forget what is happening in that program So for me, it will be natural to write some lines in my program I want to add some lines which will tell future Harry about his program Or if I am working with my friend Shivam or with my friend Rohan So I have to tell them what I am doing in the program How my program is working I will use this in this program So let's see the escape sequence characters and print statement of comments Let's go to the computer screen and let's get started So what I will do here is I will open my main.py file here So I am going to files and I will open main.py here as always And here you can see my main.py output So if I write here print hey I am a good boy So there is no doubt that I am a good boy So here it will be printed In fact, in the print statement, double quotes, whatever you will give You will get to see it here So here I got to see it And here you can see that if I write here hey I am a good boy So suppose I type enter here And this viewer is also a good boy So if I run this here So what is this red line I am getting to see This is a sign of danger What kind of error is this UL while scanning string literal Now I will tell you what it means Python is basically saying that you wrote print here and started double quotes But I didn't like the enter here I didn't like it So you will say what should I do I want a new line after the boy Python says to you that you want a new line So you use escape sequence characters Or you have to put backslash n like this And you don't have to hit this new line literally Just write backslash n and python will take care of it So you will say backslash n is fine I am a good boy You will run the code like this I am a good boy and this viewer is also a good boy And yesterday it came in the new line So what was this backslash n This was an escape sequence character I will talk about this today And I will tell you what are these escape sequence characters And what are the other escape sequence characters But before that I would like to tell you what are the comments Suppose I am working on a code base I am making codewitharry.com with you And we are making that website with Zoro Shor Both of us are working on it Suppose I want to tell you that A new design is going to come on the codewitharry.com homepage And I will bring it after two days And I am going to comment that don't change this design Don't remove this line I want to write you Hey Harry Please don't remove this line Suppose I want to say that Don't remove this line I am working on it I want to keep this line in code base But you can see that python devtan is angry Nagraj is saying that what is going on Where did this invalid syntax come from I think it is print I think there are many other syntax But this hey Harry please don't remove this line Python says this to us So if we run this We will see the error And you will also know what is this But I still want to keep this line Please Python says ok don't cry like kids Don't cry like kids I will tell you how to keep it Python says that I have a comment Comment means you can keep any text I don't care about that You will say wow Python you are so good I am so good What should I do Python says you can put a character like this And this will become a comment And what will become of this This will become a comment And after this if you mark any line First of all it is replying for you Syntax highlighting You will write in any id Syntax highlighting In this case this comment is showing in green And here this syntax highlighting is working I have written print and it is showing in yellow And here it is showing in orange And here I can see brackets In different color Error is showing in red So this is syntax highlighting Which is showing in any id Hey Harry please don't remove this line Let's run it And our program is running I can write some text in my program I can put some information Like I want to mark That this program's author is Harry And I want to mark I want to mark That this course Is 100 days of code Ok I want to write this So I can write Now I will tell you a secret What is that secret You can select multiple lines And control Or command if you are in mac Control plus forward slash You can press this You can comment or uncomment any code So whenever I show you How to comment many lines Don't ask me how I did it Because I did it with control plus forward slash Ok Control plus forward slash You can use this Ok To any one line or multiple lines What happened to Siri Siri no I am not talking to you So here I was telling you These lines You can mark them Or you can uncomment them Ok So here I have written That a comment is a part of Coding file that the programmer Does not want to execute Rather the programmer uses it to Either explain a block of code or to avoid The execution of a specific part of code while testing Understand this This means that Suppose I write a comment here Suppose I write code only Suppose I want to write this too Hello world Ok Suppose I show my boss I tell him that I wrote this And he says that this is very good But I don't like this Let's remove hello world I will select control plus forward slash And I can remove this code Now suppose My boss asks What is going on Why did you remove hello world I can do this again And hello world will come again So this is how Hello world can be uncommented Ok, so this is what I have written You have given an example You don't need to write code Copy and paste And run it As you will do This is a single line comment You won't see the error You will see the print statement I have given another example You can write a comment after a line Suppose I write I am pasting it And I do it like this I have written print And what can I do I removed this I should have put a bracket Now as soon as I write print And then hello world And then I can write Any comment I want Ok, so my code will be executed And as soon as it gets pound symbol It will say ok, I understood If I don't want to execute I will ignore it So Python interpreter will ignore Printing hello world What happens if it doesn't happen Obviously there will be an error You know it too What will happen is syntax error It will be said what is this Print hello world is ok But what is this I didn't like it Ok, so you can see As soon as I put pound symbol here And after this I will run it, it will work Ok, you can see it worked Now see here what I can do I can comment out the code I have already told you Now I want to tell you one more thing How to write multi-line comments Now I will tell you the story of multi-line comments Suppose someone told me Let's take this example I will uncomment it Suppose someone told me to uncomment these 3 lines I have 2 ways Now because I am living in modern world I have IDE I have replete I have modern IDE So I will select and control forward slash This shortcut is provided by replete VS code By modern IDE Which helps you to comment or uncomment But if I couldn't do this What would I do I would put triple single quotes for convenience And whatever I write in it I am pressing alt and down arrow To move the line So you can learn this shortcut All the shortcuts of VS code work In replete, you won't face any problem And if you want to learn The shortcuts of VS code You can search on google I have a video of VS code We will focus on python So if I enclose anything in triple single quotes It will become multi-line comment What was written before Was not multi-line comment It was multi-line comment of python So I wrote that You can use pound symbol to put multi-line comment But this way Triple single quotes Or triple double quotes I will tell you this Triple single quotes program works But triple double quotes program also works I have put triple double quotes And I will press shift and Control X, Control V And will run And it will work See, it works Very good It is fun Now we can comment and uncomment Anything If I have written any line I will select them And press control or command plus forward slash So I can use To comment on this shortcut Ok, I hope you Understood this Now let's talk about escape sequence characters You have to insert characters In a string For example, here it is written Hey I am a good boy And after that I have to insert Newline character So how will I do that I will comment this So that you can see Only this print statement output You understood why I did this So that you can focus on this print statement Hey I am a good boy and this Viewer is also a good boy slash girl Now see here This tutorial I have written What I have written here To insert characters that cannot directly be Used in a string we use escape sequence Character, one thing is for sure That a character that cannot be directly used In a string like we use escape sequence Character For example, if I have entered Newline character literally Then it will be an error Because python will not be able to parse this If you have entered newline in a string Then we insert newline character Backslash plus n It looks like two characters but it is one This is called escape sequence Backslash n is a character Which is a newline character It is an escape sequence character Which you can insert in a string anytime So you will get to see a newline So if I run this now Then Hey I am a good boy will be in a newline What about I I want to enclose Hey I am a good boy In double code This should work right? What is the problem in this? If you think like this Then you see this red line Rapplet has indicated It is ringing the bell of danger It is telling us not to run this And if you have done it Then you will see an error Invalid syntax You will say what is the problem in this Do you know the problem in this When you started print statement And then started your string with double code And you will say that this string is starting here Is it ending here Now you know that this is not ending here It is ending here But our Python interpreter gets confused He says that you have put double code here And you have put double code here again It means it is ending here Ok it is ending here Then what is this? This is invalid syntax for Python Because if this double code is making a string From here to here Then what is this good boy after this So you will get to see an error We don't use double code character We use backslash double code Which is a double code escape sequence Which is a double code escape sequence So this is one character This is one character Now I will run this So this is only double code Hey I am a good boy It is coming in double code Did you see backslash here? No But I used backslash Why? Because I wanted to use backslash double code Which is one character It looks like two characters But it is one character Backslash double code which produces a single double code in output What happens? An escape sequence character An escape sequence character is a backslash Followed by the character you want to insert An example of a character That cannot be directly used as string I have given here If the string in your print Is made in single code Then you cannot use single code Do you understand? We will discuss this in detail in the strings chapter But if I insert it in single code I cannot use single code I have to use backslash single code See the error is there I will use backslash single code So this will be a single code After Hey I am I can insert single code in strings So this was our escape sequence character I hope you understood Now I want to tell you About print statement And some other things First thing I want to tell you That in print you can give multiple values Not just one Like here I can give Hey, 6 and 7 If I run all these values Then I will get to see all three Hey, 6 and 7 As you can see in your computer screen After this Another parameter is separator If I insert this character And run it Then you will get to see This will get separated From tilde character As you can see here After Hey, tilde comes And then another tilde So if you want to join You can do this Like I did just now So you can do this After this another parameter is End is equal to Suppose I write double 0, 9 instead of end is equal to So what does it mean? It means I will write the next print statement And suppose I write print Harry And I run it So you can see Hey, 6 and 7 After that the next print statement Before that 0, 0, 9 Ideally we write End is equal to Suppose we write 0, 0, 9 backslash n We can also write End is equal to null By default it is backslash n We can also write end is equal to null Now here I put 0, 0, 9 backslash n So whenever I run the next print statement 0, 0, 9 backslash n Will get printed in this print statement What is the difference between Sep and end? Sep means In one print statement You have given multiple values What will they be separated from? The default separator is Space Then what does end mean? Specify what to print at the end What to print at the end of the print statement You can write anything here It will get printed By default it is a new line If you want to override this behavior That you go from one print to another There should not be a new line Like I ran this print statement After that a new line gets printed automatically After that a new line gets printed automatically If I don't put end is equal to this But I have put end is equal to 0, 0, 9 Backslash n So here After this print statement It will get printed Sep is a separator You have given multiple values in one print So what will they be separated from? Now there is another argument File And keep this in mind I wrote this because I want you to know That you can write print statements on file An object with a write method Default is sys.stdout It will write on stdout It will show you where ever you are running We will talk about this argument later I will come to this in detail In upcoming videos As we progress in this course Here I have written one more thing Parameters 2 and 4 are optional 2 and 4 parameters are optional Means you don't need to put separator, end And all these things You don't need to write file Without this your print statement works Like we saw where we put separator Neither we put end Neither we gave multiple values But it will work even if you give multiple values I hope you are enjoying If you haven't accessed this code yet Then do it Everyone do bookmark the playlist Because all the videos will be added in that playlist Click here and bookmark the playlist And click here and save it That's it for this video Thank you so much guys For watching this video And I will see you next time Thank you"
+}

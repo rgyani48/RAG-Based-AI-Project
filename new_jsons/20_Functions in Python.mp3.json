@@ -1,0 +1,313 @@
+{
+    "chunks": [
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 0.0,
+            "end": 30.0,
+            "text": " In today's video, we'll see about functions.  What are functions?  Sometimes we want to use our code's logic multiple times.  Suppose we want to print from 1 to 15 in our program 15 times.  And suppose the code for this work is 10 lines.  So we don't want to repeat these 10 lines in our program.  There are 2 reasons for this.  If we repeat these lines, suppose I want to change the code in these lines.  So I have to repeat it in the 15 places where this program is being used.  I have to repeat the lines where they are being used."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 30.0,
+            "end": 57.0,
+            "text": " If I want to correct my mistake in my program, I'll have to repeat it.  Along with that, it will be very hectic for me.  My number of lines will increase.  If I separate this particular logic from my main program.  And make it a separate entity.  Then it will be easy for me to update.  And I'll be able to use it in 10 places without increasing my number of lines.  So how will I do this?  I'll do it with the help of functions.  I'll separate the logic from the functions and make it a function."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 57.0,
+            "end": 81.0,
+            "text": " I'll say that adding is a function.  Removing the average is a function.  Removing the geometric mean is a function.  Sometimes the logic of functions is very complicated.  For example, a given number multiplication table can be a function.  Adding 10 numbers can be a function.  Removing the average can be a function.  Removing the mean-median mode can be a function.  So we'll separate the logic and then just refer to removing the mean of these numbers.  And we won't see this entity more often."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 81.0,
+            "end": 122.0,
+            "text": " So we'll make a function and then use it.  I've said so much that you might not have understood it.  No problem. We're still in the computer screen.  And I'll explain this concept to you.  Let's get started.  So functions are basically a way to write code.  Suppose you're using a block of code in your program 10-50 times.  Will you copy and paste it again and again?  Assuming that block of code is 50 lines, 100 lines, 60-70 lines.  You definitely won't copy and paste it again and again."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 122.0,
+            "end": 148.0,
+            "text": " You'll wrap it in a function so that you can reuse it again and again.  So I'll show you how to make a function.  And then we'll talk about things.  Now here, you know what I'll do?  I'll open a new file.  Main.py  And I'll take this console here.  It looks great.  Things are arranged very well.  Now, function is a block of code that performs a specific task whenever it is called."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 148.0,
+            "end": 171.0,
+            "text": " Now I'll tell you in a very basic language.  First, let's see what I've written.  I'll write def.  Or forget about def.  I'll start very simple.  I have a program that gives me geometric mean.  g mean is equal to...  I'll take two numbers first.  a is equal to 9  and b is equal to 8."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 171.0,
+            "end": 197.0,
+            "text": " What is geometric mean?  a b divided by a plus b.  So I'll write 9.  Or I'll write a multiplied by b.  And I'll write divided by a plus b.  I'll put this in brackets.  I'll put this in brackets too.  I'll put this in brackets.  So that our geometric mean is correct.  And I'll print the geometric mean."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 197.0,
+            "end": 223.0,
+            "text": " I'll run this.  Calculation will be done and output will be obtained.  We all know that.  But I don't want to tell you this.  Now let's assume that  I'll take two more numbers.  c and d.  c is equal to 8 and d is equal to 7.  And suppose I want to get g mean again.  So I'll have to write something like this."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 223.0,
+            "end": 247.0,
+            "text": " c multiplied by d divided by c plus d.  And I'll make this g mean 2.  I can overwrite the variable.  I'll make it 1.  But let's keep it simple.  a b divided by a plus b.  c d divided by c plus d.  This is the geometric mean of 9 and 8.  So far so good.  Everything is going according to plan."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 247.0,
+            "end": 267.0,
+            "text": " This is a one line function.  This code is one line.  If this was 10 line.  Suppose this was a complex code.  a b divided by a plus b.  This is a 10 line code.  So I have to write 10 lines here.  10 lines here.  And my code is already 20 lines.  So what I'll do is"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 267.0,
+            "end": 303.0,
+            "text": " I'll put this geometric mean in a function.  I'll write def and g mean.  Or calculate g mean and a and b.  And what I'll do is  I'll write mean is equal to  And I'll write the logic like this.  And I'll write print mean.  So this thing I wrote after def keyword  This is the name of this function.  a and b are arguments"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 303.0,
+            "end": 325.0,
+            "text": " which this function is accepting.  No arguments can accept this function.  It's not necessary that every function will accept it.  But it is doing it.  I can get it a and b and it will give me this thing.  by printing.  So instead of doing this  Now I can simply say  Calculate g mean a comma b.  And instead of doing this"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 325.0,
+            "end": 345.0,
+            "text": " I'll comment this out for you guys.  I can do something like this.  CD  And you guys just have the code.  So I'll do this too.  I'll restore this.  a here b here a here b.  So now I'll run this.  So 9 and 8's geometric mean will be printed.  And then whose?"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 345.0,
+            "end": 365.0,
+            "text": " 8 and 7's geometric mean will be printed.  And our results will be the same.  They won't change.  So this is the story.  So I'll leave this here.  So this is the story.  So we can separate our logic.  I can write another function  in this program.  Which will tell us which number is greater"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 365.0,
+            "end": 385.0,
+            "text": " out of two numbers.  Now instead of calculating geometric mean  I have to find out  which number is greater out of two numbers.  So I'll write  If a is greater than b  Print  First is greater  First number is greater  Second number is greater"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 385.0,
+            "end": 405.0,
+            "text": " And then I'll write  Else  And print second number is greater.  Otherwise I'll print  Second number is greater.  And this is a very simple thing  which you guys have to do many times.  And  Here  What can you do?"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 405.0,
+            "end": 425.0,
+            "text": " Now the number can be equal.  And equal it.  Otherwise comments will come.  So you can say that you didn't handle this case.  Ok bro.  So here I have calculated mean a  I'll take this up.  Now I have to find out which number is greater  out of two numbers.  And then print geometric mean."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 425.0,
+            "end": 445.0,
+            "text": " Same with c and d.  If c is greater than d  First number is greater.  Now you see what will happen here.  As soon as I run this code  You see here  I got it.  First number is greater, then geometric mean.  Then first number is greater, then geometric mean.  If second number was greater"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 445.0,
+            "end": 465.0,
+            "text": " Then I would have got second number greater  along with geometric mean.  As you can see here.  So far so good.  Are you enjoying it? Yes, it's good.  Now see what will happen here.  Assume I want to do the same thing  for many numbers.  So I'll have to repeat this code again and again.  Which is not ideal."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 465.0,
+            "end": 487.0,
+            "text": " So I'll write a function  First of all, let's write a function.  Python is told that we are going to write a function.  Ok.  Then I'll write is greater a, b.  Ok.  a and b are variables and arguments of this function.  Ok.  I'll paste the same code here.  And in fact"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 487.0,
+            "end": 509.0,
+            "text": " I'll cut it from here.  And I'll paste it here and call this function.  Now rules of indentation  I'll have to do the same thing.  If I'm in this function, I'll have to put everything in the tab.  Means this is in this function.  Because I have given space here.  Ok.  You can understand this as indentation.  Now if I want something to come"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 509.0,
+            "end": 529.0,
+            "text": " in this if condition  in this if statement  I'll have to give one more level of indent.  by pressing tab. Ok.  And this is in this else.  So I've put one more indent.  Ok.  You guys see here.  I can do the same thing here.  Instead of writing such a big null, I can write greater c, d."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 529.0,
+            "end": 549.0,
+            "text": " I don't need to write so big.  I've written its short form.  So basically you can say that it's short form.  Means you can say  that there are two friends  and they are very good friends.  And during lunch time  some friend has to tell the other friend  that I'll eat at home  and you can go alone in the canteen."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 549.0,
+            "end": 569.0,
+            "text": " Now both the friends  talk about this daily.  Ok.  And these two friends decided that  we say such a big statement again and again.  That I'll eat at home  and you can go alone in the canteen.  Let's make a code word for this.  And you know what that code word is?  Binod. Ok."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 569.0,
+            "end": 589.0,
+            "text": " So they said that if I say binod  you can understand that I'll eat at home  and you can go alone in the canteen.  So instead of saying such a big thing  that I'll eat  I'll go home and eat  and you can go alone in the canteen.  The first friend will say  binod. Ok.  He'll understand that I'll eat at home"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 589.0,
+            "end": 609.0,
+            "text": " and I should go alone in the canteen.  Ok. So this is how  you can understand this function.  This is how you can understand it.  Instead of doing the entire thing  we'll make a code word for it  and define what this code word is.  This is called function definition.  This greater is a code word  which means this."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 609.0,
+            "end": 629.0,
+            "text": " Now wherever I write this greater  it means that for a and b  I have to write this.  Now see here I've done the same for c and d  so it'll be replaced with c and d  and come here. Kind of. Ok.  So this is our function.  I hope you understood this thing  what is this function and how it works.  Now come here. Ok."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 629.0,
+            "end": 649.0,
+            "text": " Now I'll tell you one more thing  before coming here.  Suppose I'm planning a big program  and I've made this greater.  I can also make this lesser.  I'll write here def is lesser  and that a, b  will work like this.  But I'll write the body of this function  later."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 649.0,
+            "end": 669.0,
+            "text": " Suppose I'm thinking as a programmer  that I'll write the body of this function  later.  So I can write pass here.  Suppose I'll leave it like this  and run it.  I'll get an error.  Python is actually looking for the function body.  If it doesn't get it, it gives an indentation error.  It's saying that what have you written in the function body"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 669.0,
+            "end": 689.0,
+            "text": " without indentation.  So this is the error.  But  if I write pass here  then pass means  I'll write this function later.  There's no need to do anything.  Pass means there's no need to do anything.  This function, just the name of this function  I've written here and how many arguments"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 689.0,
+            "end": 709.0,
+            "text": " it takes. This is written here.  So pass means I'll come back  and complete this function.  Pass means to go ahead and process  the next program.  I hope you understood.  Now I'll run it. It won't give an error.  It'll execute the program successfully.  So this was pass.  Now come here."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 709.0,
+            "end": 729.0,
+            "text": " Function is a block of code that performs a specific task  that I told you about in bigger programs  where we have a lot of code.  It is advisable that you break down  your logic in functions.  So that your logic gets separated.  Whenever  you want to do programming in such a way  that suppose we're making a big program  suppose we're making a website"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 729.0,
+            "end": 749.0,
+            "text": " an e-commerce website  where one function is  to process the orders.  One function is to check if the user is logged in  one function is to check  if the user's  pin code can be delivered or not.  So this function  can be written by dividing 4-5 programmers.  Let us say"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 749.0,
+            "end": 769.0,
+            "text": " I told my friend Shubham  Shubham, what are you doing?  Write the function of pin code serviceability  I'm doing the rest of the work in such a short time.  It gets parallelized.  I made this function greater or lesser  and I told my fellow programmer  that you do this.  I'll use this  and it should"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 769.0,
+            "end": 789.0,
+            "text": " print whichever number  is greater or lesser.  Whatever function's work is.  I've no burden to write this function's body.  I'll simply use this.  This is also a big use of functions.  Functions are of two types  as I told you in the beginning  built-in functions and user-defined functions.  Built-in functions are those"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 789.0,
+            "end": 809.0,
+            "text": " which we don't have to define with def keyword.  User-defined functions  are those  which we have to define with def  and we make them ourselves.  User defines.  Functions are defined by the user.  Some examples of built-in functions  min, max, length, sum, type, range,  take, list, double, set, print"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 809.0,
+            "end": 833.0,
+            "text": " There are many more  like range.  There are many more.  You can google them.  List of all  built-in functions in Python.  There are callable, chr, class, method, compile.  There are many.  You can use them.  The point is"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 833.0,
+            "end": 853.0,
+            "text": " that we can write  user-defined functions like this.  I have written pass here  and I have told you what pass is.  Pass means I'll write it later.  It doesn't give error in the program.  Now create a function using the def keyword  followed by a function name  followed by parenthesis and colon.  This is the syntax."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 853.0,
+            "end": 873.0,
+            "text": " Write the name of the function.  First write def and then the name.  Then write parenthesis.  Then close parenthesis.  Then colon and enter.  If you are in a good ID, it will be automatically indented.  If you are coding in a notepad  or in Microsoft Word,  you'll have to press tab.  You understand, right?"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 873.0,
+            "end": 893.0,
+            "text": " But you need this spacing.  I don't know how.  So this spacing, interpreter says  I don't know, give it to me or I'll throw an error.  It's a simple thing.  Any parameters and arguments should be placed  within the parenthesis.  The rules to naming a function are similar  to that of naming variables.  We talked about the rules of naming variables."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 893.0,
+            "end": 913.0,
+            "text": " Here also it's exactly the same.  Those are the rules.  Any statements and other code  with the function should be indented.  Indented means this space should come.  If you use it, then if there is something  inside the if, it will be more indented.  And so on. Okay?  Great. Now how to call a function?  To call, do something like this."
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 913.0,
+            "end": 933.0,
+            "text": " I have shown you by calling this greater.  This means what it will do is  it will go here and  execute this logic for these two values.  Now here it's 9 and 8.  So 9 and 8 will go here and execute.  Okay? Simple thing.  So this is the basics of the function.  I hope you understood.  If you understood, then tell me"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 933.0,
+            "end": 953.0,
+            "text": " by commenting that you understood and  it's fun and if you didn't, then tell me  by commenting. I should know that you didn't.  If you didn't, then I'll recommend you to  watch this video again. Write the code with me.  Just watch it once and when you watch the video  again, then write the code with me.  Okay?  That's it for this video guys.  If you haven't accessed the Python playlist yet,"
+        },
+        {
+            "number": "20",
+            "title": "Functions in Python",
+            "start": 953.0,
+            "end": 975.0,
+            "text": " then do it. Thank you so much  guys for watching this video.  And I will see you next time.  Bye!"
+        }
+    ],
+    "text": " In today's video, we'll see about functions. What are functions? Sometimes we want to use our code's logic multiple times. Suppose we want to print from 1 to 15 in our program 15 times. And suppose the code for this work is 10 lines. So we don't want to repeat these 10 lines in our program. There are 2 reasons for this. If we repeat these lines, suppose I want to change the code in these lines. So I have to repeat it in the 15 places where this program is being used. I have to repeat the lines where they are being used. If I want to correct my mistake in my program, I'll have to repeat it. Along with that, it will be very hectic for me. My number of lines will increase. If I separate this particular logic from my main program. And make it a separate entity. Then it will be easy for me to update. And I'll be able to use it in 10 places without increasing my number of lines. So how will I do this? I'll do it with the help of functions. I'll separate the logic from the functions and make it a function. I'll say that adding is a function. Removing the average is a function. Removing the geometric mean is a function. Sometimes the logic of functions is very complicated. For example, a given number multiplication table can be a function. Adding 10 numbers can be a function. Removing the average can be a function. Removing the mean-median mode can be a function. So we'll separate the logic and then just refer to removing the mean of these numbers. And we won't see this entity more often. So we'll make a function and then use it. I've said so much that you might not have understood it. No problem. We're still in the computer screen. And I'll explain this concept to you. Let's get started. So functions are basically a way to write code. Suppose you're using a block of code in your program 10-50 times. Will you copy and paste it again and again? Assuming that block of code is 50 lines, 100 lines, 60-70 lines. You definitely won't copy and paste it again and again. You'll wrap it in a function so that you can reuse it again and again. So I'll show you how to make a function. And then we'll talk about things. Now here, you know what I'll do? I'll open a new file. Main.py And I'll take this console here. It looks great. Things are arranged very well. Now, function is a block of code that performs a specific task whenever it is called. Now I'll tell you in a very basic language. First, let's see what I've written. I'll write def. Or forget about def. I'll start very simple. I have a program that gives me geometric mean. g mean is equal to... I'll take two numbers first. a is equal to 9 and b is equal to 8. What is geometric mean? a b divided by a plus b. So I'll write 9. Or I'll write a multiplied by b. And I'll write divided by a plus b. I'll put this in brackets. I'll put this in brackets too. I'll put this in brackets. So that our geometric mean is correct. And I'll print the geometric mean. I'll run this. Calculation will be done and output will be obtained. We all know that. But I don't want to tell you this. Now let's assume that I'll take two more numbers. c and d. c is equal to 8 and d is equal to 7. And suppose I want to get g mean again. So I'll have to write something like this. c multiplied by d divided by c plus d. And I'll make this g mean 2. I can overwrite the variable. I'll make it 1. But let's keep it simple. a b divided by a plus b. c d divided by c plus d. This is the geometric mean of 9 and 8. So far so good. Everything is going according to plan. This is a one line function. This code is one line. If this was 10 line. Suppose this was a complex code. a b divided by a plus b. This is a 10 line code. So I have to write 10 lines here. 10 lines here. And my code is already 20 lines. So what I'll do is I'll put this geometric mean in a function. I'll write def and g mean. Or calculate g mean and a and b. And what I'll do is I'll write mean is equal to And I'll write the logic like this. And I'll write print mean. So this thing I wrote after def keyword This is the name of this function. a and b are arguments which this function is accepting. No arguments can accept this function. It's not necessary that every function will accept it. But it is doing it. I can get it a and b and it will give me this thing. by printing. So instead of doing this Now I can simply say Calculate g mean a comma b. And instead of doing this I'll comment this out for you guys. I can do something like this. CD And you guys just have the code. So I'll do this too. I'll restore this. a here b here a here b. So now I'll run this. So 9 and 8's geometric mean will be printed. And then whose? 8 and 7's geometric mean will be printed. And our results will be the same. They won't change. So this is the story. So I'll leave this here. So this is the story. So we can separate our logic. I can write another function in this program. Which will tell us which number is greater out of two numbers. Now instead of calculating geometric mean I have to find out which number is greater out of two numbers. So I'll write If a is greater than b Print First is greater First number is greater Second number is greater And then I'll write Else And print second number is greater. Otherwise I'll print Second number is greater. And this is a very simple thing which you guys have to do many times. And Here What can you do? Now the number can be equal. And equal it. Otherwise comments will come. So you can say that you didn't handle this case. Ok bro. So here I have calculated mean a I'll take this up. Now I have to find out which number is greater out of two numbers. And then print geometric mean. Same with c and d. If c is greater than d First number is greater. Now you see what will happen here. As soon as I run this code You see here I got it. First number is greater, then geometric mean. Then first number is greater, then geometric mean. If second number was greater Then I would have got second number greater along with geometric mean. As you can see here. So far so good. Are you enjoying it? Yes, it's good. Now see what will happen here. Assume I want to do the same thing for many numbers. So I'll have to repeat this code again and again. Which is not ideal. So I'll write a function First of all, let's write a function. Python is told that we are going to write a function. Ok. Then I'll write is greater a, b. Ok. a and b are variables and arguments of this function. Ok. I'll paste the same code here. And in fact I'll cut it from here. And I'll paste it here and call this function. Now rules of indentation I'll have to do the same thing. If I'm in this function, I'll have to put everything in the tab. Means this is in this function. Because I have given space here. Ok. You can understand this as indentation. Now if I want something to come in this if condition in this if statement I'll have to give one more level of indent. by pressing tab. Ok. And this is in this else. So I've put one more indent. Ok. You guys see here. I can do the same thing here. Instead of writing such a big null, I can write greater c, d. I don't need to write so big. I've written its short form. So basically you can say that it's short form. Means you can say that there are two friends and they are very good friends. And during lunch time some friend has to tell the other friend that I'll eat at home and you can go alone in the canteen. Now both the friends talk about this daily. Ok. And these two friends decided that we say such a big statement again and again. That I'll eat at home and you can go alone in the canteen. Let's make a code word for this. And you know what that code word is? Binod. Ok. So they said that if I say binod you can understand that I'll eat at home and you can go alone in the canteen. So instead of saying such a big thing that I'll eat I'll go home and eat and you can go alone in the canteen. The first friend will say binod. Ok. He'll understand that I'll eat at home and I should go alone in the canteen. Ok. So this is how you can understand this function. This is how you can understand it. Instead of doing the entire thing we'll make a code word for it and define what this code word is. This is called function definition. This greater is a code word which means this. Now wherever I write this greater it means that for a and b I have to write this. Now see here I've done the same for c and d so it'll be replaced with c and d and come here. Kind of. Ok. So this is our function. I hope you understood this thing what is this function and how it works. Now come here. Ok. Now I'll tell you one more thing before coming here. Suppose I'm planning a big program and I've made this greater. I can also make this lesser. I'll write here def is lesser and that a, b will work like this. But I'll write the body of this function later. Suppose I'm thinking as a programmer that I'll write the body of this function later. So I can write pass here. Suppose I'll leave it like this and run it. I'll get an error. Python is actually looking for the function body. If it doesn't get it, it gives an indentation error. It's saying that what have you written in the function body without indentation. So this is the error. But if I write pass here then pass means I'll write this function later. There's no need to do anything. Pass means there's no need to do anything. This function, just the name of this function I've written here and how many arguments it takes. This is written here. So pass means I'll come back and complete this function. Pass means to go ahead and process the next program. I hope you understood. Now I'll run it. It won't give an error. It'll execute the program successfully. So this was pass. Now come here. Function is a block of code that performs a specific task that I told you about in bigger programs where we have a lot of code. It is advisable that you break down your logic in functions. So that your logic gets separated. Whenever you want to do programming in such a way that suppose we're making a big program suppose we're making a website an e-commerce website where one function is to process the orders. One function is to check if the user is logged in one function is to check if the user's pin code can be delivered or not. So this function can be written by dividing 4-5 programmers. Let us say I told my friend Shubham Shubham, what are you doing? Write the function of pin code serviceability I'm doing the rest of the work in such a short time. It gets parallelized. I made this function greater or lesser and I told my fellow programmer that you do this. I'll use this and it should print whichever number is greater or lesser. Whatever function's work is. I've no burden to write this function's body. I'll simply use this. This is also a big use of functions. Functions are of two types as I told you in the beginning built-in functions and user-defined functions. Built-in functions are those which we don't have to define with def keyword. User-defined functions are those which we have to define with def and we make them ourselves. User defines. Functions are defined by the user. Some examples of built-in functions min, max, length, sum, type, range, take, list, double, set, print There are many more like range. There are many more. You can google them. List of all built-in functions in Python. There are callable, chr, class, method, compile. There are many. You can use them. The point is that we can write user-defined functions like this. I have written pass here and I have told you what pass is. Pass means I'll write it later. It doesn't give error in the program. Now create a function using the def keyword followed by a function name followed by parenthesis and colon. This is the syntax. Write the name of the function. First write def and then the name. Then write parenthesis. Then close parenthesis. Then colon and enter. If you are in a good ID, it will be automatically indented. If you are coding in a notepad or in Microsoft Word, you'll have to press tab. You understand, right? But you need this spacing. I don't know how. So this spacing, interpreter says I don't know, give it to me or I'll throw an error. It's a simple thing. Any parameters and arguments should be placed within the parenthesis. The rules to naming a function are similar to that of naming variables. We talked about the rules of naming variables. Here also it's exactly the same. Those are the rules. Any statements and other code with the function should be indented. Indented means this space should come. If you use it, then if there is something inside the if, it will be more indented. And so on. Okay? Great. Now how to call a function? To call, do something like this. I have shown you by calling this greater. This means what it will do is it will go here and execute this logic for these two values. Now here it's 9 and 8. So 9 and 8 will go here and execute. Okay? Simple thing. So this is the basics of the function. I hope you understood. If you understood, then tell me by commenting that you understood and it's fun and if you didn't, then tell me by commenting. I should know that you didn't. If you didn't, then I'll recommend you to watch this video again. Write the code with me. Just watch it once and when you watch the video again, then write the code with me. Okay? That's it for this video guys. If you haven't accessed the Python playlist yet, then do it. Thank you so much guys for watching this video. And I will see you next time. Bye!"
+}

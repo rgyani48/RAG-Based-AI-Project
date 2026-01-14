@@ -1,0 +1,13 @@
+I am studying python in my python tutorial. Here are video subtitle chunks containing video title, video number, start time in seconds, end time in seconds, the text at that time:
+
+[{"title":"If Else Conditional Statements in Python","number":"14","start":336.42,"end":356.42,"text":" and modern IDE's like  VS code, PyCharm or  even if you're using a replete  if you hit enter  this space will automatically give you  this space is called indentation in python  indentation means  you're starting a block  if you're coming from C language  then you can think that we don't use curly brackets"},{"title":"If Else Conditional Statements in Python","number":"14","start":316.42,"end":336.42,"text":" then this block of code prints  but both of them will never print together  either it will go in if or else  one of these will go in  now you must be thinking what is this colon  and why I've given this space  why can't we give this space?  as soon as I removed this space  I got to see the error  this space is called indentation in python"},{"title":"If Else Conditional Statements in Python","number":"14","start":436.42,"end":456.42,"text":" but if I put this  in else statement  then it's become part of else  because I have given you an indentation  I won't call this space  remember I will call it indentation  then you can understand who I am talking about  I have entered in else block  I have entered in else block  and because I have entered"},{"title":"Functions in Python","number":"20","start":487.0,"end":509.0,"text":" I'll cut it from here.  And I'll paste it here and call this function.  Now rules of indentation  I'll have to do the same thing.  If I'm in this function, I'll have to put everything in the tab.  Means this is in this function.  Because I have given space here.  Ok.  You can understand this as indentation.  Now if I want something to come"},{"title":"If Else Conditional Statements in Python","number":"14","start":134.42,"end":154.42,"text":" what is space and what is indentation  you cannot drive  ok  Suppose I type enter your age  and your age is 9  I'm running the program again  with these two if else statement  if I type enter  then you cannot drive  but if I type 90 or 78"}]
+---------------------------------
+"where is taught what is space and what is indentation in this course"
+
+Rules:
+- Answer in 3–4 short sentences only.
+- Mention the video number and title.
+- Mention exact timestamps (start–end).
+- Be concise and human-like.
+- Do not add extra explanation.
+- If the question is unrelated, say you can only answer course-related questions.

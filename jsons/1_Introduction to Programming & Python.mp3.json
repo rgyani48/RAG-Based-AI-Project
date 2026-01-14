@@ -1,0 +1,2147 @@
+{
+    "chunks": [
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 0.0,
+            "end": 2.0,
+            "text": " Welcome to 100 days of code guys"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 2.0,
+            "end": 7.0,
+            "text": " In 100 days of code, we are going to learn Python programming from zero to job ready"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 7.0,
+            "end": 10.0,
+            "text": " which means if you have given 100 days of your dedicated time"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 10.0,
+            "end": 13.0,
+            "text": " then I will tell you in a bite size lesson"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 13.0,
+            "end": 17.0,
+            "text": " Python programming, we will take it to zero and take it to advance"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 17.0,
+            "end": 20.0,
+            "text": " In the beginning, you will feel how easy it is"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 20.0,
+            "end": 22.0,
+            "text": " it is a child's play python and after that"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 22.0,
+            "end": 25.0,
+            "text": " as the videos will go ahead and we will go to day 100"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 25.0,
+            "end": 27.0,
+            "text": " we will raise the bar like anything"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 27.0,
+            "end": 29.0,
+            "text": " we will be working on complex projects"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 29.0,
+            "end": 32.0,
+            "text": " and we will be working on things that are used in the industry"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 32.0,
+            "end": 34.0,
+            "text": " so it will be a lot of fun and excitement"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 34.0,
+            "end": 37.0,
+            "text": " Python is a dynamically typed object-oriented programming language"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 37.0,
+            "end": 40.0,
+            "text": " which was made by Guido Van Rossum in 1991"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 40.0,
+            "end": 43.0,
+            "text": " Guido Van Rossum was watching a show called Monty Python Circus"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 43.0,
+            "end": 45.0,
+            "text": " when he was working on this language on TV"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 45.0,
+            "end": 47.0,
+            "text": " and he thought why not give it a name, I will give it Python"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 47.0,
+            "end": 49.0,
+            "text": " and since then it has been called Python"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 49.0,
+            "end": 53.0,
+            "text": " In this course, along with theory, we will do a lot of practice"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 53.0,
+            "end": 55.0,
+            "text": " a lot of exercises and quizzes are going to come"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 55.0,
+            "end": 58.0,
+            "text": " and a lot of challenges are waiting for you"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 58.0,
+            "end": 60.0,
+            "text": " so that's why I will enter my computer button"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 60.0,
+            "end": 64.0,
+            "text": " and I will introduce you to the weird and unique nature of Python"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 64.0,
+            "end": 66.0,
+            "text": " so right now you like this video"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 66.0,
+            "end": 68.0,
+            "text": " and subscribe and turn on the notifications"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 68.0,
+            "end": 70.0,
+            "text": " so that you don't miss any day"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 70.0,
+            "end": 72.0,
+            "text": " and every day you get notifications"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 72.0,
+            "end": 75.0,
+            "text": " because it is very easy to get lost in the sea of YouTube"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 75.0,
+            "end": 78.0,
+            "text": " so you all have to accept the 100 days of code challenge right now"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 78.0,
+            "end": 80.0,
+            "text": " write in the comment section below"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 80.0,
+            "end": 82.0,
+            "text": " I accept the 100 days of code challenge"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 82.0,
+            "end": 84.0,
+            "text": " let's get started"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 88.0,
+            "end": 94.0,
+            "text": " so I have come to Google Chrome browser"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 94.0,
+            "end": 99.0,
+            "text": " and I will tell you how to download and install Python"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 99.0,
+            "end": 102.0,
+            "text": " so as soon as you write Python, you will come to python.org"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 102.0,
+            "end": 105.0,
+            "text": " and here according to your platform"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 105.0,
+            "end": 107.0,
+            "text": " you will get the latest download of Python"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 107.0,
+            "end": 109.0,
+            "text": " as you can see I am in Mac OS"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 109.0,
+            "end": 113.0,
+            "text": " so for Mac OS, Python 3.11 is giving me"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 113.0,
+            "end": 115.0,
+            "text": " so I will download it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 115.0,
+            "end": 119.0,
+            "text": " and as soon as it is downloaded, you can download your favorite IDE"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 119.0,
+            "end": 123.0,
+            "text": " or VS code or anything to use Python in your computer"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 123.0,
+            "end": 125.0,
+            "text": " but I will use the Wraplet"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 125.0,
+            "end": 129.0,
+            "text": " and you can use Wraplet"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 129.0,
+            "end": 131.0,
+            "text": " it is a collaborative browser based IDE"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 131.0,
+            "end": 135.0,
+            "text": " I am using it because I find it very easy to use"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 135.0,
+            "end": 140.0,
+            "text": " and besides that, it is going to be very easy for me to give you code"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 140.0,
+            "end": 144.0,
+            "text": " so here I will sign in from my Google account"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 144.0,
+            "end": 147.0,
+            "text": " and after that I will redirect it to my screen"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 147.0,
+            "end": 150.0,
+            "text": " so as you can see all my Wraplet are here"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 150.0,
+            "end": 153.0,
+            "text": " Wraplet basically gives you an online way to write code"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 153.0,
+            "end": 157.0,
+            "text": " if your computer is not fast or if you have a problem with it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 157.0,
+            "end": 161.0,
+            "text": " compute wise, your computer lags a lot"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 161.0,
+            "end": 163.0,
+            "text": " so you just need a browser tab"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 163.0,
+            "end": 165.0,
+            "text": " and you can follow me"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 165.0,
+            "end": 170.0,
+            "text": " and as I will use Wraplet, it will be easy for you to follow me"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 170.0,
+            "end": 173.0,
+            "text": " so here I will go to my Wraplet"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 173.0,
+            "end": 175.0,
+            "text": " I have already made some Wraplet"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 175.0,
+            "end": 180.0,
+            "text": " and I will scroll down and go to the Python 0.2 job ready folder"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 180.0,
+            "end": 184.0,
+            "text": " and here is our day 1 Wraplet"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 184.0,
+            "end": 187.0,
+            "text": " so as you can see here"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 187.0,
+            "end": 191.0,
+            "text": " you can see my video in the floating pane"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 191.0,
+            "end": 193.0,
+            "text": " and here is our content"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 193.0,
+            "end": 195.0,
+            "text": " and here we will write code"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 195.0,
+            "end": 198.0,
+            "text": " so I will keep the console here"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 198.0,
+            "end": 202.0,
+            "text": " and as I will show you the code"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 202.0,
+            "end": 204.0,
+            "text": " I will close this"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 204.0,
+            "end": 206.0,
+            "text": " I will write the code"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 206.0,
+            "end": 208.0,
+            "text": " and here is the output of the code"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 208.0,
+            "end": 210.0,
+            "text": " so I will make a new file"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 210.0,
+            "end": 212.0,
+            "text": " so I will click here"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 212.0,
+            "end": 214.0,
+            "text": " and open the main.py"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 214.0,
+            "end": 216.0,
+            "text": " and I want to open the main.py here"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 216.0,
+            "end": 219.0,
+            "text": " so you can see how easy it is to use it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 219.0,
+            "end": 221.0,
+            "text": " here is the tutorial"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 221.0,
+            "end": 223.0,
+            "text": " here we will write the code"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 223.0,
+            "end": 225.0,
+            "text": " here is the output"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 225.0,
+            "end": 227.0,
+            "text": " and here is our video"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 227.0,
+            "end": 229.0,
+            "text": " so you can watch it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 229.0,
+            "end": 231.0,
+            "text": " here I have put a demo video"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 231.0,
+            "end": 234.0,
+            "text": " you will get to see our day 1 video"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 234.0,
+            "end": 236.0,
+            "text": " if you are wondering how I did it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 236.0,
+            "end": 239.0,
+            "text": " I will give you a link in the description"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 239.0,
+            "end": 241.0,
+            "text": " you will get to know how to do it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 241.0,
+            "end": 243.0,
+            "text": " in case a teacher is watching this"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 243.0,
+            "end": 245.0,
+            "text": " so now let's talk about Python"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 245.0,
+            "end": 247.0,
+            "text": " but before that"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 247.0,
+            "end": 249.0,
+            "text": " I want to talk about programming"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 249.0,
+            "end": 251.0,
+            "text": " so as you can see"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 251.0,
+            "end": 254.0,
+            "text": " programming is a way for us to tell computers what to do"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 254.0,
+            "end": 257.0,
+            "text": " so we want to tell computers what to do"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 257.0,
+            "end": 259.0,
+            "text": " and we do that with the help of programming"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 259.0,
+            "end": 261.0,
+            "text": " if you have a calculator"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 261.0,
+            "end": 263.0,
+            "text": " so the calculator is programmed"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 263.0,
+            "end": 265.0,
+            "text": " in such a way that we can tell it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 265.0,
+            "end": 267.0,
+            "text": " how much is 5 plus 9"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 267.0,
+            "end": 269.0,
+            "text": " now if you say 5 plus 9 is 14"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 269.0,
+            "end": 270.0,
+            "text": " I know that"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 270.0,
+            "end": 272.0,
+            "text": " so why should I use calculator"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 272.0,
+            "end": 276.0,
+            "text": " but how about 23453453 multiplied by 56456"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 276.0,
+            "end": 278.0,
+            "text": " you can calculate it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 278.0,
+            "end": 280.0,
+            "text": " but not as fast as a computer"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 280.0,
+            "end": 281.0,
+            "text": " so in this case"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 281.0,
+            "end": 283.0,
+            "text": " a good communication"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 283.0,
+            "end": 285.0,
+            "text": " is very important"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 285.0,
+            "end": 287.0,
+            "text": " and for that we use programming"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 287.0,
+            "end": 289.0,
+            "text": " the way we speak in Hindi"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 289.0,
+            "end": 291.0,
+            "text": " you might be speaking in English"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 291.0,
+            "end": 293.0,
+            "text": " or in Spanish"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 293.0,
+            "end": 295.0,
+            "text": " or in any other language"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 295.0,
+            "end": 298.0,
+            "text": " we use programming languages to talk to computers"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 298.0,
+            "end": 302.0,
+            "text": " like Python, C, C++, Java"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 302.0,
+            "end": 304.0,
+            "text": " and many more programming languages in the market"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 304.0,
+            "end": 307.0,
+            "text": " but this course is going to be dedicated to Python"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 307.0,
+            "end": 310.0,
+            "text": " and it is because Python is very easy"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 310.0,
+            "end": 313.0,
+            "text": " Python is the easiest to learn programming language"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 313.0,
+            "end": 315.0,
+            "text": " because when you learn Python"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 315.0,
+            "end": 317.0,
+            "text": " and then you start doing things"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 317.0,
+            "end": 319.0,
+            "text": " then it is fun on a different level"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 319.0,
+            "end": 321.0,
+            "text": " Python is dynamically typed"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 321.0,
+            "end": 323.0,
+            "text": " it is a general purpose programming language"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 323.0,
+            "end": 325.0,
+            "text": " which supports the object-oriented paradigm"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 325.0,
+            "end": 327.0,
+            "text": " and also supports the functional approach"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 327.0,
+            "end": 329.0,
+            "text": " now if you don't know what these two are"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 329.0,
+            "end": 331.0,
+            "text": " then we are going to learn in this course"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 331.0,
+            "end": 333.0,
+            "text": " now it is interpreted"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 333.0,
+            "end": 335.0,
+            "text": " it is a high-level programming language"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 335.0,
+            "end": 338.0,
+            "text": " and Guido van Rossum started working on it in 1989"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 338.0,
+            "end": 340.0,
+            "text": " many people ask"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 340.0,
+            "end": 342.0,
+            "text": " when was Python developed"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 342.0,
+            "end": 344.0,
+            "text": " it was not a single day"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 344.0,
+            "end": 346.0,
+            "text": " it was not a single year"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 346.0,
+            "end": 348.0,
+            "text": " from 1989 to over the period of years"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 348.0,
+            "end": 350.0,
+            "text": " Guido van Rossum created it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 350.0,
+            "end": 352.0,
+            "text": " so you might see it in 1991"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 352.0,
+            "end": 354.0,
+            "text": " or in 1992"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 354.0,
+            "end": 356.0,
+            "text": " or in 1989"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 356.0,
+            "end": 358.0,
+            "text": " but the truth is that it was created"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 358.0,
+            "end": 360.0,
+            "text": " starting from 1989"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 360.0,
+            "end": 362.0,
+            "text": " what are the features of Python"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 362.0,
+            "end": 364.0,
+            "text": " the first thing I will tell you is that"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 364.0,
+            "end": 366.0,
+            "text": " it is simple"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 366.0,
+            "end": 368.0,
+            "text": " it is a great feature of Python"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 368.0,
+            "end": 370.0,
+            "text": " and then you can do anything with it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 370.0,
+            "end": 372.0,
+            "text": " it is platform-independent"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 372.0,
+            "end": 374.0,
+            "text": " and it means that"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 374.0,
+            "end": 376.0,
+            "text": " if you write code in Windows"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 376.0,
+            "end": 378.0,
+            "text": " then you can run it in Linux"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 378.0,
+            "end": 380.0,
+            "text": " and if you write code in Mac"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 380.0,
+            "end": 382.0,
+            "text": " then you can run it in Windows"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 382.0,
+            "end": 384.0,
+            "text": " you can run it in KCB"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 384.0,
+            "end": 386.0,
+            "text": " I am writing code in my browser"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 386.0,
+            "end": 388.0,
+            "text": " Mac doesn't mean anything"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 388.0,
+            "end": 390.0,
+            "text": " because I am using the raplet platform"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 390.0,
+            "end": 392.0,
+            "text": " but if I write code in my Mac"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 392.0,
+            "end": 394.0,
+            "text": " then you can run it anywhere"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 394.0,
+            "end": 396.0,
+            "text": " it can be easily run"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 396.0,
+            "end": 398.0,
+            "text": " for you"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 398.0,
+            "end": 400.0,
+            "text": " in a open source programming language"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 400.0,
+            "end": 402.0,
+            "text": " the biggest thing is that you don't have to pay"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 402.0,
+            "end": 404.0,
+            "text": " to use Python"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 404.0,
+            "end": 406.0,
+            "text": " which is amazing"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 406.0,
+            "end": 408.0,
+            "text": " and Python provides very big library support"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 408.0,
+            "end": 410.0,
+            "text": " so many people use this"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 410.0,
+            "end": 412.0,
+            "text": " language which makes"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 412.0,
+            "end": 414.0,
+            "text": " all the people"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 414.0,
+            "end": 416.0,
+            "text": " working on a project"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 416.0,
+            "end": 418.0,
+            "text": " and the project of all those people"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 418.0,
+            "end": 420.0,
+            "text": " the code written by them"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 420.0,
+            "end": 422.0,
+            "text": " the hard work written by them"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 422.0,
+            "end": 424.0,
+            "text": " maybe someone has made something in a year"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 424.0,
+            "end": 426.0,
+            "text": " and you can use it in a minute"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 426.0,
+            "end": 428.0,
+            "text": " it is a great feature"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 428.0,
+            "end": 430.0,
+            "text": " if I talk from a learning point of view"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 430.0,
+            "end": 432.0,
+            "text": " or an error point of view"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 432.0,
+            "end": 434.0,
+            "text": " then I will say that the error"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 434.0,
+            "end": 436.0,
+            "text": " which you are getting today"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 436.0,
+            "end": 438.0,
+            "text": " someone got it 10 years ago"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 438.0,
+            "end": 440.0,
+            "text": " and they have broken it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 440.0,
+            "end": 442.0,
+            "text": " and put it on a website like Stackoverflow"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 442.0,
+            "end": 444.0,
+            "text": " it will be very easy for you"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 444.0,
+            "end": 446.0,
+            "text": " to solve that problem"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 446.0,
+            "end": 448.0,
+            "text": " Python provides a very big library"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 448.0,
+            "end": 450.0,
+            "text": " of support"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 450.0,
+            "end": 452.0,
+            "text": " and then"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 452.0,
+            "end": 454.0,
+            "text": " it is very easy to integrate"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 454.0,
+            "end": 456.0,
+            "text": " with other programming languages"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 456.0,
+            "end": 458.0,
+            "text": " like C language"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 458.0,
+            "end": 460.0,
+            "text": " it can be linked very well"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 460.0,
+            "end": 462.0,
+            "text": " then there are some applications"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 462.0,
+            "end": 464.0,
+            "text": " which I have written here"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 464.0,
+            "end": 466.0,
+            "text": " you can work on database, data science"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 466.0,
+            "end": 468.0,
+            "text": " machine learning, web applications"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 468.0,
+            "end": 470.0,
+            "text": " with database"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 470.0,
+            "end": 472.0,
+            "text": " you can make very complex applications"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 472.0,
+            "end": 474.0,
+            "text": " and to move your business"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 474.0,
+            "end": 476.0,
+            "text": " forward"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 476.0,
+            "end": 478.0,
+            "text": " you can do many complex mathematical operations"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 478.0,
+            "end": 480.0,
+            "text": " I am using raplet because"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 480.0,
+            "end": 482.0,
+            "text": " it is very easy to share"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 482.0,
+            "end": 484.0,
+            "text": " the code"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 484.0,
+            "end": 486.0,
+            "text": " it is also very easy to install"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 486.0,
+            "end": 488.0,
+            "text": " in local"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 488.0,
+            "end": 490.0,
+            "text": " you can install it on any platform"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 490.0,
+            "end": 492.0,
+            "text": " like a game"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 492.0,
+            "end": 494.0,
+            "text": " and"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 494.0,
+            "end": 496.0,
+            "text": " if you are in Mac"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 496.0,
+            "end": 498.0,
+            "text": " then the installation is as simple as"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 498.0,
+            "end": 500.0,
+            "text": " you are seeing in your computer screen"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 500.0,
+            "end": 502.0,
+            "text": " but if you are in Windows"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 502.0,
+            "end": 504.0,
+            "text": " then you can install it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 504.0,
+            "end": 506.0,
+            "text": " and remember one thing"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 506.0,
+            "end": 508.0,
+            "text": " that you have to check the path variable"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 508.0,
+            "end": 510.0,
+            "text": " at python 3.2"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 510.0,
+            "end": 512.0,
+            "text": " which is the version"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 512.0,
+            "end": 514.0,
+            "text": " which comes after path"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 514.0,
+            "end": 516.0,
+            "text": " because if you don't check it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 516.0,
+            "end": 518.0,
+            "text": " then you may not be able to use"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 518.0,
+            "end": 520.0,
+            "text": " python from terminal"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 520.0,
+            "end": 522.0,
+            "text": " so if I open my terminal"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 522.0,
+            "end": 524.0,
+            "text": " whether you are in Windows"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 524.0,
+            "end": 526.0,
+            "text": " or anywhere else"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 526.0,
+            "end": 528.0,
+            "text": " then you can see here"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 528.0,
+            "end": 530.0,
+            "text": " that I have not found python"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 530.0,
+            "end": 532.0,
+            "text": " so we have to solve this problem"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 532.0,
+            "end": 534.0,
+            "text": " if you are in Linux or Mac"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 534.0,
+            "end": 536.0,
+            "text": " then you will see this error"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 536.0,
+            "end": 538.0,
+            "text": " if you are in python 3"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 538.0,
+            "end": 540.0,
+            "text": " then you will see"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 540.0,
+            "end": 542.0,
+            "text": " python's rapel"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 542.0,
+            "end": 544.0,
+            "text": " it is read evaluate print loop"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 544.0,
+            "end": 546.0,
+            "text": " and here"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 546.0,
+            "end": 548.0,
+            "text": " you can use python as a calculator"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 548.0,
+            "end": 550.0,
+            "text": " you can use"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 550.0,
+            "end": 552.0,
+            "text": " these commands"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 552.0,
+            "end": 554.0,
+            "text": " if you don't know"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 554.0,
+            "end": 556.0,
+            "text": " what is print statement"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 556.0,
+            "end": 558.0,
+            "text": " we are going to read it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 558.0,
+            "end": 560.0,
+            "text": " but I want to"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 560.0,
+            "end": 562.0,
+            "text": " digest things slowly"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 562.0,
+            "end": 564.0,
+            "text": " so if you want to get out of rapel"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 564.0,
+            "end": 566.0,
+            "text": " i.e. read evaluate print loop"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 566.0,
+            "end": 568.0,
+            "text": " then you can exit"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 568.0,
+            "end": 570.0,
+            "text": " and you will get out"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 570.0,
+            "end": 572.0,
+            "text": " but you know what I am going to do"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 572.0,
+            "end": 574.0,
+            "text": " I am going to use"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 574.0,
+            "end": 576.0,
+            "text": " rapelit"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 576.0,
+            "end": 578.0,
+            "text": " and in rapelit"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 578.0,
+            "end": 580.0,
+            "text": " whatever files and projects"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 580.0,
+            "end": 582.0,
+            "text": " we make here"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 582.0,
+            "end": 584.0,
+            "text": " is called rapelit"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 584.0,
+            "end": 586.0,
+            "text": " and this name is derived from"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 586.0,
+            "end": 588.0,
+            "text": " read evaluate print loop"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 588.0,
+            "end": 590.0,
+            "text": " which is in python"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 590.0,
+            "end": 592.0,
+            "text": " so if I write"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 592.0,
+            "end": 594.0,
+            "text": " hello world"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 594.0,
+            "end": 596.0,
+            "text": " and click on run"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 596.0,
+            "end": 598.0,
+            "text": " then it is so easy to run it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 598.0,
+            "end": 600.0,
+            "text": " I want to see its output"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 600.0,
+            "end": 602.0,
+            "text": " and its output is"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 602.0,
+            "end": 604.0,
+            "text": " here"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 604.0,
+            "end": 606.0,
+            "text": " now if I"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 606.0,
+            "end": 608.0,
+            "text": " print 7 or 5"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 608.0,
+            "end": 610.0,
+            "text": " and run it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 610.0,
+            "end": 612.0,
+            "text": " then it will run and"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 612.0,
+            "end": 614.0,
+            "text": " I will see 5"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 614.0,
+            "end": 616.0,
+            "text": " so basically what is happening"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 616.0,
+            "end": 618.0,
+            "text": " I am writing code here"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 618.0,
+            "end": 620.0,
+            "text": " on rapelit servers"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 620.0,
+            "end": 622.0,
+            "text": " and I am getting its output here"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 622.0,
+            "end": 624.0,
+            "text": " even if my computer is slow"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 624.0,
+            "end": 626.0,
+            "text": " then I can run python"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 626.0,
+            "end": 628.0,
+            "text": " and I can make new files"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 628.0,
+            "end": 630.0,
+            "text": " here"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 630.0,
+            "end": 632.0,
+            "text": " and I can read"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 632.0,
+            "end": 634.0,
+            "text": " this text here"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 634.0,
+            "end": 636.0,
+            "text": " I can watch this video"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 636.0,
+            "end": 638.0,
+            "text": " wherever I want to"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 638.0,
+            "end": 640.0,
+            "text": " I am practicing something"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 640.0,
+            "end": 642.0,
+            "text": " so if I don't want to watch this video"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 642.0,
+            "end": 644.0,
+            "text": " then I can make it small"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 644.0,
+            "end": 646.0,
+            "text": " and you can park it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 646.0,
+            "end": 648.0,
+            "text": " and whenever you want to"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 648.0,
+            "end": 650.0,
+            "text": " you can make it big"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 650.0,
+            "end": 652.0,
+            "text": " so it will be a great learning experience"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 652.0,
+            "end": 654.0,
+            "text": " so I will request you"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 654.0,
+            "end": 656.0,
+            "text": " that everyone"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 656.0,
+            "end": 658.0,
+            "text": " should access the playlist"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 658.0,
+            "end": 660.0,
+            "text": " of python"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 660.0,
+            "end": 662.0,
+            "text": " like the video"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 662.0,
+            "end": 664.0,
+            "text": " and subscribe the channel"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 664.0,
+            "end": 666.0,
+            "text": " so that you don't miss any day"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 666.0,
+            "end": 668.0,
+            "text": " I don't want you to miss any day"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 668.0,
+            "end": 670.0,
+            "text": " in this journey"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 670.0,
+            "end": 672.0,
+            "text": " access python playlist"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 672.0,
+            "end": 674.0,
+            "text": " bookmark it and save it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 674.0,
+            "end": 676.0,
+            "text": " and I will meet you guys here"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 676.0,
+            "end": 678.0,
+            "text": " where we will talk about more good things"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 678.0,
+            "end": 680.0,
+            "text": " and day 2 is going to be dedicated"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 680.0,
+            "end": 682.0,
+            "text": " to some very interesting things"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 682.0,
+            "end": 684.0,
+            "text": " so you guys wait for day 2"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 684.0,
+            "end": 686.0,
+            "text": " and we will meet after that"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 686.0,
+            "end": 688.0,
+            "text": " that's it for this video guys"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 688.0,
+            "end": 690.0,
+            "text": " thank you so much for watching this video"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 690.0,
+            "end": 692.0,
+            "text": " and I will see you next time"
+        },
+        {
+            "number": "1",
+            "title": "Introduction to Programming & Python",
+            "start": 704.0,
+            "end": 706.0,
+            "text": " bye"
+        }
+    ],
+    "text": " Welcome to 100 days of code guys In 100 days of code, we are going to learn Python programming from zero to job ready which means if you have given 100 days of your dedicated time then I will tell you in a bite size lesson Python programming, we will take it to zero and take it to advance In the beginning, you will feel how easy it is it is a child's play python and after that as the videos will go ahead and we will go to day 100 we will raise the bar like anything we will be working on complex projects and we will be working on things that are used in the industry so it will be a lot of fun and excitement Python is a dynamically typed object-oriented programming language which was made by Guido Van Rossum in 1991 Guido Van Rossum was watching a show called Monty Python Circus when he was working on this language on TV and he thought why not give it a name, I will give it Python and since then it has been called Python In this course, along with theory, we will do a lot of practice a lot of exercises and quizzes are going to come and a lot of challenges are waiting for you so that's why I will enter my computer button and I will introduce you to the weird and unique nature of Python so right now you like this video and subscribe and turn on the notifications so that you don't miss any day and every day you get notifications because it is very easy to get lost in the sea of YouTube so you all have to accept the 100 days of code challenge right now write in the comment section below I accept the 100 days of code challenge let's get started so I have come to Google Chrome browser and I will tell you how to download and install Python so as soon as you write Python, you will come to python.org and here according to your platform you will get the latest download of Python as you can see I am in Mac OS so for Mac OS, Python 3.11 is giving me so I will download it and as soon as it is downloaded, you can download your favorite IDE or VS code or anything to use Python in your computer but I will use the Wraplet and you can use Wraplet it is a collaborative browser based IDE I am using it because I find it very easy to use and besides that, it is going to be very easy for me to give you code so here I will sign in from my Google account and after that I will redirect it to my screen so as you can see all my Wraplet are here Wraplet basically gives you an online way to write code if your computer is not fast or if you have a problem with it compute wise, your computer lags a lot so you just need a browser tab and you can follow me and as I will use Wraplet, it will be easy for you to follow me so here I will go to my Wraplet I have already made some Wraplet and I will scroll down and go to the Python 0.2 job ready folder and here is our day 1 Wraplet so as you can see here you can see my video in the floating pane and here is our content and here we will write code so I will keep the console here and as I will show you the code I will close this I will write the code and here is the output of the code so I will make a new file so I will click here and open the main.py and I want to open the main.py here so you can see how easy it is to use it here is the tutorial here we will write the code here is the output and here is our video so you can watch it here I have put a demo video you will get to see our day 1 video if you are wondering how I did it I will give you a link in the description you will get to know how to do it in case a teacher is watching this so now let's talk about Python but before that I want to talk about programming so as you can see programming is a way for us to tell computers what to do so we want to tell computers what to do and we do that with the help of programming if you have a calculator so the calculator is programmed in such a way that we can tell it how much is 5 plus 9 now if you say 5 plus 9 is 14 I know that so why should I use calculator but how about 23453453 multiplied by 56456 you can calculate it but not as fast as a computer so in this case a good communication is very important and for that we use programming the way we speak in Hindi you might be speaking in English or in Spanish or in any other language we use programming languages to talk to computers like Python, C, C++, Java and many more programming languages in the market but this course is going to be dedicated to Python and it is because Python is very easy Python is the easiest to learn programming language because when you learn Python and then you start doing things then it is fun on a different level Python is dynamically typed it is a general purpose programming language which supports the object-oriented paradigm and also supports the functional approach now if you don't know what these two are then we are going to learn in this course now it is interpreted it is a high-level programming language and Guido van Rossum started working on it in 1989 many people ask when was Python developed it was not a single day it was not a single year from 1989 to over the period of years Guido van Rossum created it so you might see it in 1991 or in 1992 or in 1989 but the truth is that it was created starting from 1989 what are the features of Python the first thing I will tell you is that it is simple it is a great feature of Python and then you can do anything with it it is platform-independent and it means that if you write code in Windows then you can run it in Linux and if you write code in Mac then you can run it in Windows you can run it in KCB I am writing code in my browser Mac doesn't mean anything because I am using the raplet platform but if I write code in my Mac then you can run it anywhere it can be easily run for you in a open source programming language the biggest thing is that you don't have to pay to use Python which is amazing and Python provides very big library support so many people use this language which makes all the people working on a project and the project of all those people the code written by them the hard work written by them maybe someone has made something in a year and you can use it in a minute it is a great feature if I talk from a learning point of view or an error point of view then I will say that the error which you are getting today someone got it 10 years ago and they have broken it and put it on a website like Stackoverflow it will be very easy for you to solve that problem Python provides a very big library of support and then it is very easy to integrate with other programming languages like C language it can be linked very well then there are some applications which I have written here you can work on database, data science machine learning, web applications with database you can make very complex applications and to move your business forward you can do many complex mathematical operations I am using raplet because it is very easy to share the code it is also very easy to install in local you can install it on any platform like a game and if you are in Mac then the installation is as simple as you are seeing in your computer screen but if you are in Windows then you can install it and remember one thing that you have to check the path variable at python 3.2 which is the version which comes after path because if you don't check it then you may not be able to use python from terminal so if I open my terminal whether you are in Windows or anywhere else then you can see here that I have not found python so we have to solve this problem if you are in Linux or Mac then you will see this error if you are in python 3 then you will see python's rapel it is read evaluate print loop and here you can use python as a calculator you can use these commands if you don't know what is print statement we are going to read it but I want to digest things slowly so if you want to get out of rapel i.e. read evaluate print loop then you can exit and you will get out but you know what I am going to do I am going to use rapelit and in rapelit whatever files and projects we make here is called rapelit and this name is derived from read evaluate print loop which is in python so if I write hello world and click on run then it is so easy to run it I want to see its output and its output is here now if I print 7 or 5 and run it then it will run and I will see 5 so basically what is happening I am writing code here on rapelit servers and I am getting its output here even if my computer is slow then I can run python and I can make new files here and I can read this text here I can watch this video wherever I want to I am practicing something so if I don't want to watch this video then I can make it small and you can park it and whenever you want to you can make it big so it will be a great learning experience so I will request you that everyone should access the playlist of python like the video and subscribe the channel so that you don't miss any day I don't want you to miss any day in this journey access python playlist bookmark it and save it and I will meet you guys here where we will talk about more good things and day 2 is going to be dedicated to some very interesting things so you guys wait for day 2 and we will meet after that that's it for this video guys thank you so much for watching this video and I will see you next time bye"
+}

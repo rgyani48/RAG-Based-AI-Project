@@ -1,0 +1,257 @@
+{
+    "chunks": [
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 0.0,
+            "end": 31.44,
+            "text": " In 100 days of code, you guys have done a great job.  Everyone's tempo is very high.  That's why today I'm going to tell you guys how we can get user input.  If you interact with a program and it responds after that,  then you guys will enjoy it a lot.  Do you know why games are so addictive?  Because whatever input they are giving to the computer,  the computer responds to their input.  And then they like this thing a lot.  So we are giving input and the computer is responding."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 31.44,
+            "end": 74.24000000000001,
+            "text": " You can also give similar inputs to your Python programs.  I will tell you how this thing is done.  How Python program is inputted from your keyboard.  Let's go to the computer screen and let's get started.  The user input in Python programming is taken from the input function.  The input function in Python programming takes a string prompt from you.  It asks you what input you want to give to the computer.  You can put a message in it.  I'll show you exactly how this thing works.  Let's zoom out a little."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 74.24000000000001,
+            "end": 99.11999999999999,
+            "text": " I've zoomed in a little too much.  So I zoom out a little.  I zoom out so much that it's visible and fun.  So it's very simple.  To take the user input, we use the input function.  What is the input function?  It's a very simple thing.  What you have to do is,  you have to do something like this.  In Python, we can take user input directly using input function."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 99.11999999999999,
+            "end": 121.04,
+            "text": " The input function gives a return value as string character.  Hence, we have to pass that into the variable.  Now I'll tell you what it means.  It's very simple.  If I write a is equal to input,  and then print a,  we've made this the most basic program  to take the input in Python.  So if I write Harry here,  and enter,"
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 121.04,
+            "end": 137.68,
+            "text": " it says,  Harry printed.  Or I could have done something like this.  I could have said,  my name is,  and then I'll write a,  so my name is Harry printed.  Because Harry is in A.  So this was very simple.  And you guys understood."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 137.68,
+            "end": 153.16000000000003,
+            "text": " I'll write Harry first.  And then my name is Harry.  This was very simple.  You understood.  It's great.  It's a good thing.  Okay.  But what you can do is,  you can also give a string in it.  I can do something like this."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 153.16000000000003,
+            "end": 174.0,
+            "text": " Enter your name,  and give colon space.  So here you'll enter your name.  That is, the string I've put in the input,  it will show me literally.  And if I write Harry here,  then my name is Harry.  It will show something like this.  This means that  the input function assigns the string"
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 174.0,
+            "end": 192.23999999999998,
+            "text": " that the user input.  Like if I write A is equal to input,  then the string will come inside A,  which the user is going to write.  And your program waits  if you have not given any string  after input.  And if you have given a string,  then that string shows.  And then the program waits for you"
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 192.23999999999998,
+            "end": 205.88,
+            "text": " to input something from your keyboard.  Okay.  This is the input function.  My name is A, you guys wrote it.  So my name is Harry.  So everyone is clear up to here.  Now what happens is that  a lot of people make a program.  I mean, in Python programming,  I will say that this is the biggest doubt"
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 205.88,
+            "end": 226.4,
+            "text": " that people have.  One of the biggest doubts  that people come up with.  Now I'll tell you what happens.  People say that B is equal to input,  enter first number.  Okay, I'll make it X.  Okay.  I'll make it Y.  And here I'll write input second number."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 226.4,
+            "end": 243.68,
+            "text": " Okay.  So the first number will come inside X,  the second number will come inside Y.  Now you print X plus Y.  And I got a comment.  I don't know whose comment it was.  But I got it with this comment problem.  Now I'll tell you what it was.  Now look, if you print first number 10,  and second number 3,"
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 243.68,
+            "end": 257.0,
+            "text": " suppose I print 100, first number.  In fact, the one above is running,  so I'll write Harry now.  Now if you give first number 2,  I gave 12.  Second number 100.  What should come?  112 should come.  100 and 12, 112 happens.  But no."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 257.0,
+            "end": 269.91999999999996,
+            "text": " 12, 100 came.  Now you guys say,  what's going on here?  Python is ruined.  Python is shabby.  Many people say this.  My Python is bad.  They bring doubts like this.  No, man.  First, make your mistake."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 269.91999999999996,
+            "end": 287.91999999999996,
+            "text": " What's wrong with my Python?  My computer is bad.  People start saying this when they have doubts in programming.  Yes, things can be bad,  but you understand,  now I'll tell you what's happening here.  When we wrote X is equal to input,  enter first number.  So what happens?  Whatever we input inside X,"
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 287.91999999999996,
+            "end": 305.92,
+            "text": " it comes.  But there's a rule.  What's that rule?  The rule is that whatever comes inside X,  it comes as a string.  If you input a number,  then Python's input function is not intelligent enough  that it detects your number.  That you have put a number,  so I shouldn't take it as a string,"
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 305.92,
+            "end": 323.92,
+            "text": " but as a number.  No.  Python's input function says,  whatever you enter,  I'll take it as a string.  Now if you're entering a number,  type it in int.  We've read about typecasting.  Convert it from one data type to another.  So,"
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 323.92,
+            "end": 342.92,
+            "text": " X is a string,  Y is a string.  And when a string is added to Python,  we haven't read string yet,  but I'll tell you.  When I'm doing X plus Y as a string,  Python literally adds and concatenates the string.  That means if we add 12 and 100,  if someone asks,  what will happen if we add 12 and 100?"
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 342.92,
+            "end": 357.92,
+            "text": " If there's an integer,  then 112 will come.  Even a fourth-grade child knows this.  Okay?  And if someone is watching a fourth-grade child,  commenting right now,  and if it's a string,  12 and 100,  then what will happen?  12, 100."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 357.92,
+            "end": 370.92,
+            "text": " Something like this will be printed.  That means these strings will be concatenated.  If we add it to Harry,  if we add it to Lovish,  then Harry, Lovish.  It will be like this.  Okay?  If we add it to Harry,  Rohan, Harry, Rohan.  Okay?"
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 370.92,
+            "end": 382.92,
+            "text": " It will be like this as a string.  Now Harry is not a number.  Rohan is not a number.  We can't add a new number.  Okay?  So by doing x plus y,  we get 12 and 100.  It's natural.  What is it?  It's natural."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 382.92,
+            "end": 403.92,
+            "text": " Now you guys see here,  if I want to take 112,  then I'll print it like this.  I'll say,  x but as an integer.  y but as an integer.  And add these two.  Okay?  Now I'll run this program.  First, it will ask me the name."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 403.92,
+            "end": 416.92,
+            "text": " I wrote Harry.  I added 45 in the first number.  And in the second number,  I added 8.  It will be 53.  Okay?  And this is what I printed x plus y.  It's 458.  It's equal to 45.  It's 8."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 416.92,
+            "end": 431.92,
+            "text": " Okay?  So this is concatenation.  And this is the actual arithmetic operation  between two integers.  So arithmetic operation will happen  when both integers are there.  And here both integers,  you can see x and y,  were not there.  And here we made them integers."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 431.92,
+            "end": 447.92,
+            "text": " Now I'll tell you one more case.  And I'll tell you its solution  in this course,  100 Days of Code.  But I won't tell you its solution now.  And I'll give you a hint.  If you want to see someone,  you can see that.  First, I gave 89.  And I gave Harry the second number."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 447.92,
+            "end": 458.92,
+            "text": " Wait a minute.  Harry is not a number.  I just gave it.  It's my wish.  It happens that some people are made to break things.  They break things.  They spoil things.  They break things.  They spoil things.  They have something."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 458.92,
+            "end": 471.92,
+            "text": " They have something in their hands.  They make a phone.  They drop it in their hands.  And if it breaks, they blame the manufacturer.  They say, you didn't make it like this.  I mean, it shouldn't break even if it falls.  Okay?  So I'll hit enter.  So here it comes in red color.  This is error in Python."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 471.92,
+            "end": 481.92,
+            "text": " Python is saying that  I have done it.  Stand up.  What has Python done?  Stand up.  Python said,  I can't do it.  I'm done.  Now you see.  Python means,"
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 481.92,
+            "end": 491.92,
+            "text": " it happened like this.  Python fell.  Okay?  Okay.  Python is dead.  Okay.  Python said,  I can't do it.  Now you see.  I can't do it."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 491.92,
+            "end": 508.92,
+            "text": " Okay?  You think this is something.  So here,  the most recent call file main.py line 18 module  is saying,  I converted x to int.  How can I convert harry to int?  It means,  Python is completely messed up.  Okay?"
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 508.92,
+            "end": 518.92,
+            "text": " It fell to the ground.  Okay?  It happened like this.  So here,  Python is saying,  it's not like it just falls.  It tells what happened.  Why did I fall?  So Python is saying,  this is a value error."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 518.92,
+            "end": 528.92,
+            "text": " It's invalid literal.  So we gave it to integer.  It gives a string in integer.  In function,  which I could convert in integer.  What has harry caught me?  So this error came in Python.  Okay?  We can also display a text using input function.  This will make input function."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 528.92,
+            "end": 538.92,
+            "text": " We have seen this.  We can display text like this.  And here,  we could have converted it to float.  So whenever you are connecting two numbers,  you can see that  it is not working.  It is not working.  It is not working.  It is not working."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 538.92,
+            "end": 555.92,
+            "text": " It is not working.  It is not working.  It is not working.  So whenever you are connecting two numbers,  or doing any arithmetic operation between them,  then what you should do is,  you should convert them in integer, float,  or any number you are expecting.  So this way,  we can take input in Python programming."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 555.92,
+            "end": 573.92,
+            "text": " And now I want you to make a program  to carry out an arithmetic operation.  Remember what we did in exercise 1?  Plus, minus, times, divide,  exponential, all the operators I told you.  I want you to put all those operators  and see here.  That if we are taking as a string,  that if we are connecting them in X and Y,  then what is happening?"
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 573.92,
+            "end": 587.92,
+            "text": " And if we are doing this,  then what is happening?  I want you to do this.  And show me how to do it.  So,  that's all for now in this video.  If you have not accessed the playlist  of Python,  then I would like you to access it.  And click here and bookmark it."
+        },
+        {
+            "number": "10",
+            "title": "Taking User Input in Python",
+            "start": 587.92,
+            "end": 601.92,
+            "text": " Click here and save it now.  That's all for now in this video.  Thank you so much guys for watching this video.  And I will see you next time.  Bye."
+        }
+    ],
+    "text": " In 100 days of code, you guys have done a great job. Everyone's tempo is very high. That's why today I'm going to tell you guys how we can get user input. If you interact with a program and it responds after that, then you guys will enjoy it a lot. Do you know why games are so addictive? Because whatever input they are giving to the computer, the computer responds to their input. And then they like this thing a lot. So we are giving input and the computer is responding. You can also give similar inputs to your Python programs. I will tell you how this thing is done. How Python program is inputted from your keyboard. Let's go to the computer screen and let's get started. The user input in Python programming is taken from the input function. The input function in Python programming takes a string prompt from you. It asks you what input you want to give to the computer. You can put a message in it. I'll show you exactly how this thing works. Let's zoom out a little. I've zoomed in a little too much. So I zoom out a little. I zoom out so much that it's visible and fun. So it's very simple. To take the user input, we use the input function. What is the input function? It's a very simple thing. What you have to do is, you have to do something like this. In Python, we can take user input directly using input function. The input function gives a return value as string character. Hence, we have to pass that into the variable. Now I'll tell you what it means. It's very simple. If I write a is equal to input, and then print a, we've made this the most basic program to take the input in Python. So if I write Harry here, and enter, it says, Harry printed. Or I could have done something like this. I could have said, my name is, and then I'll write a, so my name is Harry printed. Because Harry is in A. So this was very simple. And you guys understood. I'll write Harry first. And then my name is Harry. This was very simple. You understood. It's great. It's a good thing. Okay. But what you can do is, you can also give a string in it. I can do something like this. Enter your name, and give colon space. So here you'll enter your name. That is, the string I've put in the input, it will show me literally. And if I write Harry here, then my name is Harry. It will show something like this. This means that the input function assigns the string that the user input. Like if I write A is equal to input, then the string will come inside A, which the user is going to write. And your program waits if you have not given any string after input. And if you have given a string, then that string shows. And then the program waits for you to input something from your keyboard. Okay. This is the input function. My name is A, you guys wrote it. So my name is Harry. So everyone is clear up to here. Now what happens is that a lot of people make a program. I mean, in Python programming, I will say that this is the biggest doubt that people have. One of the biggest doubts that people come up with. Now I'll tell you what happens. People say that B is equal to input, enter first number. Okay, I'll make it X. Okay. I'll make it Y. And here I'll write input second number. Okay. So the first number will come inside X, the second number will come inside Y. Now you print X plus Y. And I got a comment. I don't know whose comment it was. But I got it with this comment problem. Now I'll tell you what it was. Now look, if you print first number 10, and second number 3, suppose I print 100, first number. In fact, the one above is running, so I'll write Harry now. Now if you give first number 2, I gave 12. Second number 100. What should come? 112 should come. 100 and 12, 112 happens. But no. 12, 100 came. Now you guys say, what's going on here? Python is ruined. Python is shabby. Many people say this. My Python is bad. They bring doubts like this. No, man. First, make your mistake. What's wrong with my Python? My computer is bad. People start saying this when they have doubts in programming. Yes, things can be bad, but you understand, now I'll tell you what's happening here. When we wrote X is equal to input, enter first number. So what happens? Whatever we input inside X, it comes. But there's a rule. What's that rule? The rule is that whatever comes inside X, it comes as a string. If you input a number, then Python's input function is not intelligent enough that it detects your number. That you have put a number, so I shouldn't take it as a string, but as a number. No. Python's input function says, whatever you enter, I'll take it as a string. Now if you're entering a number, type it in int. We've read about typecasting. Convert it from one data type to another. So, X is a string, Y is a string. And when a string is added to Python, we haven't read string yet, but I'll tell you. When I'm doing X plus Y as a string, Python literally adds and concatenates the string. That means if we add 12 and 100, if someone asks, what will happen if we add 12 and 100? If there's an integer, then 112 will come. Even a fourth-grade child knows this. Okay? And if someone is watching a fourth-grade child, commenting right now, and if it's a string, 12 and 100, then what will happen? 12, 100. Something like this will be printed. That means these strings will be concatenated. If we add it to Harry, if we add it to Lovish, then Harry, Lovish. It will be like this. Okay? If we add it to Harry, Rohan, Harry, Rohan. Okay? It will be like this as a string. Now Harry is not a number. Rohan is not a number. We can't add a new number. Okay? So by doing x plus y, we get 12 and 100. It's natural. What is it? It's natural. Now you guys see here, if I want to take 112, then I'll print it like this. I'll say, x but as an integer. y but as an integer. And add these two. Okay? Now I'll run this program. First, it will ask me the name. I wrote Harry. I added 45 in the first number. And in the second number, I added 8. It will be 53. Okay? And this is what I printed x plus y. It's 458. It's equal to 45. It's 8. Okay? So this is concatenation. And this is the actual arithmetic operation between two integers. So arithmetic operation will happen when both integers are there. And here both integers, you can see x and y, were not there. And here we made them integers. Now I'll tell you one more case. And I'll tell you its solution in this course, 100 Days of Code. But I won't tell you its solution now. And I'll give you a hint. If you want to see someone, you can see that. First, I gave 89. And I gave Harry the second number. Wait a minute. Harry is not a number. I just gave it. It's my wish. It happens that some people are made to break things. They break things. They spoil things. They break things. They spoil things. They have something. They have something in their hands. They make a phone. They drop it in their hands. And if it breaks, they blame the manufacturer. They say, you didn't make it like this. I mean, it shouldn't break even if it falls. Okay? So I'll hit enter. So here it comes in red color. This is error in Python. Python is saying that I have done it. Stand up. What has Python done? Stand up. Python said, I can't do it. I'm done. Now you see. Python means, it happened like this. Python fell. Okay? Okay. Python is dead. Okay. Python said, I can't do it. Now you see. I can't do it. Okay? You think this is something. So here, the most recent call file main.py line 18 module is saying, I converted x to int. How can I convert harry to int? It means, Python is completely messed up. Okay? It fell to the ground. Okay? It happened like this. So here, Python is saying, it's not like it just falls. It tells what happened. Why did I fall? So Python is saying, this is a value error. It's invalid literal. So we gave it to integer. It gives a string in integer. In function, which I could convert in integer. What has harry caught me? So this error came in Python. Okay? We can also display a text using input function. This will make input function. We have seen this. We can display text like this. And here, we could have converted it to float. So whenever you are connecting two numbers, you can see that it is not working. It is not working. It is not working. It is not working. It is not working. It is not working. It is not working. So whenever you are connecting two numbers, or doing any arithmetic operation between them, then what you should do is, you should convert them in integer, float, or any number you are expecting. So this way, we can take input in Python programming. And now I want you to make a program to carry out an arithmetic operation. Remember what we did in exercise 1? Plus, minus, times, divide, exponential, all the operators I told you. I want you to put all those operators and see here. That if we are taking as a string, that if we are connecting them in X and Y, then what is happening? And if we are doing this, then what is happening? I want you to do this. And show me how to do it. So, that's all for now in this video. If you have not accessed the playlist of Python, then I would like you to access it. And click here and bookmark it. Click here and save it now. That's all for now in this video. Thank you so much guys for watching this video. And I will see you next time. Bye."
+}

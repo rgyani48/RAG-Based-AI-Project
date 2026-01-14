@@ -1,0 +1,411 @@
+{
+    "chunks": [
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 0.0,
+            "end": 20.22,
+            "text": " Remember when we were kids, we didn't go to school  We used to say that if it rains, I won't go to school  and if it doesn't rain, we'll go to school  In school, we used to make a decision  We make a lot of decisions in our life  For example, if I'm tired  then I won't go out  and if I'm not tired  then I'll go out  So this kind of decision making is going on"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 20.22,
+            "end": 36.42,
+            "text": " If you're hungry, then order food  If not, then don't order  If you're hungry and have money in your pocket  then order food  or control your hunger  make something at home and eat  This kind of decision making is going on in our daily life  In our Python programming also  to make such decision making  there are if else statements"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 36.42,
+            "end": 54.42,
+            "text": " we can use if, we can use elif  we can use else  how to use all these conditions  in Python programming we'll use  I'll tell you this today  Let's go to the computer screen  and let's get started  So guys, I'll open my wrapper  First of all, day 14  and as you can see here"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 54.42,
+            "end": 74.42,
+            "text": " today's topic is if else statement  Many times in programming  I'll do something according to a condition  For example, I take an input from the user  and I say  by the way, I can write int  input in this way  to take an input as an integer  and I can write int  as an integer"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 74.42,
+            "end": 94.42,
+            "text": " and I can write int  to take an input as an integer  because you know that  whatever comes from input is a string  and if I want to take it as an integer  then I can use int function  or typecasting  Suppose I say enter your age  and I'm bringing user's age in A  and I"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 94.42,
+            "end": 114.42,
+            "text": " do something like this  your age is  and I'll  put a comma in this way  and print its age  after this  I can conditionally  if its age is more than 18  then I can display it  that you can drive or not"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 114.42,
+            "end": 134.42,
+            "text": " Suppose its age  is greater than 18  then I'll ask it  what you do  I'll put a colon and type enter  and after this I'll say  print you can drive  and after this  I'll write the program first  and then I'll explain"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 134.42,
+            "end": 154.42,
+            "text": " what is space and what is indentation  you cannot drive  ok  Suppose I type enter your age  and your age is 9  I'm running the program again  with these two if else statement  if I type enter  then you cannot drive  but if I type 90 or 78"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 154.42,
+            "end": 174.42,
+            "text": " the program didn't work till now  I'll write 78  infact I've given a big number  I've written 76  your age is 76  you can drive  I'll give a colon and space  here  based on input  we've determined whether a person can drive"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 174.42,
+            "end": 194.42,
+            "text": " and now I'll come to the  tutorial I've written  sometimes a programmer needs to check  the evaluation of certain expression  whether the expression is true or false  basically what happens is  our conditional operators  double equals to  greater than equal to  equal to is not a conditional operator by the way"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 194.42,
+            "end": 216.42,
+            "text": " if I want to check the equality I'll do double equals to  first I'll tell you about conditional operators  ok  I'll tell you about conditional operators  greater than, less than  greater than or equal to  less than or equal to  ok  and after this double equals to means  equal to it checks whether two numbers"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 216.42,
+            "end": 236.42,
+            "text": " are equal or not  I'll show you an example  I'll print a is greater than 18  and I'll print  a is less than equal to 18  and after this  I'll print  a is double equals to 18  and after this I'll print  a is not equal to 18"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 236.42,
+            "end": 256.41999999999996,
+            "text": " it's not equal to be our conditional operator  not equal to  now I'll print it  I'm taking age dynamically as an input  from the user  suppose I want to keep age  18, I've kept 18 age  so what will happen?  is age greater than 18?  no it's not greater than 18 even if it's 18"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 256.41999999999996,
+            "end": 276.42,
+            "text": " if it's 18 then greater than 18  won't be true  after this you see  less than equal to 18  yes it's 18 so less than or equal to  it's ok if it's less than  it's ok if it's equal to  so this will evaluate to true  is age equal to 18?  yes that's true"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 276.42,
+            "end": 296.42,
+            "text": " so true is printed here  this is returning our boolean type  a is less than equal to  greater than equal to double equal to  a is greater than 18  this is returning our boolean type  a is not equal to 18  is this true? no this is not true  a is actually equal to 18  so these are our conditional operators"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 296.42,
+            "end": 316.42,
+            "text": " I'll comment this out  I hope you understood  a conditional operator  takes a condition which will evaluate  to true or false  and after seeing  if this thing is true  if a is greater than 18  then this block of code prints  and if this is not true"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 316.42,
+            "end": 336.42,
+            "text": " then this block of code prints  but both of them will never print together  either it will go in if or else  one of these will go in  now you must be thinking what is this colon  and why I've given this space  why can't we give this space?  as soon as I removed this space  I got to see the error  this space is called indentation in python"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 336.42,
+            "end": 356.42,
+            "text": " and modern IDE's like  VS code, PyCharm or  even if you're using a replete  if you hit enter  this space will automatically give you  this space is called indentation in python  indentation means  you're starting a block  if you're coming from C language  then you can think that we don't use curly brackets"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 356.42,
+            "end": 376.42,
+            "text": " let's just tell this with spaces  that we've entered this block  here  after if we've entered colon  and given a space  that means we've entered this if  if I hit enter  if I write print yes  then we're still in if  if I type print no"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 376.42,
+            "end": 396.42,
+            "text": " then we're still in else  because we've started in else  now you guys comment  and tell me if this is in else  is this in else?  no it's not in else  so if the code in else is  being evaluated  even after this code is being executed  you guys will get this"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 396.42,
+            "end": 416.42,
+            "text": " printed even if it's not  that means the code in else  is executed or not  it doesn't matter  let me show you  if age is greater than 18  let's say I take  48  will this be printed for if?  yes it will because it doesn't matter"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 416.42,
+            "end": 436.42,
+            "text": " if or else  so the code in else is being printed  sorry the code in if is being printed  because it's greater than 18  you can drive and yes  and this is also being printed  but if I take an age like 8  which is less than 18  then if I run this  then no is printed and this is also printed"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 436.42,
+            "end": 456.42,
+            "text": " but if I put this  in else statement  then it's become part of else  because I have given you an indentation  I won't call this space  remember I will call it indentation  then you can understand who I am talking about  I have entered in else block  I have entered in else block  and because I have entered"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 456.42,
+            "end": 476.42,
+            "text": " in else block  so if age  is not greater than 18  then this will be printed  but if I put greater than 18  then this won't be printed  so for 78  for 78 age  yes is being printed and this is not  because this is now part of else"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 476.42,
+            "end": 496.42,
+            "text": " the way we saw if else statement  we have an else if statement  we have  nested if else  so I will talk about all of them in this video  I have written all of this  which I have told you  that if evaluate is true  then it will go in if or else  let's do one thing"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 496.42,
+            "end": 516.4200000000001,
+            "text": " I was working with only one file  but now I will make files  I will make a file named if else  if else.py  so I have made a file named if else.py  I will copy it, paste it here  and run it  so what is being said here  apple price is 200, budget is 200  so in fact I have run main only"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 516.4200000000001,
+            "end": 536.42,
+            "text": " I will stop it, I want to run  my if else file  now actually python template  apple has main.py file  so what I will do is  here  I will do one thing  I want to open shell  and I will write  python if else.py"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 536.42,
+            "end": 556.42,
+            "text": " if else.py  and do not add apples to the cart  I can see it here  I will show you, I will keep shell here  why I can see it, I want to tell you  see apple  price was 210  and after this, my budget was 200  I said if budget is  smaller than price"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 556.42,
+            "end": 576.42,
+            "text": " then obviously  sorry if budget is bigger than price  which is apple's price, I can buy it  so I am saying Alexa add 1 kg apples to the cart  or else I am saying do not add  so here I have used if else  very simple example  here we have taken  so we will move ahead  now we will see about elif statement"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 576.42,
+            "end": 596.42,
+            "text": " see if I want to execute  more than one statement  based on certain condition  like suppose  my budget is 200 and price is 210  so this budget is very close  so I don't want to buy  200 rupees apples  if apples are 190  I will make it 190"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 596.42,
+            "end": 618.42,
+            "text": " so I don't want to buy  so I will do one thing  if apple price is less than equal to budget  and I want to check one more condition  or I will say apple price  or I will say budget  so what I am doing here  budget minus apple price  is greater than  which I have money"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 618.42,
+            "end": 638.42,
+            "text": " suppose I have 20,000 rupees and apple is 190  so it doesn't matter  so if I have money left  which will be left after buying apple  see my budget  10 apples is 100 rupees  I will simplify it  I will make it 10 and I have 200 rupees in my pocket  so 190 is left in my pocket  so as long as it is 50 rupees"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 638.42,
+            "end": 658.42,
+            "text": " I will buy the apples  but  if  budget minus apple price  is  greater than 20  or greater than 70  suppose  then I will print  it's ok"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 658.42,
+            "end": 678.42,
+            "text": " you can buy  now I will run it  so you can see it is 190  in fact I have to run it from shell  like this  pythonifls.py  add 1 kg apples to the cart  so what happened is this condition is true  so it executed it  if this condition was false"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 678.42,
+            "end": 698.42,
+            "text": " it would have checked this and so on  let me change the example and take a good example  so what I will do is  ifls.py I will revert this program  and I will copy it  and take a good example  of lf statements  so ifls.py  and lf statements  so I will copy it"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 698.42,
+            "end": 718.42,
+            "text": " and I will make a program  with lf.py  so you can see here  that I have made a program with lf.py  num value is 0  let's take num value from user  and enter the value  enter the value  of num  I did something like this"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 718.42,
+            "end": 738.42,
+            "text": " if num is less than 0 number is negative  if equal to 0 then positive  sorry equal to 0 then 0  otherwise positive  and if I run it  I will write python  and lf.py  and it will run  enter the value of num  suppose I did 7 number is positive"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 738.42,
+            "end": 758.42,
+            "text": " I will run this program again  and suppose I write minus 8  and if I give 0  then it will come here  as you can see  if num is true  then only one of these three will execute  which is if  if condition is true  but if condition is not true"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 758.42,
+            "end": 778.42,
+            "text": " then it will go to lf condition  and will try to match it  suppose there is one more lf  suppose there is one more lf  then it will try to check it  if num is equal to  minus triple 9  suppose minus triple 9  or plus triple 9  then my if triple 9 will stop here"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 778.42,
+            "end": 798.42,
+            "text": " number is special  suppose I do this  else number is positive  now let's run it  and see if triple 9 is special  number is special  so how does it work basically  now it starts from if  it will check if condition  if condition is true"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 798.42,
+            "end": 818.42,
+            "text": " then it will jump from here  here  suppose I write I am happy now  so program will be happy  it will say I wanted to match condition  and I got it  and once condition is matched  it will be greedy  it will not see others  if it is done"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 818.42,
+            "end": 838.42,
+            "text": " then it will not get it  first it will go to if  it will say if condition is true  if will say no I did not do it  my condition is less than 0  you are triple 9  then it will say  please match my condition  it will say no I am equal to equal to 0  you are triple 9"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 838.42,
+            "end": 858.42,
+            "text": " I can't match your condition  then it will come here  it will say match condition  condition is double equal to triple 9  and it is matching  because it is matching  it will not go to else  and if there were more ifs and buts  it will jump here  and because it is jumping here"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 858.42,
+            "end": 878.42,
+            "text": " I am happy now  so here  you will see code inside this  and I am happy now  you will see it  no. is positive  I am happy now  suppose minus 9  no. is negative  I am happy now"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 878.42,
+            "end": 898.42,
+            "text": " on triple 9  no. is special  I am happy now  no meaning of if else ladder  no meaning of if else ladder  no matter how many ifs I can put  and they will keep checking  until condition matches  so if else ladder works  I hope you understood"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 898.42,
+            "end": 918.42,
+            "text": " now after this  I will make a program  called nested  I will rename it  and I will fix its spelling  by the way  never make a program  with python's keyword or package  so I will name it  myif.py"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 918.42,
+            "end": 938.42,
+            "text": " because if is a keyword in python  I don't want keyword to clash  or file to clash  there is a classic error in python  if you make a file  with module's name  it will not be seen in module  it will be seen in your file  so whenever you are working with module  like flask, jango, flask.py"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 938.42,
+            "end": 958.42,
+            "text": " don't make a program  I hope you understood  so I named it myif  I will make it better  it's name is 0 1  space myif  I will rename it  myif  in fact this program  and this program"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 958.42,
+            "end": 978.42,
+            "text": " I will rename it  0 2  just for your convenience  so you can run which program first  so I made 1 2 3 programs  we will make a 0 4  and it's name will be nested.py  so I made this program  with nested.py name  now what I will do"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 978.42,
+            "end": 998.42,
+            "text": " I will make nested if-else statement  nested if-else statement is nothing  you have put an if in if  and you can do this 10-50 times  let me explain  so what we have written here  if num is less than 0  it will execute this code  there is a line below this  on this level of indent"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 998.42,
+            "end": 1018.42,
+            "text": " now understand the concept of level of indent  this is one level of indent  suppose num less than 0  which is not there, num 18  so it will go to elif  is num greater than 0  yes num is greater than 0  so it will go to elif  it will evaluate it  then it will get if-else ladder"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 1018.42,
+            "end": 1038.42,
+            "text": " so it will evaluate it  so if num is less than  equal to 18  sorry num is less than equal to 10  is num greater than 10 and less than  less than equal to 20  yes that's true  so it will go inside this  so this is second level of indent  one indent was running on this elif"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 1038.42,
+            "end": 1058.42,
+            "text": " now it is inside this elif  so you have to evaluate your programs  so it will print numbers between  11 to 20  and after this it will not go inside else  and it will not go in this else  this was if-else  and this was if-else  I hope you are understanding things  now I will run this program"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 1058.42,
+            "end": 1078.42,
+            "text": " and show you  04 nested  by the way I can complete it by tab  if you are not able to see  I will take myself here  I am here  now you can see  infact I will come up here  and now you can see  here I have made"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 1078.42,
+            "end": 1098.42,
+            "text": " 04 nested.py  and see numbers between 11 to 20  here it is  I hope you are happy now  you understood how  if-else elif works  even in this case if someone says  we didn't understand what is output  how it works  I would like to say that you need to practice"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 1098.42,
+            "end": 1118.42,
+            "text": " and practice is necessary for every topic  make some programs, solve the upcoming exercises  and stay in the course  watch it again  what's the problem, watch it again  nothing like if you have to watch it  10 times a day  as long as you understand  it doesn't matter  you have watched it 10 times, 50 times"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 1118.42,
+            "end": 1138.42,
+            "text": " 20 times, 100 programs  20 programs, it doesn't matter  do whatever it takes  if you have successfully  made a website from jango backend  you have learned machine learning  from python, you have become a job ready  python developer, nobody is going to ask you  how many times you have done day 5  it doesn't matter"
+        },
+        {
+            "number": "14",
+            "title": "If Else Conditional Statements in Python",
+            "start": 1138.42,
+            "end": 1144.42,
+            "text": " I hope you understand this  if you haven't accessed this  do it now, that's all for this video"
+        }
+    ],
+    "text": " Remember when we were kids, we didn't go to school We used to say that if it rains, I won't go to school and if it doesn't rain, we'll go to school In school, we used to make a decision We make a lot of decisions in our life For example, if I'm tired then I won't go out and if I'm not tired then I'll go out So this kind of decision making is going on If you're hungry, then order food If not, then don't order If you're hungry and have money in your pocket then order food or control your hunger make something at home and eat This kind of decision making is going on in our daily life In our Python programming also to make such decision making there are if else statements we can use if, we can use elif we can use else how to use all these conditions in Python programming we'll use I'll tell you this today Let's go to the computer screen and let's get started So guys, I'll open my wrapper First of all, day 14 and as you can see here today's topic is if else statement Many times in programming I'll do something according to a condition For example, I take an input from the user and I say by the way, I can write int input in this way to take an input as an integer and I can write int as an integer and I can write int to take an input as an integer because you know that whatever comes from input is a string and if I want to take it as an integer then I can use int function or typecasting Suppose I say enter your age and I'm bringing user's age in A and I do something like this your age is and I'll put a comma in this way and print its age after this I can conditionally if its age is more than 18 then I can display it that you can drive or not Suppose its age is greater than 18 then I'll ask it what you do I'll put a colon and type enter and after this I'll say print you can drive and after this I'll write the program first and then I'll explain what is space and what is indentation you cannot drive ok Suppose I type enter your age and your age is 9 I'm running the program again with these two if else statement if I type enter then you cannot drive but if I type 90 or 78 the program didn't work till now I'll write 78 infact I've given a big number I've written 76 your age is 76 you can drive I'll give a colon and space here based on input we've determined whether a person can drive and now I'll come to the tutorial I've written sometimes a programmer needs to check the evaluation of certain expression whether the expression is true or false basically what happens is our conditional operators double equals to greater than equal to equal to is not a conditional operator by the way if I want to check the equality I'll do double equals to first I'll tell you about conditional operators ok I'll tell you about conditional operators greater than, less than greater than or equal to less than or equal to ok and after this double equals to means equal to it checks whether two numbers are equal or not I'll show you an example I'll print a is greater than 18 and I'll print a is less than equal to 18 and after this I'll print a is double equals to 18 and after this I'll print a is not equal to 18 it's not equal to be our conditional operator not equal to now I'll print it I'm taking age dynamically as an input from the user suppose I want to keep age 18, I've kept 18 age so what will happen? is age greater than 18? no it's not greater than 18 even if it's 18 if it's 18 then greater than 18 won't be true after this you see less than equal to 18 yes it's 18 so less than or equal to it's ok if it's less than it's ok if it's equal to so this will evaluate to true is age equal to 18? yes that's true so true is printed here this is returning our boolean type a is less than equal to greater than equal to double equal to a is greater than 18 this is returning our boolean type a is not equal to 18 is this true? no this is not true a is actually equal to 18 so these are our conditional operators I'll comment this out I hope you understood a conditional operator takes a condition which will evaluate to true or false and after seeing if this thing is true if a is greater than 18 then this block of code prints and if this is not true then this block of code prints but both of them will never print together either it will go in if or else one of these will go in now you must be thinking what is this colon and why I've given this space why can't we give this space? as soon as I removed this space I got to see the error this space is called indentation in python and modern IDE's like VS code, PyCharm or even if you're using a replete if you hit enter this space will automatically give you this space is called indentation in python indentation means you're starting a block if you're coming from C language then you can think that we don't use curly brackets let's just tell this with spaces that we've entered this block here after if we've entered colon and given a space that means we've entered this if if I hit enter if I write print yes then we're still in if if I type print no then we're still in else because we've started in else now you guys comment and tell me if this is in else is this in else? no it's not in else so if the code in else is being evaluated even after this code is being executed you guys will get this printed even if it's not that means the code in else is executed or not it doesn't matter let me show you if age is greater than 18 let's say I take 48 will this be printed for if? yes it will because it doesn't matter if or else so the code in else is being printed sorry the code in if is being printed because it's greater than 18 you can drive and yes and this is also being printed but if I take an age like 8 which is less than 18 then if I run this then no is printed and this is also printed but if I put this in else statement then it's become part of else because I have given you an indentation I won't call this space remember I will call it indentation then you can understand who I am talking about I have entered in else block I have entered in else block and because I have entered in else block so if age is not greater than 18 then this will be printed but if I put greater than 18 then this won't be printed so for 78 for 78 age yes is being printed and this is not because this is now part of else the way we saw if else statement we have an else if statement we have nested if else so I will talk about all of them in this video I have written all of this which I have told you that if evaluate is true then it will go in if or else let's do one thing I was working with only one file but now I will make files I will make a file named if else if else.py so I have made a file named if else.py I will copy it, paste it here and run it so what is being said here apple price is 200, budget is 200 so in fact I have run main only I will stop it, I want to run my if else file now actually python template apple has main.py file so what I will do is here I will do one thing I want to open shell and I will write python if else.py if else.py and do not add apples to the cart I can see it here I will show you, I will keep shell here why I can see it, I want to tell you see apple price was 210 and after this, my budget was 200 I said if budget is smaller than price then obviously sorry if budget is bigger than price which is apple's price, I can buy it so I am saying Alexa add 1 kg apples to the cart or else I am saying do not add so here I have used if else very simple example here we have taken so we will move ahead now we will see about elif statement see if I want to execute more than one statement based on certain condition like suppose my budget is 200 and price is 210 so this budget is very close so I don't want to buy 200 rupees apples if apples are 190 I will make it 190 so I don't want to buy so I will do one thing if apple price is less than equal to budget and I want to check one more condition or I will say apple price or I will say budget so what I am doing here budget minus apple price is greater than which I have money suppose I have 20,000 rupees and apple is 190 so it doesn't matter so if I have money left which will be left after buying apple see my budget 10 apples is 100 rupees I will simplify it I will make it 10 and I have 200 rupees in my pocket so 190 is left in my pocket so as long as it is 50 rupees I will buy the apples but if budget minus apple price is greater than 20 or greater than 70 suppose then I will print it's ok you can buy now I will run it so you can see it is 190 in fact I have to run it from shell like this pythonifls.py add 1 kg apples to the cart so what happened is this condition is true so it executed it if this condition was false it would have checked this and so on let me change the example and take a good example so what I will do is ifls.py I will revert this program and I will copy it and take a good example of lf statements so ifls.py and lf statements so I will copy it and I will make a program with lf.py so you can see here that I have made a program with lf.py num value is 0 let's take num value from user and enter the value enter the value of num I did something like this if num is less than 0 number is negative if equal to 0 then positive sorry equal to 0 then 0 otherwise positive and if I run it I will write python and lf.py and it will run enter the value of num suppose I did 7 number is positive I will run this program again and suppose I write minus 8 and if I give 0 then it will come here as you can see if num is true then only one of these three will execute which is if if condition is true but if condition is not true then it will go to lf condition and will try to match it suppose there is one more lf suppose there is one more lf then it will try to check it if num is equal to minus triple 9 suppose minus triple 9 or plus triple 9 then my if triple 9 will stop here number is special suppose I do this else number is positive now let's run it and see if triple 9 is special number is special so how does it work basically now it starts from if it will check if condition if condition is true then it will jump from here here suppose I write I am happy now so program will be happy it will say I wanted to match condition and I got it and once condition is matched it will be greedy it will not see others if it is done then it will not get it first it will go to if it will say if condition is true if will say no I did not do it my condition is less than 0 you are triple 9 then it will say please match my condition it will say no I am equal to equal to 0 you are triple 9 I can't match your condition then it will come here it will say match condition condition is double equal to triple 9 and it is matching because it is matching it will not go to else and if there were more ifs and buts it will jump here and because it is jumping here I am happy now so here you will see code inside this and I am happy now you will see it no. is positive I am happy now suppose minus 9 no. is negative I am happy now on triple 9 no. is special I am happy now no meaning of if else ladder no meaning of if else ladder no matter how many ifs I can put and they will keep checking until condition matches so if else ladder works I hope you understood now after this I will make a program called nested I will rename it and I will fix its spelling by the way never make a program with python's keyword or package so I will name it myif.py because if is a keyword in python I don't want keyword to clash or file to clash there is a classic error in python if you make a file with module's name it will not be seen in module it will be seen in your file so whenever you are working with module like flask, jango, flask.py don't make a program I hope you understood so I named it myif I will make it better it's name is 0 1 space myif I will rename it myif in fact this program and this program I will rename it 0 2 just for your convenience so you can run which program first so I made 1 2 3 programs we will make a 0 4 and it's name will be nested.py so I made this program with nested.py name now what I will do I will make nested if-else statement nested if-else statement is nothing you have put an if in if and you can do this 10-50 times let me explain so what we have written here if num is less than 0 it will execute this code there is a line below this on this level of indent now understand the concept of level of indent this is one level of indent suppose num less than 0 which is not there, num 18 so it will go to elif is num greater than 0 yes num is greater than 0 so it will go to elif it will evaluate it then it will get if-else ladder so it will evaluate it so if num is less than equal to 18 sorry num is less than equal to 10 is num greater than 10 and less than less than equal to 20 yes that's true so it will go inside this so this is second level of indent one indent was running on this elif now it is inside this elif so you have to evaluate your programs so it will print numbers between 11 to 20 and after this it will not go inside else and it will not go in this else this was if-else and this was if-else I hope you are understanding things now I will run this program and show you 04 nested by the way I can complete it by tab if you are not able to see I will take myself here I am here now you can see infact I will come up here and now you can see here I have made 04 nested.py and see numbers between 11 to 20 here it is I hope you are happy now you understood how if-else elif works even in this case if someone says we didn't understand what is output how it works I would like to say that you need to practice and practice is necessary for every topic make some programs, solve the upcoming exercises and stay in the course watch it again what's the problem, watch it again nothing like if you have to watch it 10 times a day as long as you understand it doesn't matter you have watched it 10 times, 50 times 20 times, 100 programs 20 programs, it doesn't matter do whatever it takes if you have successfully made a website from jango backend you have learned machine learning from python, you have become a job ready python developer, nobody is going to ask you how many times you have done day 5 it doesn't matter I hope you understand this if you haven't accessed this do it now, that's all for this video"
+}
